@@ -1,0 +1,7201 @@
+f,kind,lag,adj,shd
+All,score,0,5,13
+All,score,0,7,20
+All,classes,0,8,15
+All,both,0,8,15
+All,both,0,8,17
+All,classes,0,12,18
+All,both,0,13,18
+All,both,0,12,20
+All,classes,0,13,19
+All,both,0,13,19
+All,both,0,13,19
+All,score,0,6,14
+All,both,0,13,18
+All,classes,0,13,18
+All,both,0,11,18
+All,both,0,9,12
+All,classes,0,10,14
+All,both,0,11,16
+All,both,0,14,18
+All,classes,0,14,18
+All,both,0,14,18
+All,both,0,11,22
+All,both,0,11,22
+All,classes,0,9,21
+All,both,0,11,17
+All,both,0,12,18
+All,classes,0,7,11
+All,both,0,12,20
+All,both,0,12,20
+All,classes,0,12,20
+All,score,0,0,0
+All,score,0,2,6
+All,classes,0,10,14
+All,both,0,9,13
+All,both,0,6,16
+All,classes,0,5,7
+All,both,0,5,7
+All,both,0,5,7
+All,score,0,2,6
+All,both,0,10,14
+All,classes,0,9,13
+All,both,0,6,16
+All,both,0,5,7
+All,classes,0,5,7
+All,both,0,5,7
+All,both,0,8,12
+All,both,0,9,15
+All,classes,0,4,14
+All,both,0,7,11
+All,both,0,7,11
+All,classes,0,7,11
+All,score,0,1,3
+All,score,0,6,9
+All,classes,0,7,11
+All,both,0,7,11
+All,both,0,7,11
+All,score,0,7,12
+All,both,0,6,8
+All,classes,0,6,8
+All,both,0,6,8
+All,both,0,5,14
+All,both,0,5,14
+All,classes,0,5,14
+All,score,0,0,0
+All,score,0,0,0
+All,score,0,0,0
+All,score,0,3,3
+All,score,0,3,6
+All,classes,0,9,15
+All,both,0,10,17
+All,both,0,8,10
+All,classes,0,10,14
+All,both,0,10,14
+All,both,0,9,15
+All,classes,0,13,18
+All,both,0,13,18
+All,both,0,13,18
+All,score,0,6,9
+All,both,0,8,14
+All,classes,0,9,16
+All,both,0,7,9
+All,both,0,9,12
+All,classes,0,9,12
+All,both,0,8,13
+All,both,0,10,15
+All,classes,0,10,15
+All,both,0,10,15
+All,both,0,10,15
+All,both,0,11,17
+All,classes,0,9,14
+All,both,0,11,16
+All,both,0,11,16
+All,classes,0,10,18
+All,both,0,14,19
+All,both,0,14,19
+All,classes,0,14,19
+All,score,0,1,2
+All,score,0,1,5
+All,classes,0,9,15
+All,both,0,9,15
+All,both,0,6,17
+All,classes,0,8,10
+All,both,0,8,10
+All,both,0,8,10
+All,score,0,2,7
+All,both,0,8,13
+All,classes,0,8,13
+All,both,0,5,15
+All,both,0,7,8
+All,classes,0,7,8
+All,both,0,7,8
+All,both,0,8,12
+All,both,0,8,12
+All,classes,0,5,14
+All,both,0,9,13
+All,both,0,9,13
+All,classes,0,9,13
+All,score,0,0,0
+All,score,0,5,8
+All,classes,0,5,9
+All,both,0,5,9
+All,both,0,5,9
+All,score,0,5,8
+All,both,0,5,9
+All,classes,0,5,9
+All,both,0,5,9
+All,both,0,6,12
+All,both,0,6,12
+All,classes,0,6,12
+All,score,0,0,0
+All,score,0,0,0
+All,score,0,0,0
+All,score,0,1,1
+All,score,0,1,3
+All,classes,0,11,21
+All,both,0,11,20
+All,both,0,9,19
+All,classes,0,11,20
+All,both,0,11,20
+All,both,0,9,18
+All,classes,0,12,17
+All,both,0,13,17
+All,both,0,12,17
+All,score,0,2,4
+All,both,0,12,21
+All,classes,0,12,20
+All,both,0,10,19
+All,both,0,10,19
+All,classes,0,10,19
+All,both,0,8,17
+All,both,0,11,16
+All,classes,0,12,16
+All,both,0,11,16
+All,both,0,12,21
+All,both,0,12,19
+All,classes,0,10,19
+All,both,0,12,20
+All,both,0,12,20
+All,classes,0,10,17
+All,both,0,13,19
+All,both,0,14,19
+All,classes,0,13,19
+All,score,0,2,4
+All,score,0,2,5
+All,classes,0,10,13
+All,both,0,10,13
+All,both,0,10,10
+All,classes,0,5,7
+All,both,0,6,8
+All,both,0,5,7
+All,score,0,4,9
+All,both,0,10,14
+All,classes,0,10,14
+All,both,0,8,9
+All,both,0,5,8
+All,classes,0,6,9
+All,both,0,5,8
+All,both,0,10,13
+All,both,0,10,13
+All,classes,0,10,13
+All,both,0,7,11
+All,both,0,8,11
+All,classes,0,7,11
+All,score,0,0,0
+All,score,0,6,11
+All,classes,0,5,9
+All,both,0,6,10
+All,both,0,5,9
+All,score,0,6,11
+All,both,0,5,9
+All,classes,0,6,10
+All,both,0,5,9
+All,both,0,7,8
+All,both,0,8,9
+All,classes,0,7,8
+All,score,0,1,1
+All,score,0,0,0
+All,score,0,1,1
+All,score,0,2,11
+All,score,0,1,1
+All,classes,0,11,18
+All,both,0,12,16
+All,both,0,11,21
+All,classes,0,11,19
+All,both,0,11,19
+All,both,0,11,18
+All,classes,0,13,18
+All,both,0,12,17
+All,both,0,12,18
+All,score,0,3,12
+All,both,0,9,19
+All,classes,0,10,17
+All,both,0,11,18
+All,both,0,9,18
+All,classes,0,9,18
+All,both,0,9,15
+All,both,0,11,15
+All,classes,0,10,15
+All,both,0,10,15
+All,both,0,12,19
+All,both,0,13,17
+All,classes,0,12,22
+All,both,0,12,20
+All,both,0,12,20
+All,classes,0,12,19
+All,both,0,14,19
+All,both,0,13,18
+All,classes,0,13,19
+All,score,0,1,4
+All,score,0,6,13
+All,classes,0,10,12
+All,both,0,10,12
+All,both,0,8,12
+All,classes,0,6,10
+All,both,0,7,11
+All,both,0,9,13
+All,score,0,7,17
+All,both,0,9,13
+All,classes,0,9,13
+All,both,0,7,11
+All,both,0,5,9
+All,classes,0,6,10
+All,both,0,8,12
+All,both,0,10,14
+All,both,0,10,14
+All,classes,0,8,12
+All,both,0,10,13
+All,both,0,9,12
+All,classes,0,9,13
+All,score,0,0,0
+All,score,0,4,10
+All,classes,0,6,9
+All,both,0,5,9
+All,both,0,5,10
+All,score,0,4,10
+All,both,0,6,9
+All,classes,0,5,9
+All,both,0,5,10
+All,both,0,6,6
+All,both,0,5,5
+All,classes,0,5,5
+All,score,0,1,1
+All,score,0,3,3
+All,score,0,2,2
+All,score,0,2,7
+All,score,0,3,3
+All,classes,0,9,12
+All,both,0,12,17
+All,both,0,10,21
+All,classes,0,11,19
+All,both,0,11,19
+All,both,0,12,21
+All,classes,0,12,17
+All,both,0,12,17
+All,both,0,11,19
+All,score,0,5,10
+All,both,0,9,14
+All,classes,0,10,17
+All,both,0,10,18
+All,both,0,9,18
+All,classes,0,9,18
+All,both,0,12,17
+All,both,0,10,16
+All,classes,0,10,16
+All,both,0,9,14
+All,both,0,10,13
+All,both,0,13,18
+All,classes,0,11,22
+All,both,0,12,20
+All,both,0,12,20
+All,classes,0,13,22
+All,both,0,13,18
+All,both,0,13,18
+All,classes,0,12,20
+All,score,0,5,6
+All,score,0,7,16
+All,classes,0,10,14
+All,both,0,10,14
+All,both,0,9,14
+All,classes,0,7,8
+All,both,0,7,8
+All,both,0,10,13
+All,score,0,10,16
+All,both,0,9,12
+All,classes,0,9,12
+All,both,0,8,11
+All,both,0,4,4
+All,classes,0,4,4
+All,both,0,7,10
+All,both,0,9,12
+All,both,0,9,12
+All,classes,0,8,11
+All,both,0,12,16
+All,both,0,12,16
+All,classes,0,9,12
+All,score,0,0,0
+All,score,0,3,9
+All,classes,0,7,10
+All,both,0,7,10
+All,both,0,4,9
+All,score,0,3,9
+All,both,0,7,10
+All,classes,0,7,10
+All,both,0,4,9
+All,both,0,8,10
+All,both,0,8,10
+All,classes,0,5,5
+All,score,0,0,0
+All,score,0,3,6
+All,score,0,3,6
+All,score,0,3,10
+All,score,0,0,0
+All,classes,0,10,15
+All,both,0,10,15
+All,both,0,12,17
+All,classes,0,13,16
+All,both,0,12,15
+All,both,0,12,21
+All,classes,0,12,15
+All,both,0,12,17
+All,both,0,11,19
+All,score,0,3,10
+All,both,0,7,13
+All,classes,0,7,13
+All,both,0,9,19
+All,both,0,10,12
+All,classes,0,9,11
+All,both,0,11,17
+All,both,0,9,11
+All,classes,0,9,16
+All,both,0,8,14
+All,both,0,10,15
+All,both,0,10,15
+All,classes,0,12,17
+All,both,0,13,16
+All,both,0,12,15
+All,classes,0,12,21
+All,both,0,12,15
+All,both,0,12,17
+All,classes,0,11,19
+All,score,0,0,0
+All,score,0,4,12
+All,classes,0,5,10
+All,both,0,4,9
+All,both,0,10,13
+All,classes,0,6,11
+All,both,0,6,7
+All,both,0,9,12
+All,score,0,4,12
+All,both,0,5,10
+All,classes,0,4,9
+All,both,0,10,13
+All,both,0,6,11
+All,classes,0,6,7
+All,both,0,9,12
+All,both,0,9,14
+All,both,0,8,13
+All,classes,0,10,16
+All,both,0,10,14
+All,both,0,10,12
+All,classes,0,11,16
+All,score,0,1,1
+All,score,0,5,11
+All,classes,0,3,3
+All,both,0,3,9
+All,both,0,6,11
+All,score,0,6,11
+All,both,0,2,2
+All,classes,0,2,8
+All,both,0,5,10
+All,both,0,8,13
+All,both,0,8,10
+All,classes,0,5,5
+All,score,0,0,7
+All,score,0,3,8
+All,score,0,3,6
+All,score,0,1,1
+All,score,0,1,1
+All,classes,0,10,17
+All,both,0,9,17
+All,both,0,12,19
+All,classes,0,12,15
+All,both,0,10,16
+All,both,0,9,16
+All,classes,0,13,16
+All,both,0,13,19
+All,both,0,12,17
+All,score,0,2,2
+All,both,0,11,17
+All,classes,0,10,17
+All,both,0,13,19
+All,both,0,13,16
+All,classes,0,11,16
+All,both,0,10,16
+All,both,0,12,15
+All,classes,0,12,18
+All,both,0,11,16
+All,both,0,11,18
+All,both,0,10,18
+All,classes,0,11,19
+All,both,0,13,16
+All,both,0,11,17
+All,classes,0,10,17
+All,both,0,14,17
+All,both,0,14,20
+All,classes,0,13,18
+All,score,0,1,2
+All,score,0,2,2
+All,classes,0,6,15
+All,both,0,4,9
+All,both,0,5,8
+All,classes,0,7,13
+All,both,0,7,12
+All,both,0,4,7
+All,score,0,3,4
+All,both,0,5,15
+All,classes,0,3,9
+All,both,0,4,6
+All,both,0,6,11
+All,classes,0,6,10
+All,both,0,3,5
+All,both,0,8,17
+All,both,0,6,11
+All,classes,0,7,10
+All,both,0,9,15
+All,both,0,9,14
+All,classes,0,6,9
+All,score,0,4,8
+All,score,0,5,15
+All,classes,0,7,11
+All,both,0,7,14
+All,both,0,4,13
+All,score,0,3,9
+All,both,0,5,12
+All,classes,0,5,9
+All,both,0,2,8
+All,both,0,6,11
+All,both,0,6,8
+All,classes,0,3,3
+All,score,0,0,6
+All,score,0,3,8
+All,score,0,3,5
+All,score,0,4,5
+All,score,0,1,1
+All,classes,0,12,21
+All,both,0,13,18
+All,both,0,11,17
+All,classes,0,12,16
+All,both,0,13,17
+All,both,0,14,21
+All,classes,0,14,19
+All,both,0,14,19
+All,both,0,13,19
+All,score,0,5,6
+All,both,0,12,19
+All,classes,0,11,17
+All,both,0,13,17
+All,both,0,10,15
+All,classes,0,11,14
+All,both,0,12,18
+All,both,0,12,16
+All,classes,0,12,16
+All,both,0,11,16
+All,both,0,13,22
+All,both,0,14,19
+All,classes,0,10,16
+All,both,0,13,17
+All,both,0,14,18
+All,classes,0,15,22
+All,both,0,15,20
+All,both,0,15,20
+All,classes,0,14,20
+All,score,0,1,7
+All,score,0,5,13
+All,classes,0,10,17
+All,both,0,9,14
+All,both,0,10,13
+All,classes,0,6,9
+All,both,0,6,9
+All,both,0,7,10
+All,score,0,6,14
+All,both,0,9,14
+All,classes,0,8,14
+All,both,0,9,16
+All,both,0,5,12
+All,classes,0,5,12
+All,both,0,6,13
+All,both,0,9,16
+All,both,0,8,14
+All,classes,0,9,13
+All,both,0,7,11
+All,both,0,7,11
+All,classes,0,6,10
+All,score,0,3,5
+All,score,0,4,13
+All,classes,0,4,12
+All,both,0,4,12
+All,both,0,3,12
+All,score,0,3,9
+All,both,0,3,8
+All,classes,0,3,8
+All,both,0,2,8
+All,both,0,4,4
+All,both,0,4,4
+All,classes,0,3,3
+All,score,0,0,0
+All,score,0,1,1
+All,score,0,1,1
+All,score,0,1,1
+All,score,0,2,4
+All,classes,0,12,17
+All,both,0,11,16
+All,both,0,12,17
+All,classes,0,12,17
+All,both,0,9,16
+All,both,0,11,17
+All,classes,0,13,18
+All,both,0,13,18
+All,both,0,11,16
+All,score,0,3,5
+All,both,0,11,16
+All,classes,0,10,15
+All,both,0,11,16
+All,both,0,11,16
+All,classes,0,8,15
+All,both,0,10,16
+All,both,0,12,17
+All,classes,0,12,17
+All,both,0,10,15
+All,both,0,12,19
+All,both,0,13,19
+All,classes,0,12,16
+All,both,0,14,18
+All,both,0,11,17
+All,classes,0,13,20
+All,both,0,15,19
+All,both,0,15,19
+All,classes,0,13,17
+All,score,0,1,1
+All,score,0,4,13
+All,classes,0,8,13
+All,both,0,5,15
+All,both,0,5,6
+All,classes,0,9,13
+All,both,0,9,13
+All,both,0,9,17
+All,score,0,5,13
+All,both,0,7,12
+All,classes,0,4,14
+All,both,0,4,5
+All,both,0,8,12
+All,classes,0,8,12
+All,both,0,8,16
+All,both,0,8,9
+All,both,0,9,15
+All,classes,0,9,17
+All,both,0,9,10
+All,both,0,9,10
+All,classes,0,11,16
+All,score,0,9,14
+All,score,0,3,10
+All,classes,0,3,4
+All,both,0,3,4
+All,both,0,9,13
+All,score,0,6,15
+All,both,0,8,12
+All,classes,0,8,12
+All,both,0,4,4
+All,both,0,6,12
+All,both,0,6,12
+All,classes,0,6,14
+All,score,0,0,0
+All,score,0,6,11
+All,score,0,6,11
+All,score,0,4,5
+All,score,0,0,0
+All,classes,0,8,15
+All,both,0,10,13
+All,both,0,7,10
+All,classes,0,10,13
+All,both,0,12,16
+All,both,0,9,17
+All,classes,0,13,17
+All,both,0,13,17
+All,both,0,11,16
+All,score,0,4,5
+All,both,0,6,12
+All,classes,0,8,12
+All,both,0,7,11
+All,both,0,8,12
+All,classes,0,10,15
+All,both,0,7,14
+All,both,0,11,16
+All,classes,0,11,16
+All,both,0,9,15
+All,both,0,8,15
+All,both,0,10,13
+All,classes,0,7,10
+All,both,0,10,13
+All,both,0,12,16
+All,classes,0,9,17
+All,both,0,13,17
+All,both,0,13,17
+All,classes,0,11,16
+All,score,0,2,10
+All,score,0,1,9
+All,classes,0,4,11
+All,both,0,6,13
+All,both,0,5,6
+All,classes,0,5,12
+All,both,0,5,12
+All,both,0,7,13
+All,score,0,3,4
+All,both,0,2,2
+All,classes,0,4,4
+All,both,0,5,11
+All,both,0,3,4
+All,classes,0,3,4
+All,both,0,7,12
+All,both,0,5,6
+All,both,0,7,8
+All,classes,0,6,14
+All,both,0,6,8
+All,both,0,6,8
+All,classes,0,8,13
+All,score,0,6,6
+All,score,0,3,10
+All,classes,0,3,4
+All,both,0,3,4
+All,both,0,5,11
+All,score,0,9,14
+All,both,0,3,3
+All,classes,0,3,3
+All,both,0,9,13
+All,both,0,6,12
+All,both,0,6,12
+All,classes,0,2,10
+All,score,0,0,0
+All,score,0,6,11
+All,score,0,6,11
+All,score,0,3,4
+All,score,0,3,3
+All,classes,0,7,9
+All,both,0,9,13
+All,both,0,6,9
+All,classes,0,9,14
+All,both,0,10,15
+All,both,0,8,16
+All,classes,0,12,16
+All,both,0,12,18
+All,both,0,10,15
+All,score,0,2,4
+All,both,0,8,11
+All,classes,0,8,13
+All,both,0,7,11
+All,both,0,8,14
+All,classes,0,9,15
+All,both,0,7,14
+All,both,0,11,16
+All,classes,0,11,16
+All,both,0,9,15
+All,both,0,10,12
+All,both,0,10,14
+All,classes,0,9,12
+All,both,0,10,15
+All,both,0,11,16
+All,classes,0,9,17
+All,both,0,13,17
+All,both,0,13,19
+All,classes,0,11,16
+All,score,0,2,4
+All,score,0,1,1
+All,classes,0,8,12
+All,both,0,9,13
+All,both,0,5,13
+All,classes,0,5,7
+All,both,0,7,14
+All,both,0,9,13
+All,score,0,3,5
+All,both,0,8,12
+All,classes,0,9,13
+All,both,0,5,11
+All,both,0,3,4
+All,classes,0,5,11
+All,both,0,9,13
+All,both,0,7,12
+All,both,0,8,13
+All,classes,0,4,13
+All,both,0,6,8
+All,both,0,6,14
+All,classes,0,8,13
+All,score,0,1,1
+All,score,0,3,11
+All,classes,0,7,12
+All,both,0,5,13
+All,both,0,1,1
+All,score,0,4,12
+All,both,0,6,11
+All,classes,0,4,12
+All,both,0,0,0
+All,both,0,6,12
+All,both,0,4,5
+All,classes,0,4,12
+All,score,0,2,7
+All,score,0,6,11
+All,score,0,4,12
+All,score,0,0,0
+All,score,0,1,3
+All,classes,0,7,13
+All,both,0,7,14
+All,both,0,8,14
+All,classes,0,9,15
+All,both,0,9,15
+All,both,0,7,14
+All,classes,0,13,17
+All,both,0,13,17
+All,both,0,11,17
+All,score,0,1,3
+All,both,0,7,13
+All,classes,0,7,14
+All,both,0,8,14
+All,both,0,9,15
+All,classes,0,9,15
+All,both,0,7,14
+All,both,0,13,17
+All,classes,0,13,17
+All,both,0,11,17
+All,both,0,8,15
+All,both,0,8,16
+All,classes,0,9,14
+All,both,0,10,15
+All,both,0,10,15
+All,classes,0,8,16
+All,both,0,14,17
+All,both,0,14,17
+All,classes,0,12,19
+All,score,0,2,3
+All,score,0,3,9
+All,classes,0,8,15
+All,both,0,8,15
+All,both,0,6,7
+All,classes,0,6,10
+All,both,0,6,10
+All,both,0,8,9
+All,score,0,3,11
+All,both,0,6,13
+All,classes,0,6,13
+All,both,0,4,4
+All,both,0,6,11
+All,classes,0,6,11
+All,both,0,8,8
+All,both,0,9,15
+All,both,0,9,15
+All,classes,0,7,14
+All,both,0,9,9
+All,both,0,9,9
+All,classes,0,11,17
+All,score,0,0,0
+All,score,0,2,10
+All,classes,0,8,12
+All,both,0,8,12
+All,both,0,4,12
+All,score,0,2,10
+All,both,0,8,12
+All,classes,0,8,12
+All,both,0,4,12
+All,both,0,8,13
+All,both,0,8,13
+All,classes,0,4,4
+All,score,0,0,0
+All,score,0,4,9
+All,score,0,4,9
+All,score,0,0,0
+All,score,0,3,13
+All,classes,0,7,15
+All,both,0,5,13
+All,both,0,8,12
+All,classes,0,9,18
+All,both,0,9,18
+All,both,0,7,17
+All,classes,0,12,19
+All,both,0,12,19
+All,both,0,11,18
+All,score,0,3,13
+All,both,0,7,15
+All,classes,0,5,13
+All,both,0,8,12
+All,both,0,9,18
+All,classes,0,9,18
+All,both,0,7,17
+All,both,0,12,19
+All,classes,0,12,19
+All,both,0,11,18
+All,both,0,6,12
+All,both,0,6,12
+All,classes,0,7,15
+All,both,0,8,14
+All,both,0,8,14
+All,classes,0,6,15
+All,both,0,9,12
+All,both,0,9,12
+All,classes,0,8,17
+All,score,0,2,2
+All,score,0,1,6
+All,classes,0,4,10
+All,both,0,4,10
+All,both,0,2,6
+All,classes,0,7,14
+All,both,0,7,14
+All,both,0,6,10
+All,score,0,3,7
+All,both,0,4,10
+All,classes,0,4,10
+All,both,0,2,5
+All,both,0,7,13
+All,classes,0,7,13
+All,both,0,6,9
+All,both,0,5,12
+All,both,0,5,12
+All,classes,0,3,11
+All,both,0,8,16
+All,both,0,8,16
+All,classes,0,7,15
+All,score,0,0,0
+All,score,0,4,10
+All,classes,0,5,9
+All,both,0,5,9
+All,both,0,4,10
+All,score,0,4,10
+All,both,0,5,9
+All,classes,0,5,9
+All,both,0,4,10
+All,both,0,5,9
+All,both,0,5,9
+All,classes,0,4,5
+All,score,0,0,0
+All,score,0,1,7
+All,score,0,1,7
+All,score,0,2,7
+All,score,0,2,3
+All,classes,0,9,14
+All,both,0,10,17
+All,both,0,9,18
+All,classes,0,11,19
+All,both,0,12,19
+All,both,0,10,17
+All,classes,0,14,19
+All,both,0,14,19
+All,both,0,11,18
+All,score,0,2,7
+All,both,0,7,11
+All,classes,0,8,14
+All,both,0,9,13
+All,both,0,11,19
+All,classes,0,12,19
+All,both,0,10,16
+All,both,0,14,16
+All,classes,0,14,16
+All,both,0,13,17
+All,both,0,9,14
+All,both,0,10,17
+All,classes,0,9,18
+All,both,0,13,20
+All,both,0,14,20
+All,classes,0,12,18
+All,both,0,14,19
+All,both,0,14,19
+All,classes,0,13,19
+All,score,0,1,5
+All,score,0,6,10
+All,classes,0,4,10
+All,both,0,7,13
+All,both,0,3,7
+All,classes,0,7,10
+All,both,0,7,10
+All,both,0,6,11
+All,score,0,7,15
+All,both,0,5,11
+All,classes,0,8,14
+All,both,0,2,2
+All,both,0,6,11
+All,classes,0,6,11
+All,both,0,5,6
+All,both,0,10,16
+All,both,0,9,15
+All,classes,0,9,17
+All,both,0,7,7
+All,both,0,7,7
+All,classes,0,6,14
+All,score,0,3,3
+All,score,0,3,10
+All,classes,0,9,13
+All,both,0,9,13
+All,both,0,6,13
+All,score,0,6,13
+All,both,0,10,13
+All,classes,0,10,13
+All,both,0,7,13
+All,both,0,8,13
+All,both,0,8,13
+All,classes,0,3,4
+All,score,0,0,0
+All,score,0,5,10
+All,score,0,5,10
+All,consecutive window,1,4,15
+All,consecutive window,1,9,22
+All,consecutive window,1,4,12
+All,consecutive window,1,4,10
+All,consecutive window,1,0,0
+All,consecutive window,1,9,21
+All,consecutive window,1,5,7
+All,consecutive window,1,3,4
+All,consecutive window,1,10,13
+All,consecutive window,1,1,1
+All,consecutive window,1,5,6
+All,consecutive window,1,6,15
+All,consecutive window,1,3,11
+All,four years apart,4,7,17
+All,four years apart,4,9,19
+All,four years apart,4,11,18
+All,four years apart,4,12,20
+All,four years apart,4,9,21
+All,four years apart,4,9,19
+All,four years apart,4,5,9
+All,four years apart,4,11,14
+All,four years apart,4,6,13
+All,four years apart,4,7,11
+All,consecutive window,1,10,19
+All,consecutive window,1,7,19
+All,consecutive window,1,5,6
+All,consecutive window,1,2,4
+All,consecutive window,1,1,3
+All,consecutive window,1,7,13
+All,consecutive window,1,4,7
+All,consecutive window,1,0,0
+All,consecutive window,1,5,7
+All,consecutive window,1,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,6,15
+All,consecutive window,1,3,6
+All,four years apart,4,10,22
+All,four years apart,4,9,18
+All,four years apart,4,9,16
+All,four years apart,4,10,19
+All,four years apart,4,8,19
+All,four years apart,4,6,15
+All,four years apart,4,7,12
+All,four years apart,4,7,9
+All,four years apart,4,5,12
+All,four years apart,4,7,13
+All,consecutive window,1,4,19
+All,consecutive window,1,9,23
+All,consecutive window,1,4,15
+All,consecutive window,1,4,10
+All,consecutive window,1,3,3
+All,consecutive window,1,10,22
+All,consecutive window,1,5,7
+All,consecutive window,1,4,4
+All,consecutive window,1,10,12
+All,consecutive window,1,2,2
+All,consecutive window,1,3,3
+All,consecutive window,1,4,9
+All,consecutive window,1,6,11
+All,four years apart,4,7,19
+All,four years apart,4,8,17
+All,four years apart,4,13,19
+All,four years apart,4,12,21
+All,four years apart,4,8,20
+All,four years apart,4,9,19
+All,four years apart,4,7,11
+All,four years apart,4,11,13
+All,four years apart,4,9,14
+All,four years apart,4,9,13
+All,consecutive window,1,3,8
+All,consecutive window,1,5,9
+All,consecutive window,1,4,6
+All,consecutive window,1,4,7
+All,consecutive window,1,3,4
+All,consecutive window,1,7,12
+All,consecutive window,1,7,12
+All,consecutive window,1,7,10
+All,consecutive window,1,6,9
+All,consecutive window,1,2,9
+All,consecutive window,1,3,10
+All,consecutive window,1,4,5
+All,consecutive window,1,3,3
+All,four years apart,4,6,11
+All,four years apart,4,6,10
+All,four years apart,4,10,12
+All,four years apart,4,3,7
+All,four years apart,4,10,12
+All,four years apart,4,3,10
+All,four years apart,4,8,13
+All,four years apart,4,2,6
+All,four years apart,4,9,10
+All,four years apart,4,4,9
+All,consecutive window,1,4,7
+All,consecutive window,1,4,5
+All,consecutive window,1,5,8
+All,consecutive window,1,2,3
+All,consecutive window,1,4,6
+All,consecutive window,1,6,10
+All,consecutive window,1,5,13
+All,consecutive window,1,5,13
+All,consecutive window,1,7,12
+All,consecutive window,1,2,2
+All,consecutive window,1,3,9
+All,consecutive window,1,4,6
+All,consecutive window,1,4,7
+All,four years apart,4,7,10
+All,four years apart,4,5,8
+All,four years apart,4,9,10
+All,four years apart,4,3,10
+All,four years apart,4,8,11
+All,four years apart,4,3,11
+All,four years apart,4,5,9
+All,four years apart,4,3,14
+All,four years apart,4,8,8
+All,four years apart,4,5,10
+All,consecutive window,1,2,4
+All,consecutive window,1,4,6
+All,consecutive window,1,4,5
+All,consecutive window,1,5,6
+All,consecutive window,1,10,19
+All,consecutive window,1,9,18
+All,consecutive window,1,2,4
+All,consecutive window,1,8,14
+All,consecutive window,1,5,5
+All,consecutive window,1,2,2
+All,consecutive window,1,1,3
+All,consecutive window,1,2,3
+All,consecutive window,1,4,5
+All,four years apart,4,7,9
+All,four years apart,4,7,17
+All,four years apart,4,10,16
+All,four years apart,4,8,16
+All,four years apart,4,15,21
+All,four years apart,4,8,14
+All,four years apart,4,7,14
+All,four years apart,4,6,12
+All,four years apart,4,8,10
+All,four years apart,4,7,11
+All,consecutive window,1,4,4
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,4,12
+All,consecutive window,1,6,10
+All,consecutive window,1,5,6
+All,consecutive window,1,9,13
+All,consecutive window,1,4,4
+All,consecutive window,1,4,10
+All,consecutive window,1,1,1
+All,consecutive window,1,6,12
+All,consecutive window,1,5,6
+All,four years apart,4,4,4
+All,four years apart,4,4,12
+All,four years apart,4,4,8
+All,four years apart,4,3,5
+All,four years apart,4,8,14
+All,four years apart,4,2,3
+All,four years apart,4,6,7
+All,four years apart,4,0,0
+All,four years apart,4,7,12
+All,four years apart,4,8,11
+All,consecutive window,1,5,7
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,5,12
+All,consecutive window,1,5,12
+All,consecutive window,1,0,0
+All,consecutive window,1,7,9
+All,consecutive window,1,7,11
+All,consecutive window,1,9,13
+All,consecutive window,1,0,0
+All,consecutive window,1,6,12
+All,consecutive window,1,6,7
+All,four years apart,4,5,7
+All,four years apart,4,5,12
+All,four years apart,4,0,0
+All,four years apart,4,0,0
+All,four years apart,4,7,9
+All,four years apart,4,3,3
+All,four years apart,4,3,5
+All,four years apart,4,3,5
+All,four years apart,4,10,15
+All,four years apart,4,9,13
+All,consecutive window,1,3,5
+All,consecutive window,1,3,11
+All,consecutive window,1,2,3
+All,consecutive window,1,3,3
+All,consecutive window,1,2,2
+All,consecutive window,1,2,2
+All,consecutive window,1,0,0
+All,consecutive window,1,4,5
+All,consecutive window,1,4,4
+All,consecutive window,1,2,2
+All,consecutive window,1,2,2
+All,consecutive window,1,2,2
+All,consecutive window,1,4,4
+All,four years apart,4,7,17
+All,four years apart,4,6,14
+All,four years apart,4,5,6
+All,four years apart,4,3,3
+All,four years apart,4,6,7
+All,four years apart,4,4,5
+All,four years apart,4,6,7
+All,four years apart,4,4,5
+All,four years apart,4,6,6
+All,four years apart,4,2,2
+All,consecutive window,1,2,2
+All,consecutive window,1,0,0
+All,consecutive window,1,1,1
+All,consecutive window,1,1,4
+All,consecutive window,1,0,7
+All,consecutive window,1,2,2
+All,consecutive window,1,2,7
+All,consecutive window,1,2,7
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,7,13
+All,consecutive window,1,5,12
+All,four years apart,4,4,6
+All,four years apart,4,2,7
+All,four years apart,4,4,9
+All,four years apart,4,3,3
+All,four years apart,4,2,8
+All,four years apart,4,2,2
+All,four years apart,4,0,0
+All,four years apart,4,4,9
+All,four years apart,4,5,12
+All,four years apart,4,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,1,1
+All,consecutive window,1,1,1
+All,consecutive window,1,2,5
+All,consecutive window,1,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,2,4
+All,consecutive window,1,2,7
+All,consecutive window,1,0,0
+All,consecutive window,1,2,7
+All,consecutive window,1,4,9
+All,consecutive window,1,7,13
+All,consecutive window,1,5,12
+All,four years apart,4,4,6
+All,four years apart,4,2,5
+All,four years apart,4,5,7
+All,four years apart,4,2,2
+All,four years apart,4,2,8
+All,four years apart,4,2,8
+All,four years apart,4,2,4
+All,four years apart,4,4,9
+All,four years apart,4,5,12
+All,four years apart,4,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,1,1
+All,consecutive window,1,0,0
+All,consecutive window,1,2,2
+All,consecutive window,1,0,0
+All,consecutive window,1,3,12
+All,consecutive window,1,0,0
+All,consecutive window,1,0,0
+All,consecutive window,1,4,12
+All,consecutive window,1,2,2
+All,consecutive window,1,1,1
+All,four years apart,4,3,3
+All,four years apart,4,1,1
+All,four years apart,4,3,3
+All,four years apart,4,3,3
+All,four years apart,4,5,13
+All,four years apart,4,5,13
+All,four years apart,4,3,12
+All,four years apart,4,3,3
+All,four years apart,4,2,11
+All,four years apart,4,1,10
+BHS,score,0,6,15
+BHS,score,0,1,1
+BHS,classes,0,15,22
+BHS,both,0,16,22
+BHS,both,0,14,22
+BHS,classes,0,17,21
+BHS,both,0,18,22
+BHS,both,0,13,20
+BHS,classes,0,15,20
+BHS,both,0,16,20
+BHS,both,0,16,20
+BHS,score,0,7,16
+BHS,both,0,11,13
+BHS,classes,0,12,16
+BHS,both,0,10,15
+BHS,both,0,13,19
+BHS,classes,0,14,17
+BHS,both,0,11,16
+BHS,both,0,13,18
+BHS,classes,0,14,18
+BHS,both,0,14,17
+BHS,both,0,16,23
+BHS,both,0,17,23
+BHS,classes,0,15,23
+BHS,both,0,18,22
+BHS,both,0,19,23
+BHS,classes,0,14,21
+BHS,both,0,16,21
+BHS,both,0,17,21
+BHS,classes,0,17,21
+BHS,score,0,5,9
+BHS,score,0,7,12
+BHS,classes,0,8,14
+BHS,both,0,7,11
+BHS,both,0,4,7
+BHS,classes,0,6,12
+BHS,both,0,7,13
+BHS,both,0,7,11
+BHS,score,0,2,5
+BHS,both,0,5,9
+BHS,classes,0,4,11
+BHS,both,0,7,10
+BHS,both,0,5,11
+BHS,classes,0,6,12
+BHS,both,0,6,12
+BHS,both,0,5,12
+BHS,both,0,6,12
+BHS,classes,0,7,11
+BHS,both,0,7,14
+BHS,both,0,8,14
+BHS,classes,0,8,14
+BHS,score,0,1,7
+BHS,score,0,6,13
+BHS,classes,0,4,6
+BHS,both,0,5,7
+BHS,both,0,3,8
+BHS,score,0,7,13
+BHS,both,0,3,7
+BHS,classes,0,4,7
+BHS,both,0,2,2
+BHS,both,0,4,10
+BHS,both,0,5,11
+BHS,classes,0,5,12
+BHS,score,0,1,1
+BHS,score,0,1,6
+BHS,score,0,2,6
+BHS,score,0,3,3
+BHS,score,0,3,5
+BHS,classes,0,7,12
+BHS,both,0,7,12
+BHS,both,0,6,11
+BHS,classes,0,13,20
+BHS,both,0,13,20
+BHS,both,0,8,15
+BHS,classes,0,12,19
+BHS,both,0,13,19
+BHS,both,0,13,18
+BHS,score,0,4,6
+BHS,both,0,4,9
+BHS,classes,0,4,9
+BHS,both,0,3,8
+BHS,both,0,10,17
+BHS,classes,0,10,17
+BHS,both,0,7,13
+BHS,both,0,9,16
+BHS,classes,0,10,16
+BHS,both,0,10,15
+BHS,both,0,8,14
+BHS,both,0,8,14
+BHS,classes,0,7,13
+BHS,both,0,12,20
+BHS,both,0,12,20
+BHS,classes,0,7,16
+BHS,both,0,11,19
+BHS,both,0,12,19
+BHS,classes,0,12,17
+BHS,score,0,0,0
+BHS,score,0,1,4
+BHS,classes,0,8,12
+BHS,both,0,8,12
+BHS,both,0,5,6
+BHS,classes,0,7,11
+BHS,both,0,8,12
+BHS,both,0,8,11
+BHS,score,0,1,4
+BHS,both,0,8,12
+BHS,classes,0,8,12
+BHS,both,0,5,6
+BHS,both,0,7,11
+BHS,classes,0,8,12
+BHS,both,0,8,11
+BHS,both,0,7,14
+BHS,both,0,7,14
+BHS,classes,0,4,7
+BHS,both,0,6,13
+BHS,both,0,7,13
+BHS,classes,0,7,12
+BHS,score,0,0,0
+BHS,score,0,5,9
+BHS,classes,0,3,5
+BHS,both,0,4,6
+BHS,both,0,2,7
+BHS,score,0,5,9
+BHS,both,0,3,5
+BHS,classes,0,4,6
+BHS,both,0,2,7
+BHS,both,0,6,12
+BHS,both,0,7,13
+BHS,classes,0,7,11
+BHS,score,0,1,1
+BHS,score,0,1,5
+BHS,score,0,2,6
+BHS,score,0,0,0
+BHS,score,0,2,6
+BHS,classes,0,11,15
+BHS,both,0,11,16
+BHS,both,0,12,17
+BHS,classes,0,14,20
+BHS,both,0,14,20
+BHS,both,0,14,20
+BHS,classes,0,11,18
+BHS,both,0,13,19
+BHS,both,0,11,16
+BHS,score,0,2,6
+BHS,both,0,11,15
+BHS,classes,0,11,16
+BHS,both,0,12,17
+BHS,both,0,14,20
+BHS,classes,0,14,20
+BHS,both,0,14,20
+BHS,both,0,11,18
+BHS,classes,0,13,19
+BHS,both,0,11,16
+BHS,both,0,11,16
+BHS,both,0,11,16
+BHS,classes,0,12,17
+BHS,both,0,14,20
+BHS,both,0,14,20
+BHS,classes,0,14,20
+BHS,both,0,13,19
+BHS,both,0,15,21
+BHS,classes,0,13,17
+BHS,score,0,2,5
+BHS,score,0,3,6
+BHS,classes,0,5,13
+BHS,both,0,5,13
+BHS,both,0,5,13
+BHS,classes,0,8,14
+BHS,both,0,8,14
+BHS,both,0,6,11
+BHS,score,0,1,1
+BHS,both,0,5,11
+BHS,classes,0,5,11
+BHS,both,0,5,11
+BHS,both,0,8,13
+BHS,classes,0,8,14
+BHS,both,0,6,10
+BHS,both,0,6,12
+BHS,both,0,6,12
+BHS,classes,0,6,12
+BHS,both,0,9,14
+BHS,both,0,9,15
+BHS,classes,0,7,11
+BHS,score,0,0,0
+BHS,score,0,2,3
+BHS,classes,0,3,5
+BHS,both,0,3,3
+BHS,both,0,3,8
+BHS,score,0,2,3
+BHS,both,0,3,5
+BHS,classes,0,3,3
+BHS,both,0,3,8
+BHS,both,0,5,8
+BHS,both,0,5,6
+BHS,classes,0,3,8
+BHS,score,0,2,4
+BHS,score,0,2,6
+BHS,score,0,2,7
+BHS,score,0,0,0
+BHS,score,0,7,15
+BHS,classes,0,9,14
+BHS,both,0,9,16
+BHS,both,0,11,20
+BHS,classes,0,12,19
+BHS,both,0,12,19
+BHS,both,0,14,22
+BHS,classes,0,14,20
+BHS,both,0,15,20
+BHS,both,0,13,20
+BHS,score,0,7,15
+BHS,both,0,9,14
+BHS,classes,0,9,16
+BHS,both,0,11,20
+BHS,both,0,12,19
+BHS,classes,0,12,19
+BHS,both,0,14,22
+BHS,both,0,14,20
+BHS,classes,0,15,20
+BHS,both,0,13,20
+BHS,both,0,10,16
+BHS,both,0,10,16
+BHS,classes,0,12,19
+BHS,both,0,13,18
+BHS,both,0,13,18
+BHS,classes,0,15,20
+BHS,both,0,13,18
+BHS,both,0,14,18
+BHS,classes,0,12,17
+BHS,score,0,0,3
+BHS,score,0,4,11
+BHS,classes,0,5,13
+BHS,both,0,5,13
+BHS,both,0,5,15
+BHS,classes,0,7,14
+BHS,both,0,8,14
+BHS,both,0,6,14
+BHS,score,0,4,8
+BHS,both,0,5,11
+BHS,classes,0,5,11
+BHS,both,0,5,13
+BHS,both,0,7,13
+BHS,classes,0,8,14
+BHS,both,0,6,13
+BHS,both,0,7,12
+BHS,both,0,7,12
+BHS,classes,0,7,12
+BHS,both,0,9,14
+BHS,both,0,10,15
+BHS,classes,0,8,14
+BHS,score,0,0,0
+BHS,score,0,6,8
+BHS,classes,0,2,2
+BHS,both,0,3,3
+BHS,both,0,3,3
+BHS,score,0,6,8
+BHS,both,0,2,2
+BHS,classes,0,3,3
+BHS,both,0,3,3
+BHS,both,0,8,10
+BHS,both,0,9,11
+BHS,classes,0,7,9
+BHS,score,0,1,1
+BHS,score,0,1,1
+BHS,score,0,2,2
+BHS,score,0,3,9
+BHS,score,0,3,14
+BHS,classes,0,12,14
+BHS,both,0,12,14
+BHS,both,0,12,14
+BHS,classes,0,8,17
+BHS,both,0,8,17
+BHS,both,0,9,13
+BHS,classes,0,9,17
+BHS,both,0,9,17
+BHS,both,0,8,17
+BHS,score,0,6,16
+BHS,both,0,15,19
+BHS,classes,0,15,19
+BHS,both,0,15,19
+BHS,both,0,9,14
+BHS,classes,0,9,14
+BHS,both,0,10,16
+BHS,both,0,10,15
+BHS,classes,0,10,15
+BHS,both,0,9,14
+BHS,both,0,13,20
+BHS,both,0,13,20
+BHS,classes,0,13,20
+BHS,both,0,11,18
+BHS,both,0,11,18
+BHS,classes,0,10,16
+BHS,both,0,12,19
+BHS,both,0,12,19
+BHS,classes,0,11,18
+BHS,score,0,0,0
+BHS,score,0,0,0
+BHS,classes,0,8,15
+BHS,both,0,8,15
+BHS,both,0,9,10
+BHS,classes,0,9,15
+BHS,both,0,9,15
+BHS,both,0,8,15
+BHS,score,0,0,0
+BHS,both,0,8,15
+BHS,classes,0,8,15
+BHS,both,0,9,10
+BHS,both,0,9,15
+BHS,classes,0,9,15
+BHS,both,0,8,15
+BHS,both,0,8,15
+BHS,both,0,8,15
+BHS,classes,0,9,10
+BHS,both,0,9,15
+BHS,both,0,9,15
+BHS,classes,0,8,15
+BHS,score,0,0,0
+BHS,score,0,7,12
+BHS,classes,0,1,1
+BHS,both,0,1,1
+BHS,both,0,0,0
+BHS,score,0,7,12
+BHS,both,0,1,1
+BHS,classes,0,1,1
+BHS,both,0,0,0
+BHS,both,0,8,12
+BHS,both,0,8,12
+BHS,classes,0,7,12
+BHS,score,0,0,0
+BHS,score,0,1,1
+BHS,score,0,1,1
+BHS,score,0,0,0
+BHS,score,0,1,1
+BHS,classes,0,11,13
+BHS,both,0,10,12
+BHS,both,0,11,15
+BHS,classes,0,8,16
+BHS,both,0,9,18
+BHS,both,0,10,14
+BHS,classes,0,9,18
+BHS,both,0,10,18
+BHS,both,0,9,18
+BHS,score,0,1,1
+BHS,both,0,11,13
+BHS,classes,0,10,12
+BHS,both,0,11,15
+BHS,both,0,8,16
+BHS,classes,0,9,18
+BHS,both,0,10,14
+BHS,both,0,9,18
+BHS,classes,0,10,18
+BHS,both,0,9,18
+BHS,both,0,12,14
+BHS,both,0,11,13
+BHS,classes,0,12,16
+BHS,both,0,9,17
+BHS,both,0,10,19
+BHS,classes,0,11,15
+BHS,both,0,10,19
+BHS,both,0,11,19
+BHS,classes,0,10,19
+BHS,score,0,1,1
+BHS,score,0,2,3
+BHS,classes,0,7,13
+BHS,both,0,8,15
+BHS,both,0,7,8
+BHS,classes,0,8,15
+BHS,both,0,9,15
+BHS,both,0,8,15
+BHS,score,0,3,4
+BHS,both,0,6,12
+BHS,classes,0,7,14
+BHS,both,0,6,7
+BHS,both,0,7,14
+BHS,classes,0,8,14
+BHS,both,0,7,14
+BHS,both,0,9,15
+BHS,both,0,10,17
+BHS,classes,0,9,11
+BHS,both,0,10,17
+BHS,both,0,11,17
+BHS,classes,0,10,17
+BHS,score,0,1,2
+BHS,score,0,6,10
+BHS,classes,0,1,2
+BHS,both,0,2,3
+BHS,both,0,1,2
+BHS,score,0,7,12
+BHS,both,0,0,0
+BHS,classes,0,1,1
+BHS,both,0,0,0
+BHS,both,0,7,12
+BHS,both,0,8,12
+BHS,classes,0,7,12
+BHS,score,0,1,1
+BHS,score,0,0,0
+BHS,score,0,1,1
+BHS,score,0,1,2
+BHS,score,0,3,4
+BHS,classes,0,13,15
+BHS,both,0,13,15
+BHS,both,0,13,15
+BHS,classes,0,12,20
+BHS,both,0,10,18
+BHS,both,0,11,18
+BHS,classes,0,9,18
+BHS,both,0,10,18
+BHS,both,0,9,18
+BHS,score,0,2,3
+BHS,both,0,12,14
+BHS,classes,0,12,14
+BHS,both,0,12,14
+BHS,both,0,11,19
+BHS,classes,0,9,17
+BHS,both,0,10,17
+BHS,both,0,8,17
+BHS,classes,0,9,17
+BHS,both,0,8,17
+BHS,both,0,14,16
+BHS,both,0,14,16
+BHS,classes,0,14,16
+BHS,both,0,13,21
+BHS,both,0,11,19
+BHS,classes,0,12,19
+BHS,both,0,10,19
+BHS,both,0,11,19
+BHS,classes,0,10,19
+BHS,score,0,0,0
+BHS,score,0,0,0
+BHS,classes,0,7,12
+BHS,both,0,9,15
+BHS,both,0,6,9
+BHS,classes,0,8,15
+BHS,both,0,9,15
+BHS,both,0,8,15
+BHS,score,0,0,0
+BHS,both,0,7,12
+BHS,classes,0,9,15
+BHS,both,0,6,9
+BHS,both,0,8,15
+BHS,classes,0,9,15
+BHS,both,0,8,15
+BHS,both,0,7,12
+BHS,both,0,9,15
+BHS,classes,0,6,9
+BHS,both,0,8,15
+BHS,both,0,9,15
+BHS,classes,0,8,15
+BHS,score,0,2,3
+BHS,score,0,3,5
+BHS,classes,0,3,4
+BHS,both,0,2,3
+BHS,both,0,3,4
+BHS,score,0,5,8
+BHS,both,0,1,1
+BHS,classes,0,0,0
+BHS,both,0,1,1
+BHS,both,0,6,9
+BHS,both,0,5,8
+BHS,classes,0,6,9
+BHS,score,0,1,1
+BHS,score,0,0,0
+BHS,score,0,1,1
+BHS,score,0,0,0
+BHS,score,0,6,8
+BHS,classes,0,10,15
+BHS,both,0,10,15
+BHS,both,0,11,17
+BHS,classes,0,9,13
+BHS,both,0,9,13
+BHS,both,0,11,15
+BHS,classes,0,9,14
+BHS,both,0,9,14
+BHS,both,0,8,13
+BHS,score,0,6,8
+BHS,both,0,10,15
+BHS,classes,0,10,15
+BHS,both,0,11,17
+BHS,both,0,9,13
+BHS,classes,0,9,13
+BHS,both,0,11,15
+BHS,both,0,9,14
+BHS,classes,0,9,14
+BHS,both,0,8,13
+BHS,both,0,12,18
+BHS,both,0,12,18
+BHS,classes,0,11,20
+BHS,both,0,13,18
+BHS,both,0,13,18
+BHS,classes,0,15,20
+BHS,both,0,13,18
+BHS,both,0,13,18
+BHS,classes,0,12,18
+BHS,score,0,0,0
+BHS,score,0,3,4
+BHS,classes,0,7,13
+BHS,both,0,7,13
+BHS,both,0,5,12
+BHS,classes,0,7,14
+BHS,both,0,7,14
+BHS,both,0,6,14
+BHS,score,0,3,4
+BHS,both,0,7,13
+BHS,classes,0,7,13
+BHS,both,0,5,12
+BHS,both,0,7,14
+BHS,classes,0,7,14
+BHS,both,0,6,14
+BHS,both,0,10,16
+BHS,both,0,10,16
+BHS,classes,0,8,15
+BHS,both,0,10,17
+BHS,both,0,10,17
+BHS,classes,0,9,17
+BHS,score,0,0,0
+BHS,score,0,2,3
+BHS,classes,0,4,5
+BHS,both,0,4,5
+BHS,both,0,3,4
+BHS,score,0,2,3
+BHS,both,0,4,5
+BHS,classes,0,4,5
+BHS,both,0,3,4
+BHS,both,0,6,7
+BHS,both,0,6,7
+BHS,classes,0,5,6
+BHS,score,0,0,0
+BHS,score,0,1,1
+BHS,score,0,1,1
+BHS,score,0,3,10
+BHS,score,0,1,1
+BHS,classes,0,7,14
+BHS,both,0,7,14
+BHS,both,0,7,14
+BHS,classes,0,10,13
+BHS,both,0,12,16
+BHS,both,0,9,17
+BHS,classes,0,12,16
+BHS,both,0,12,16
+BHS,both,0,10,16
+BHS,score,0,4,11
+BHS,both,0,8,14
+BHS,classes,0,8,14
+BHS,both,0,8,14
+BHS,both,0,9,14
+BHS,classes,0,9,14
+BHS,both,0,8,18
+BHS,both,0,9,14
+BHS,classes,0,9,14
+BHS,both,0,9,15
+BHS,both,0,8,15
+BHS,both,0,8,15
+BHS,classes,0,8,15
+BHS,both,0,11,14
+BHS,both,0,13,17
+BHS,classes,0,10,18
+BHS,both,0,13,17
+BHS,both,0,13,17
+BHS,classes,0,11,17
+BHS,score,0,0,0
+BHS,score,0,2,7
+BHS,classes,0,9,13
+BHS,both,0,11,16
+BHS,both,0,4,12
+BHS,classes,0,9,15
+BHS,both,0,9,15
+BHS,both,0,7,12
+BHS,score,0,2,7
+BHS,both,0,9,13
+BHS,classes,0,11,16
+BHS,both,0,4,12
+BHS,both,0,9,15
+BHS,classes,0,9,15
+BHS,both,0,7,12
+BHS,both,0,11,15
+BHS,both,0,13,17
+BHS,classes,0,6,17
+BHS,both,0,11,16
+BHS,both,0,11,16
+BHS,classes,0,9,14
+BHS,score,0,2,3
+BHS,score,0,7,12
+BHS,classes,0,4,5
+BHS,both,0,4,5
+BHS,both,0,4,5
+BHS,score,0,9,12
+BHS,both,0,2,2
+BHS,classes,0,2,2
+BHS,both,0,4,4
+BHS,both,0,7,10
+BHS,both,0,7,10
+BHS,classes,0,7,11
+BHS,score,0,0,0
+BHS,score,0,2,3
+BHS,score,0,2,3
+BHS,score,0,5,15
+BHS,score,0,3,7
+BHS,classes,0,6,15
+BHS,both,0,7,14
+BHS,both,0,5,15
+BHS,classes,0,9,14
+BHS,both,0,11,16
+BHS,both,0,7,11
+BHS,classes,0,11,16
+BHS,both,0,11,16
+BHS,both,0,10,15
+BHS,score,0,6,14
+BHS,both,0,9,14
+BHS,classes,0,8,12
+BHS,both,0,10,12
+BHS,both,0,10,14
+BHS,classes,0,10,14
+BHS,both,0,12,16
+BHS,both,0,12,15
+BHS,classes,0,12,15
+BHS,both,0,11,16
+BHS,both,0,9,16
+BHS,both,0,10,15
+BHS,classes,0,8,17
+BHS,both,0,12,17
+BHS,both,0,14,20
+BHS,classes,0,10,18
+BHS,both,0,14,20
+BHS,both,0,14,20
+BHS,classes,0,13,18
+BHS,score,0,1,2
+BHS,score,0,3,6
+BHS,classes,0,5,10
+BHS,both,0,7,13
+BHS,both,0,3,14
+BHS,classes,0,9,14
+BHS,both,0,9,14
+BHS,both,0,6,12
+BHS,score,0,4,8
+BHS,both,0,4,10
+BHS,classes,0,6,13
+BHS,both,0,4,13
+BHS,both,0,8,14
+BHS,classes,0,8,14
+BHS,both,0,5,12
+BHS,both,0,6,10
+BHS,both,0,8,13
+BHS,classes,0,4,13
+BHS,both,0,8,12
+BHS,both,0,8,12
+BHS,classes,0,7,12
+BHS,score,0,2,3
+BHS,score,0,6,12
+BHS,classes,0,4,5
+BHS,both,0,4,5
+BHS,both,0,3,4
+BHS,score,0,8,11
+BHS,both,0,2,2
+BHS,classes,0,2,2
+BHS,both,0,3,5
+BHS,both,0,8,11
+BHS,both,0,8,11
+BHS,classes,0,7,13
+BHS,score,0,0,0
+BHS,score,0,5,6
+BHS,score,0,5,6
+BHS,score,0,1,1
+BHS,score,0,4,6
+BHS,classes,0,9,19
+BHS,both,0,9,19
+BHS,both,0,11,19
+BHS,classes,0,10,12
+BHS,both,0,11,12
+BHS,both,0,8,14
+BHS,classes,0,13,14
+BHS,both,0,14,14
+BHS,both,0,11,14
+BHS,score,0,5,7
+BHS,both,0,10,19
+BHS,classes,0,10,19
+BHS,both,0,12,19
+BHS,both,0,9,11
+BHS,classes,0,10,11
+BHS,both,0,9,14
+BHS,both,0,12,13
+BHS,classes,0,13,13
+BHS,both,0,10,13
+BHS,both,0,9,20
+BHS,both,0,9,20
+BHS,classes,0,11,19
+BHS,both,0,12,16
+BHS,both,0,13,16
+BHS,classes,0,8,16
+BHS,both,0,15,17
+BHS,both,0,16,17
+BHS,classes,0,13,18
+BHS,score,0,0,0
+BHS,score,0,2,8
+BHS,classes,0,9,13
+BHS,both,0,10,14
+BHS,both,0,5,12
+BHS,classes,0,10,15
+BHS,both,0,11,16
+BHS,both,0,10,14
+BHS,score,0,2,8
+BHS,both,0,9,13
+BHS,classes,0,10,14
+BHS,both,0,5,12
+BHS,both,0,10,15
+BHS,classes,0,11,16
+BHS,both,0,10,14
+BHS,both,0,9,15
+BHS,both,0,10,16
+BHS,classes,0,5,6
+BHS,both,0,10,15
+BHS,both,0,11,16
+BHS,classes,0,10,16
+BHS,score,0,1,1
+BHS,score,0,6,11
+BHS,classes,0,3,4
+BHS,both,0,4,5
+BHS,both,0,1,2
+BHS,score,0,7,12
+BHS,both,0,4,5
+BHS,classes,0,3,4
+BHS,both,0,2,3
+BHS,both,0,9,12
+BHS,both,0,10,13
+BHS,classes,0,7,13
+BHS,score,0,1,1
+BHS,score,0,4,6
+BHS,score,0,5,7
+BHS,score,0,1,1
+BHS,score,0,1,1
+BHS,classes,0,14,20
+BHS,both,0,14,20
+BHS,both,0,13,22
+BHS,classes,0,10,15
+BHS,both,0,9,14
+BHS,both,0,12,21
+BHS,classes,0,11,18
+BHS,both,0,9,17
+BHS,both,0,12,17
+BHS,score,0,2,2
+BHS,both,0,13,19
+BHS,classes,0,13,19
+BHS,both,0,12,21
+BHS,both,0,9,14
+BHS,classes,0,8,13
+BHS,both,0,11,20
+BHS,both,0,10,17
+BHS,classes,0,8,16
+BHS,both,0,11,16
+BHS,both,0,15,21
+BHS,both,0,15,21
+BHS,classes,0,14,23
+BHS,both,0,11,16
+BHS,both,0,10,15
+BHS,classes,0,13,22
+BHS,both,0,12,19
+BHS,both,0,10,18
+BHS,classes,0,13,18
+BHS,score,0,0,0
+BHS,score,0,1,10
+BHS,classes,0,6,9
+BHS,both,0,7,9
+BHS,both,0,2,13
+BHS,classes,0,11,14
+BHS,both,0,13,17
+BHS,both,0,6,10
+BHS,score,0,1,10
+BHS,both,0,6,9
+BHS,classes,0,7,9
+BHS,both,0,2,13
+BHS,both,0,11,14
+BHS,classes,0,13,17
+BHS,both,0,6,10
+BHS,both,0,5,13
+BHS,both,0,6,13
+BHS,classes,0,1,3
+BHS,both,0,10,10
+BHS,both,0,12,15
+BHS,classes,0,5,12
+BHS,score,0,1,1
+BHS,score,0,4,11
+BHS,classes,0,5,10
+BHS,both,0,7,12
+BHS,both,0,4,11
+BHS,score,0,5,12
+BHS,both,0,6,10
+BHS,classes,0,6,11
+BHS,both,0,5,11
+BHS,both,0,9,10
+BHS,both,0,11,14
+BHS,classes,0,4,12
+BHS,score,0,2,5
+BHS,score,0,7,10
+BHS,score,0,7,8
+BHS,score,0,0,0
+BHS,score,0,4,5
+BHS,classes,0,7,15
+BHS,both,0,7,15
+BHS,both,0,7,15
+BHS,classes,0,9,16
+BHS,both,0,9,16
+BHS,both,0,7,13
+BHS,classes,0,12,17
+BHS,both,0,12,17
+BHS,both,0,9,15
+BHS,score,0,4,5
+BHS,both,0,7,15
+BHS,classes,0,7,15
+BHS,both,0,7,15
+BHS,both,0,9,16
+BHS,classes,0,9,16
+BHS,both,0,7,13
+BHS,both,0,12,17
+BHS,classes,0,12,17
+BHS,both,0,9,15
+BHS,both,0,11,19
+BHS,both,0,11,19
+BHS,classes,0,11,19
+BHS,both,0,13,20
+BHS,both,0,13,20
+BHS,classes,0,9,16
+BHS,both,0,14,20
+BHS,both,0,14,20
+BHS,classes,0,13,19
+BHS,score,0,0,0
+BHS,score,0,0,0
+BHS,classes,0,2,3
+BHS,both,0,2,3
+BHS,both,0,4,10
+BHS,classes,0,7,10
+BHS,both,0,7,10
+BHS,both,0,2,6
+BHS,score,0,0,0
+BHS,both,0,2,3
+BHS,classes,0,2,3
+BHS,both,0,4,10
+BHS,both,0,7,10
+BHS,classes,0,7,10
+BHS,both,0,2,6
+BHS,both,0,2,3
+BHS,both,0,2,3
+BHS,classes,0,4,10
+BHS,both,0,7,10
+BHS,both,0,7,10
+BHS,classes,0,2,6
+BHS,score,0,0,0
+BHS,score,0,6,10
+BHS,classes,0,5,9
+BHS,both,0,5,9
+BHS,both,0,0,5
+BHS,score,0,6,10
+BHS,both,0,5,9
+BHS,classes,0,5,9
+BHS,both,0,0,5
+BHS,both,0,9,14
+BHS,both,0,9,14
+BHS,classes,0,6,13
+BHS,score,0,0,0
+BHS,score,0,5,5
+BHS,score,0,5,5
+BHS,score,0,1,1
+BHS,score,0,1,1
+BHS,classes,0,12,15
+BHS,both,0,11,15
+BHS,both,0,10,14
+BHS,classes,0,12,16
+BHS,both,0,12,16
+BHS,both,0,10,16
+BHS,classes,0,14,19
+BHS,both,0,13,19
+BHS,both,0,12,15
+BHS,score,0,2,2
+BHS,both,0,11,14
+BHS,classes,0,10,14
+BHS,both,0,9,13
+BHS,both,0,11,15
+BHS,classes,0,11,15
+BHS,both,0,9,15
+BHS,both,0,13,18
+BHS,classes,0,12,18
+BHS,both,0,11,14
+BHS,both,0,13,16
+BHS,both,0,12,16
+BHS,classes,0,11,15
+BHS,both,0,13,17
+BHS,both,0,13,17
+BHS,classes,0,11,17
+BHS,both,0,15,20
+BHS,both,0,14,20
+BHS,classes,0,13,16
+BHS,score,0,1,2
+BHS,score,0,4,11
+BHS,classes,0,2,3
+BHS,both,0,2,3
+BHS,both,0,6,11
+BHS,classes,0,8,13
+BHS,both,0,7,13
+BHS,both,0,6,12
+BHS,score,0,5,10
+BHS,both,0,1,1
+BHS,classes,0,1,1
+BHS,both,0,5,9
+BHS,both,0,7,11
+BHS,classes,0,6,11
+BHS,both,0,5,12
+BHS,both,0,6,10
+BHS,both,0,6,10
+BHS,classes,0,8,12
+BHS,both,0,12,16
+BHS,both,0,11,16
+BHS,classes,0,10,14
+BHS,score,0,0,0
+BHS,score,0,6,10
+BHS,classes,0,6,10
+BHS,both,0,5,10
+BHS,both,0,4,11
+BHS,score,0,6,10
+BHS,both,0,6,10
+BHS,classes,0,5,10
+BHS,both,0,4,11
+BHS,both,0,8,12
+BHS,both,0,7,12
+BHS,classes,0,6,10
+BHS,score,0,1,1
+BHS,score,0,6,10
+BHS,score,0,5,10
+BHS,consecutive window,1,11,20
+BHS,consecutive window,1,9,14
+BHS,consecutive window,1,8,8
+BHS,consecutive window,1,8,14
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,3,12
+BHS,consecutive window,1,7,13
+BHS,consecutive window,1,3,7
+BHS,consecutive window,1,5,16
+BHS,consecutive window,1,7,18
+BHS,consecutive window,1,9,14
+BHS,consecutive window,1,5,12
+BHS,four years apart,4,12,22
+BHS,four years apart,4,10,16
+BHS,four years apart,4,5,13
+BHS,four years apart,4,6,13
+BHS,four years apart,4,9,17
+BHS,four years apart,4,7,14
+BHS,four years apart,4,10,22
+BHS,four years apart,4,6,16
+BHS,four years apart,4,6,9
+BHS,four years apart,4,10,19
+BHS,consecutive window,1,6,6
+BHS,consecutive window,1,6,11
+BHS,consecutive window,1,8,8
+BHS,consecutive window,1,9,16
+BHS,consecutive window,1,6,12
+BHS,consecutive window,1,1,2
+BHS,consecutive window,1,2,11
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,5,12
+BHS,consecutive window,1,5,11
+BHS,consecutive window,1,9,19
+BHS,consecutive window,1,8,13
+BHS,consecutive window,1,4,11
+BHS,four years apart,4,9,9
+BHS,four years apart,4,9,15
+BHS,four years apart,4,4,13
+BHS,four years apart,4,6,13
+BHS,four years apart,4,9,10
+BHS,four years apart,4,8,18
+BHS,four years apart,4,10,20
+BHS,four years apart,4,7,16
+BHS,four years apart,4,7,14
+BHS,four years apart,4,8,18
+BHS,consecutive window,1,11,18
+BHS,consecutive window,1,6,13
+BHS,consecutive window,1,7,16
+BHS,consecutive window,1,8,19
+BHS,consecutive window,1,5,16
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,6,15
+BHS,consecutive window,1,6,14
+BHS,consecutive window,1,7,14
+BHS,consecutive window,1,4,16
+BHS,consecutive window,1,10,22
+BHS,consecutive window,1,14,20
+BHS,consecutive window,1,8,15
+BHS,four years apart,4,14,22
+BHS,four years apart,4,12,18
+BHS,four years apart,4,8,14
+BHS,four years apart,4,5,13
+BHS,four years apart,4,11,21
+BHS,four years apart,4,9,15
+BHS,four years apart,4,13,24
+BHS,four years apart,4,9,18
+BHS,four years apart,4,9,13
+BHS,four years apart,4,8,16
+BHS,consecutive window,1,5,7
+BHS,consecutive window,1,7,10
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,5,8
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,4,10
+BHS,consecutive window,1,4,10
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,6,11
+BHS,consecutive window,1,2,2
+BHS,four years apart,4,9,10
+BHS,four years apart,4,6,6
+BHS,four years apart,4,7,10
+BHS,four years apart,4,3,6
+BHS,four years apart,4,0,0
+BHS,four years apart,4,2,9
+BHS,four years apart,4,4,4
+BHS,four years apart,4,2,2
+BHS,four years apart,4,6,11
+BHS,four years apart,4,6,8
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,5,5
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,5,5
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,5,9
+BHS,consecutive window,1,5,9
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,6,11
+BHS,consecutive window,1,1,2
+BHS,four years apart,4,10,11
+BHS,four years apart,4,5,5
+BHS,four years apart,4,7,7
+BHS,four years apart,4,3,3
+BHS,four years apart,4,0,0
+BHS,four years apart,4,4,8
+BHS,four years apart,4,4,4
+BHS,four years apart,4,2,2
+BHS,four years apart,4,6,11
+BHS,four years apart,4,6,8
+BHS,consecutive window,1,5,6
+BHS,consecutive window,1,5,8
+BHS,consecutive window,1,7,11
+BHS,consecutive window,1,7,10
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,5,6
+BHS,consecutive window,1,3,7
+BHS,consecutive window,1,7,16
+BHS,consecutive window,1,5,16
+BHS,consecutive window,1,5,6
+BHS,consecutive window,1,5,15
+BHS,consecutive window,1,6,12
+BHS,four years apart,4,10,13
+BHS,four years apart,4,7,11
+BHS,four years apart,4,6,6
+BHS,four years apart,4,8,12
+BHS,four years apart,4,2,7
+BHS,four years apart,4,7,17
+BHS,four years apart,4,6,12
+BHS,four years apart,4,6,14
+BHS,four years apart,4,8,13
+BHS,four years apart,4,11,19
+BHS,consecutive window,1,1,1
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,2,3
+BHS,consecutive window,1,1,2
+BHS,consecutive window,1,4,6
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,7,14
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,four years apart,4,3,4
+BHS,four years apart,4,3,5
+BHS,four years apart,4,5,6
+BHS,four years apart,4,5,7
+BHS,four years apart,4,5,6
+BHS,four years apart,4,2,4
+BHS,four years apart,4,0,0
+BHS,four years apart,4,9,15
+BHS,four years apart,4,7,14
+BHS,four years apart,4,9,15
+BHS,consecutive window,1,2,8
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,2,3
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,1,1
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,2,3
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,1,2
+BHS,consecutive window,1,7,13
+BHS,consecutive window,1,1,1
+BHS,consecutive window,1,0,0
+BHS,four years apart,4,4,8
+BHS,four years apart,4,2,3
+BHS,four years apart,4,3,3
+BHS,four years apart,4,5,7
+BHS,four years apart,4,3,3
+BHS,four years apart,4,1,1
+BHS,four years apart,4,1,2
+BHS,four years apart,4,8,14
+BHS,four years apart,4,7,13
+BHS,four years apart,4,7,13
+BHS,consecutive window,1,6,9
+BHS,consecutive window,1,5,9
+BHS,consecutive window,1,4,8
+BHS,consecutive window,1,3,11
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,9,10
+BHS,consecutive window,1,9,11
+BHS,consecutive window,1,9,15
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,3,5
+BHS,consecutive window,1,2,10
+BHS,consecutive window,1,0,0
+BHS,four years apart,4,6,9
+BHS,four years apart,4,2,2
+BHS,four years apart,4,8,10
+BHS,four years apart,4,7,14
+BHS,four years apart,4,9,16
+BHS,four years apart,4,8,15
+BHS,four years apart,4,5,13
+BHS,four years apart,4,7,13
+BHS,four years apart,4,6,14
+BHS,four years apart,4,5,14
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,1,3
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,1,1
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,1,1
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,5,5
+BHS,consecutive window,1,3,6
+BHS,consecutive window,1,2,7
+BHS,consecutive window,1,1,7
+BHS,four years apart,4,6,8
+BHS,four years apart,4,1,5
+BHS,four years apart,4,3,6
+BHS,four years apart,4,3,3
+BHS,four years apart,4,0,0
+BHS,four years apart,4,3,3
+BHS,four years apart,4,4,4
+BHS,four years apart,4,4,7
+BHS,four years apart,4,4,7
+BHS,four years apart,4,3,6
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,3,5
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,2,2
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,4,4
+BHS,consecutive window,1,2,5
+BHS,consecutive window,1,2,8
+BHS,four years apart,4,5,7
+BHS,four years apart,4,1,4
+BHS,four years apart,4,2,2
+BHS,four years apart,4,2,2
+BHS,four years apart,4,0,0
+BHS,four years apart,4,2,2
+BHS,four years apart,4,2,2
+BHS,four years apart,4,4,4
+BHS,four years apart,4,4,7
+BHS,four years apart,4,4,7
+BHS,consecutive window,1,4,5
+BHS,consecutive window,1,3,3
+BHS,consecutive window,1,0,6
+BHS,consecutive window,1,3,4
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,3,4
+BHS,consecutive window,1,1,2
+BHS,consecutive window,1,0,0
+BHS,consecutive window,1,6,8
+BHS,consecutive window,1,4,7
+BHS,consecutive window,1,4,7
+BHS,four years apart,4,4,8
+BHS,four years apart,4,0,7
+BHS,four years apart,4,3,9
+BHS,four years apart,4,3,4
+BHS,four years apart,4,3,4
+BHS,four years apart,4,4,6
+BHS,four years apart,4,4,6
+BHS,four years apart,4,8,10
+BHS,four years apart,4,5,9
+BHS,four years apart,4,6,8
+LES,score,0,1,1
+LES,score,0,2,2
+LES,classes,0,5,10
+LES,both,0,6,16
+LES,both,0,6,10
+LES,classes,0,9,17
+LES,both,0,9,17
+LES,both,0,8,12
+LES,classes,0,8,16
+LES,both,0,11,17
+LES,both,0,9,17
+LES,score,0,3,3
+LES,both,0,4,9
+LES,classes,0,5,15
+LES,both,0,5,9
+LES,both,0,8,16
+LES,classes,0,8,16
+LES,both,0,7,11
+LES,both,0,7,15
+LES,classes,0,10,16
+LES,both,0,8,16
+LES,both,0,7,12
+LES,both,0,8,18
+LES,classes,0,8,12
+LES,both,0,9,18
+LES,both,0,9,18
+LES,classes,0,8,13
+LES,both,0,10,18
+LES,both,0,11,18
+LES,classes,0,9,18
+LES,score,0,1,9
+LES,score,0,3,8
+LES,classes,0,4,8
+LES,both,0,4,8
+LES,both,0,5,12
+LES,classes,0,3,9
+LES,both,0,6,9
+LES,both,0,4,8
+LES,score,0,2,12
+LES,both,0,3,5
+LES,classes,0,3,5
+LES,both,0,4,10
+LES,both,0,2,2
+LES,classes,0,5,7
+LES,both,0,3,5
+LES,both,0,5,13
+LES,both,0,5,13
+LES,classes,0,6,10
+LES,both,0,4,12
+LES,both,0,7,13
+LES,classes,0,5,13
+LES,score,0,0,0
+LES,score,0,3,8
+LES,classes,0,1,3
+LES,both,0,2,2
+LES,both,0,0,0
+LES,score,0,3,8
+LES,both,0,1,3
+LES,classes,0,2,2
+LES,both,0,0,0
+LES,both,0,4,9
+LES,both,0,5,9
+LES,classes,0,3,8
+LES,score,0,3,5
+LES,score,0,1,3
+LES,score,0,2,2
+LES,score,0,0,0
+LES,score,0,3,3
+LES,classes,0,7,17
+LES,both,0,7,17
+LES,both,0,6,10
+LES,classes,0,9,17
+LES,both,0,9,17
+LES,both,0,8,12
+LES,classes,0,8,15
+LES,both,0,10,15
+LES,both,0,9,17
+LES,score,0,3,3
+LES,both,0,7,17
+LES,classes,0,7,17
+LES,both,0,6,10
+LES,both,0,9,17
+LES,classes,0,9,17
+LES,both,0,8,12
+LES,both,0,8,15
+LES,classes,0,10,15
+LES,both,0,9,17
+LES,both,0,10,20
+LES,both,0,10,20
+LES,classes,0,9,13
+LES,both,0,12,20
+LES,both,0,12,20
+LES,classes,0,11,15
+LES,both,0,11,18
+LES,both,0,13,18
+LES,classes,0,12,20
+LES,score,0,0,0
+LES,score,0,1,12
+LES,classes,0,4,6
+LES,both,0,4,6
+LES,both,0,5,11
+LES,classes,0,5,5
+LES,both,0,7,7
+LES,both,0,6,8
+LES,score,0,1,12
+LES,both,0,4,6
+LES,classes,0,4,6
+LES,both,0,5,11
+LES,both,0,5,5
+LES,classes,0,7,7
+LES,both,0,6,8
+LES,both,0,5,13
+LES,both,0,5,13
+LES,classes,0,6,10
+LES,both,0,6,13
+LES,both,0,8,13
+LES,classes,0,7,14
+LES,score,0,0,0
+LES,score,0,3,8
+LES,classes,0,3,5
+LES,both,0,5,7
+LES,both,0,4,4
+LES,score,0,3,8
+LES,both,0,3,5
+LES,classes,0,5,7
+LES,both,0,4,4
+LES,both,0,2,7
+LES,both,0,4,8
+LES,classes,0,3,9
+LES,score,0,2,2
+LES,score,0,1,4
+LES,score,0,3,6
+LES,score,0,2,2
+LES,score,0,3,9
+LES,classes,0,9,17
+LES,both,0,10,15
+LES,both,0,6,13
+LES,classes,0,8,13
+LES,both,0,8,13
+LES,both,0,8,18
+LES,classes,0,10,15
+LES,both,0,11,15
+LES,both,0,8,14
+LES,score,0,3,8
+LES,both,0,7,15
+LES,classes,0,8,13
+LES,both,0,4,11
+LES,both,0,6,11
+LES,classes,0,6,11
+LES,both,0,6,16
+LES,both,0,8,13
+LES,classes,0,9,13
+LES,both,0,6,12
+LES,both,0,8,15
+LES,both,0,9,18
+LES,classes,0,5,11
+LES,both,0,9,17
+LES,both,0,9,17
+LES,classes,0,7,14
+LES,both,0,11,18
+LES,both,0,12,18
+LES,classes,0,9,18
+LES,score,0,1,10
+LES,score,0,3,4
+LES,classes,0,7,11
+LES,both,0,7,11
+LES,both,0,5,7
+LES,classes,0,5,10
+LES,both,0,6,11
+LES,both,0,5,10
+LES,score,0,4,13
+LES,both,0,6,8
+LES,classes,0,6,8
+LES,both,0,4,11
+LES,both,0,4,4
+LES,classes,0,5,5
+LES,both,0,4,6
+LES,both,0,6,11
+LES,both,0,6,11
+LES,classes,0,4,8
+LES,both,0,6,12
+LES,both,0,7,12
+LES,classes,0,6,12
+LES,score,0,0,0
+LES,score,0,4,9
+LES,classes,0,4,6
+LES,both,0,5,7
+LES,both,0,2,2
+LES,score,0,4,9
+LES,both,0,4,6
+LES,classes,0,5,7
+LES,both,0,2,2
+LES,both,0,6,10
+LES,both,0,7,11
+LES,classes,0,6,10
+LES,score,0,1,1
+LES,score,0,2,4
+LES,score,0,3,5
+LES,score,0,0,0
+LES,score,0,5,14
+LES,classes,0,6,9
+LES,both,0,5,15
+LES,both,0,4,9
+LES,classes,0,8,15
+LES,both,0,8,15
+LES,both,0,4,15
+LES,classes,0,10,16
+LES,both,0,10,16
+LES,both,0,8,16
+LES,score,0,5,14
+LES,both,0,6,9
+LES,classes,0,5,15
+LES,both,0,4,9
+LES,both,0,8,15
+LES,classes,0,8,15
+LES,both,0,4,15
+LES,both,0,10,16
+LES,classes,0,10,16
+LES,both,0,8,16
+LES,both,0,9,15
+LES,both,0,10,15
+LES,classes,0,7,15
+LES,both,0,9,14
+LES,both,0,9,14
+LES,classes,0,9,15
+LES,both,0,11,17
+LES,both,0,13,18
+LES,classes,0,11,17
+LES,score,0,1,10
+LES,score,0,4,9
+LES,classes,0,6,13
+LES,both,0,6,13
+LES,both,0,4,12
+LES,classes,0,8,13
+LES,both,0,8,13
+LES,both,0,8,14
+LES,score,0,3,12
+LES,both,0,5,8
+LES,classes,0,5,8
+LES,both,0,3,3
+LES,both,0,7,7
+LES,classes,0,7,7
+LES,both,0,7,7
+LES,both,0,8,12
+LES,both,0,8,12
+LES,classes,0,4,13
+LES,both,0,8,13
+LES,both,0,8,13
+LES,classes,0,8,14
+LES,score,0,0,0
+LES,score,0,4,7
+LES,classes,0,6,8
+LES,both,0,8,10
+LES,both,0,6,8
+LES,score,0,4,7
+LES,both,0,6,8
+LES,classes,0,8,10
+LES,both,0,6,8
+LES,both,0,6,6
+LES,both,0,6,6
+LES,classes,0,4,4
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,1,1
+LES,score,0,1,5
+LES,classes,0,7,10
+LES,both,0,6,11
+LES,both,0,5,10
+LES,classes,0,9,16
+LES,both,0,9,16
+LES,both,0,5,16
+LES,classes,0,11,17
+LES,both,0,11,17
+LES,both,0,9,17
+LES,score,0,2,6
+LES,both,0,6,9
+LES,classes,0,5,10
+LES,both,0,4,9
+LES,both,0,8,15
+LES,classes,0,8,15
+LES,both,0,4,15
+LES,both,0,10,16
+LES,classes,0,10,16
+LES,both,0,8,16
+LES,both,0,8,14
+LES,both,0,7,13
+LES,classes,0,4,11
+LES,both,0,10,14
+LES,both,0,10,14
+LES,classes,0,6,15
+LES,both,0,12,17
+LES,both,0,12,17
+LES,classes,0,10,16
+LES,score,0,5,7
+LES,score,0,6,10
+LES,classes,0,6,13
+LES,both,0,6,13
+LES,both,0,4,12
+LES,classes,0,4,10
+LES,both,0,4,10
+LES,both,0,4,11
+LES,score,0,5,9
+LES,both,0,5,10
+LES,classes,0,5,10
+LES,both,0,3,9
+LES,both,0,7,9
+LES,classes,0,7,10
+LES,both,0,7,10
+LES,both,0,6,11
+LES,both,0,6,11
+LES,classes,0,2,12
+LES,both,0,8,13
+LES,both,0,8,13
+LES,classes,0,8,14
+LES,score,0,0,0
+LES,score,0,4,7
+LES,classes,0,4,7
+LES,both,0,6,9
+LES,both,0,6,9
+LES,score,0,4,7
+LES,both,0,4,7
+LES,classes,0,6,9
+LES,both,0,6,9
+LES,both,0,6,6
+LES,both,0,6,6
+LES,classes,0,6,6
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,3,7
+LES,score,0,0,0
+LES,classes,0,8,15
+LES,both,0,7,13
+LES,both,0,4,10
+LES,classes,0,10,14
+LES,both,0,10,14
+LES,both,0,6,15
+LES,classes,0,10,16
+LES,both,0,10,16
+LES,both,0,8,15
+LES,score,0,3,7
+LES,both,0,9,13
+LES,classes,0,8,12
+LES,both,0,5,7
+LES,both,0,9,15
+LES,classes,0,9,15
+LES,both,0,5,15
+LES,both,0,7,14
+LES,classes,0,7,14
+LES,both,0,5,14
+LES,both,0,8,15
+LES,both,0,7,13
+LES,classes,0,4,10
+LES,both,0,10,14
+LES,both,0,10,14
+LES,classes,0,6,15
+LES,both,0,10,16
+LES,both,0,10,16
+LES,classes,0,8,15
+LES,score,0,3,5
+LES,score,0,4,8
+LES,classes,0,8,14
+LES,both,0,8,14
+LES,both,0,6,13
+LES,classes,0,8,12
+LES,both,0,8,12
+LES,both,0,8,13
+LES,score,0,5,9
+LES,both,0,7,11
+LES,classes,0,7,11
+LES,both,0,5,10
+LES,both,0,7,9
+LES,classes,0,7,10
+LES,both,0,7,10
+LES,both,0,6,13
+LES,both,0,6,13
+LES,classes,0,2,13
+LES,both,0,6,13
+LES,both,0,6,13
+LES,classes,0,6,14
+LES,score,0,0,0
+LES,score,0,4,7
+LES,classes,0,2,5
+LES,both,0,4,7
+LES,both,0,4,7
+LES,score,0,4,7
+LES,both,0,2,5
+LES,classes,0,4,7
+LES,both,0,4,7
+LES,both,0,4,4
+LES,both,0,4,4
+LES,classes,0,4,4
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,2,2
+LES,score,0,4,5
+LES,score,0,0,0
+LES,classes,0,4,9
+LES,both,0,8,12
+LES,both,0,4,14
+LES,classes,0,9,17
+LES,both,0,10,17
+LES,both,0,4,9
+LES,classes,0,9,16
+LES,both,0,8,16
+LES,both,0,7,16
+LES,score,0,4,5
+LES,both,0,4,9
+LES,classes,0,8,12
+LES,both,0,4,14
+LES,both,0,9,16
+LES,classes,0,8,15
+LES,both,0,4,9
+LES,both,0,7,14
+LES,classes,0,6,14
+LES,both,0,5,14
+LES,both,0,4,9
+LES,both,0,8,12
+LES,classes,0,4,14
+LES,both,0,9,17
+LES,both,0,10,17
+LES,classes,0,4,9
+LES,both,0,9,16
+LES,both,0,8,16
+LES,classes,0,7,16
+LES,score,0,4,7
+LES,score,0,2,13
+LES,classes,0,5,10
+LES,both,0,6,10
+LES,both,0,0,0
+LES,classes,0,5,10
+LES,both,0,4,10
+LES,both,0,5,11
+LES,score,0,6,12
+LES,both,0,7,11
+LES,classes,0,8,11
+LES,both,0,4,7
+LES,both,0,5,8
+LES,classes,0,4,8
+LES,both,0,5,9
+LES,both,0,7,11
+LES,both,0,8,12
+LES,classes,0,2,13
+LES,both,0,7,9
+LES,both,0,6,8
+LES,classes,0,7,9
+LES,score,0,1,1
+LES,score,0,5,10
+LES,classes,0,4,6
+LES,both,0,5,7
+LES,both,0,6,8
+LES,score,0,6,10
+LES,both,0,3,5
+LES,classes,0,4,6
+LES,both,0,5,7
+LES,both,0,5,10
+LES,both,0,4,10
+LES,classes,0,5,11
+LES,score,0,1,1
+LES,score,0,2,2
+LES,score,0,1,1
+LES,score,0,1,2
+LES,score,0,1,6
+LES,classes,0,5,10
+LES,both,0,4,9
+LES,both,0,5,10
+LES,classes,0,9,16
+LES,both,0,9,16
+LES,both,0,6,11
+LES,classes,0,11,17
+LES,both,0,12,17
+LES,both,0,6,12
+LES,score,0,2,7
+LES,both,0,4,9
+LES,classes,0,3,8
+LES,both,0,4,9
+LES,both,0,8,15
+LES,classes,0,8,15
+LES,both,0,5,10
+LES,both,0,10,16
+LES,classes,0,11,16
+LES,both,0,5,11
+LES,both,0,4,10
+LES,both,0,5,12
+LES,classes,0,4,10
+LES,both,0,10,18
+LES,both,0,10,18
+LES,classes,0,7,11
+LES,both,0,12,17
+LES,both,0,13,19
+LES,classes,0,7,12
+LES,score,0,1,2
+LES,score,0,0,0
+LES,classes,0,6,11
+LES,both,0,6,11
+LES,both,0,5,10
+LES,classes,0,8,13
+LES,both,0,9,12
+LES,both,0,7,12
+LES,score,0,1,2
+LES,both,0,5,9
+LES,classes,0,5,9
+LES,both,0,4,10
+LES,both,0,7,11
+LES,classes,0,8,10
+LES,both,0,6,12
+LES,both,0,6,11
+LES,both,0,6,11
+LES,classes,0,5,10
+LES,both,0,8,13
+LES,both,0,9,12
+LES,classes,0,7,12
+LES,score,0,0,0
+LES,score,0,3,10
+LES,classes,0,4,7
+LES,both,0,3,3
+LES,both,0,5,11
+LES,score,0,3,10
+LES,both,0,4,7
+LES,classes,0,3,3
+LES,both,0,5,11
+LES,both,0,5,10
+LES,both,0,6,12
+LES,classes,0,2,2
+LES,score,0,1,4
+LES,score,0,5,10
+LES,score,0,6,12
+LES,score,0,1,1
+LES,score,0,1,1
+LES,classes,0,7,12
+LES,both,0,8,13
+LES,both,0,6,18
+LES,classes,0,7,15
+LES,both,0,7,15
+LES,both,0,7,11
+LES,classes,0,9,16
+LES,both,0,8,16
+LES,both,0,8,17
+LES,score,0,2,2
+LES,both,0,6,11
+LES,classes,0,7,12
+LES,both,0,5,17
+LES,both,0,6,14
+LES,classes,0,6,14
+LES,both,0,6,10
+LES,both,0,8,15
+LES,classes,0,7,15
+LES,both,0,7,16
+LES,both,0,8,13
+LES,both,0,9,14
+LES,classes,0,7,19
+LES,both,0,8,16
+LES,both,0,8,16
+LES,classes,0,8,12
+LES,both,0,10,17
+LES,both,0,9,17
+LES,classes,0,9,18
+LES,score,0,5,8
+LES,score,0,1,12
+LES,classes,0,8,12
+LES,both,0,8,12
+LES,both,0,6,10
+LES,classes,0,8,13
+LES,both,0,7,13
+LES,both,0,5,13
+LES,score,0,6,11
+LES,both,0,5,10
+LES,classes,0,5,10
+LES,both,0,3,5
+LES,both,0,7,9
+LES,classes,0,6,9
+LES,both,0,4,9
+LES,both,0,9,12
+LES,both,0,9,12
+LES,classes,0,5,14
+LES,both,0,7,7
+LES,both,0,6,6
+LES,classes,0,4,4
+LES,score,0,0,0
+LES,score,0,4,12
+LES,classes,0,4,7
+LES,both,0,5,8
+LES,both,0,5,8
+LES,score,0,4,12
+LES,both,0,4,7
+LES,classes,0,5,8
+LES,both,0,5,8
+LES,both,0,4,10
+LES,both,0,3,10
+LES,classes,0,1,10
+LES,score,0,1,1
+LES,score,0,3,3
+LES,score,0,2,2
+LES,score,0,0,0
+LES,score,0,2,2
+LES,classes,0,4,16
+LES,both,0,5,10
+LES,both,0,5,17
+LES,classes,0,5,11
+LES,both,0,6,15
+LES,both,0,6,10
+LES,classes,0,7,15
+LES,both,0,7,15
+LES,both,0,6,15
+LES,score,0,2,2
+LES,both,0,4,16
+LES,classes,0,5,10
+LES,both,0,5,17
+LES,both,0,5,11
+LES,classes,0,6,15
+LES,both,0,6,10
+LES,both,0,7,15
+LES,classes,0,7,15
+LES,both,0,6,15
+LES,both,0,6,18
+LES,both,0,7,12
+LES,classes,0,7,19
+LES,both,0,7,13
+LES,both,0,8,17
+LES,classes,0,8,12
+LES,both,0,9,17
+LES,both,0,9,17
+LES,classes,0,8,17
+LES,score,0,1,10
+LES,score,0,1,1
+LES,classes,0,5,11
+LES,both,0,8,8
+LES,both,0,4,13
+LES,classes,0,5,5
+LES,both,0,5,5
+LES,both,0,4,4
+LES,score,0,2,11
+LES,both,0,4,11
+LES,classes,0,7,12
+LES,both,0,5,10
+LES,both,0,6,11
+LES,classes,0,6,11
+LES,both,0,5,11
+LES,both,0,6,12
+LES,both,0,9,9
+LES,classes,0,5,14
+LES,both,0,6,6
+LES,both,0,6,6
+LES,classes,0,5,5
+LES,score,0,3,8
+LES,score,0,3,5
+LES,classes,0,4,9
+LES,both,0,4,10
+LES,both,0,3,9
+LES,score,0,4,10
+LES,both,0,5,5
+LES,classes,0,5,5
+LES,both,0,4,4
+LES,both,0,3,10
+LES,both,0,3,10
+LES,classes,0,2,10
+LES,score,0,2,2
+LES,score,0,1,1
+LES,score,0,1,1
+LES,score,0,1,1
+LES,score,0,3,10
+LES,classes,0,4,9
+LES,both,0,6,12
+LES,both,0,6,18
+LES,classes,0,6,10
+LES,both,0,7,16
+LES,both,0,7,11
+LES,classes,0,8,16
+LES,both,0,8,16
+LES,both,0,6,12
+LES,score,0,4,11
+LES,both,0,3,8
+LES,classes,0,5,11
+LES,both,0,5,17
+LES,both,0,5,9
+LES,classes,0,6,15
+LES,both,0,6,10
+LES,both,0,7,15
+LES,classes,0,7,15
+LES,both,0,5,11
+LES,both,0,7,16
+LES,both,0,9,19
+LES,classes,0,7,17
+LES,both,0,9,17
+LES,both,0,10,16
+LES,classes,0,10,18
+LES,both,0,11,18
+LES,both,0,11,18
+LES,classes,0,9,16
+LES,score,0,2,5
+LES,score,0,6,15
+LES,classes,0,2,2
+LES,both,0,3,11
+LES,both,0,5,5
+LES,classes,0,4,11
+LES,both,0,4,11
+LES,both,0,2,4
+LES,score,0,8,12
+LES,both,0,4,6
+LES,classes,0,3,7
+LES,both,0,7,9
+LES,both,0,6,9
+LES,classes,0,6,9
+LES,both,0,4,8
+LES,both,0,8,15
+LES,both,0,7,7
+LES,classes,0,5,14
+LES,both,0,6,6
+LES,both,0,6,6
+LES,classes,0,6,12
+LES,score,0,3,10
+LES,score,0,3,3
+LES,classes,0,4,10
+LES,both,0,4,10
+LES,both,0,2,3
+LES,score,0,6,12
+LES,both,0,5,5
+LES,classes,0,5,5
+LES,both,0,5,10
+LES,both,0,5,11
+LES,both,0,5,11
+LES,classes,0,3,4
+LES,score,0,2,2
+LES,score,0,2,7
+LES,score,0,2,8
+LES,score,0,0,0
+LES,score,0,3,11
+LES,classes,0,4,10
+LES,both,0,6,10
+LES,both,0,6,16
+LES,classes,0,7,16
+LES,both,0,7,16
+LES,both,0,6,10
+LES,classes,0,10,17
+LES,both,0,11,17
+LES,both,0,8,17
+LES,score,0,3,11
+LES,both,0,4,10
+LES,classes,0,6,10
+LES,both,0,6,16
+LES,both,0,7,16
+LES,classes,0,7,16
+LES,both,0,6,10
+LES,both,0,10,17
+LES,classes,0,11,17
+LES,both,0,8,17
+LES,both,0,5,10
+LES,both,0,7,10
+LES,classes,0,5,14
+LES,both,0,8,16
+LES,both,0,8,16
+LES,classes,0,5,6
+LES,both,0,11,18
+LES,both,0,12,18
+LES,classes,0,9,17
+LES,score,0,2,3
+LES,score,0,2,8
+LES,classes,0,3,9
+LES,both,0,3,9
+LES,both,0,4,8
+LES,classes,0,6,11
+LES,both,0,7,11
+LES,both,0,4,11
+LES,score,0,4,8
+LES,both,0,3,8
+LES,classes,0,3,8
+LES,both,0,4,6
+LES,both,0,6,10
+LES,classes,0,7,10
+LES,both,0,4,9
+LES,both,0,5,7
+LES,both,0,5,7
+LES,classes,0,6,13
+LES,both,0,6,8
+LES,both,0,7,8
+LES,classes,0,4,6
+LES,score,0,0,0
+LES,score,0,5,12
+LES,classes,0,3,3
+LES,both,0,4,4
+LES,both,0,3,3
+LES,score,0,5,12
+LES,both,0,3,3
+LES,classes,0,4,4
+LES,both,0,3,3
+LES,both,0,8,14
+LES,both,0,9,14
+LES,classes,0,6,13
+LES,score,0,1,1
+LES,score,0,2,2
+LES,score,0,3,3
+LES,score,0,6,15
+LES,score,0,3,5
+LES,classes,0,6,14
+LES,both,0,6,14
+LES,both,0,6,15
+LES,classes,0,6,8
+LES,both,0,9,13
+LES,both,0,7,9
+LES,classes,0,12,16
+LES,both,0,12,15
+LES,both,0,10,16
+LES,score,0,7,14
+LES,both,0,6,11
+LES,classes,0,6,11
+LES,both,0,6,15
+LES,both,0,4,9
+LES,classes,0,7,11
+LES,both,0,7,11
+LES,both,0,8,15
+LES,classes,0,8,11
+LES,both,0,6,15
+LES,both,0,5,12
+LES,both,0,5,12
+LES,classes,0,5,16
+LES,both,0,7,10
+LES,both,0,10,15
+LES,classes,0,10,13
+LES,both,0,11,16
+LES,both,0,11,14
+LES,classes,0,9,16
+LES,score,0,0,0
+LES,score,0,4,9
+LES,classes,0,4,8
+LES,both,0,7,8
+LES,both,0,9,14
+LES,classes,0,6,11
+LES,both,0,6,7
+LES,both,0,4,11
+LES,score,0,4,9
+LES,both,0,4,8
+LES,classes,0,7,8
+LES,both,0,9,14
+LES,both,0,6,11
+LES,classes,0,6,7
+LES,both,0,4,11
+LES,both,0,4,9
+LES,both,0,5,7
+LES,classes,0,7,15
+LES,both,0,6,8
+LES,both,0,6,9
+LES,classes,0,4,6
+LES,score,0,3,5
+LES,score,0,5,8
+LES,classes,0,6,11
+LES,both,0,6,8
+LES,both,0,4,11
+LES,score,0,4,9
+LES,both,0,3,6
+LES,classes,0,3,3
+LES,both,0,3,7
+LES,both,0,7,12
+LES,both,0,7,11
+LES,classes,0,5,12
+LES,score,0,2,5
+LES,score,0,2,2
+LES,score,0,2,6
+LES,score,0,0,0
+LES,score,0,6,14
+LES,classes,0,8,12
+LES,both,0,9,11
+LES,both,0,7,14
+LES,classes,0,7,13
+LES,both,0,7,13
+LES,both,0,7,14
+LES,classes,0,9,11
+LES,both,0,10,12
+LES,both,0,9,11
+LES,score,0,6,14
+LES,both,0,8,12
+LES,classes,0,9,11
+LES,both,0,7,14
+LES,both,0,7,13
+LES,classes,0,7,13
+LES,both,0,7,14
+LES,both,0,9,11
+LES,classes,0,10,12
+LES,both,0,9,11
+LES,both,0,12,18
+LES,both,0,13,19
+LES,classes,0,9,14
+LES,both,0,11,18
+LES,both,0,11,18
+LES,classes,0,11,20
+LES,both,0,13,19
+LES,both,0,14,20
+LES,classes,0,13,19
+LES,score,0,1,2
+LES,score,0,5,10
+LES,classes,0,7,12
+LES,both,0,7,12
+LES,both,0,5,12
+LES,classes,0,7,8
+LES,both,0,8,9
+LES,both,0,7,8
+LES,score,0,6,12
+LES,both,0,8,11
+LES,classes,0,8,11
+LES,both,0,6,11
+LES,both,0,6,6
+LES,classes,0,7,7
+LES,both,0,6,6
+LES,both,0,8,12
+LES,both,0,8,12
+LES,classes,0,4,9
+LES,both,0,6,12
+LES,both,0,7,12
+LES,classes,0,6,12
+LES,score,0,0,0
+LES,score,0,4,4
+LES,classes,0,4,8
+LES,both,0,5,8
+LES,both,0,4,8
+LES,score,0,4,4
+LES,both,0,4,8
+LES,classes,0,5,8
+LES,both,0,4,8
+LES,both,0,4,9
+LES,both,0,5,9
+LES,classes,0,4,9
+LES,score,0,1,1
+LES,score,0,0,0
+LES,score,0,1,1
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,14
+LES,consecutive window,1,4,15
+LES,consecutive window,1,1,1
+LES,consecutive window,1,1,5
+LES,consecutive window,1,3,8
+LES,consecutive window,1,2,3
+LES,consecutive window,1,6,9
+LES,consecutive window,1,1,1
+LES,consecutive window,1,1,1
+LES,consecutive window,1,2,3
+LES,consecutive window,1,4,15
+LES,consecutive window,1,6,13
+LES,four years apart,4,4,9
+LES,four years apart,4,1,10
+LES,four years apart,4,7,17
+LES,four years apart,4,1,1
+LES,four years apart,4,6,9
+LES,four years apart,4,8,15
+LES,four years apart,4,8,10
+LES,four years apart,4,8,10
+LES,four years apart,4,6,16
+LES,four years apart,4,7,12
+LES,consecutive window,1,1,1
+LES,consecutive window,1,5,14
+LES,consecutive window,1,6,15
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,3
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,4
+LES,consecutive window,1,6,8
+LES,consecutive window,1,0,0
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,4
+LES,consecutive window,1,4,4
+LES,consecutive window,1,6,11
+LES,four years apart,4,4,9
+LES,four years apart,4,2,7
+LES,four years apart,4,5,14
+LES,four years apart,4,2,3
+LES,four years apart,4,6,9
+LES,four years apart,4,7,9
+LES,four years apart,4,5,8
+LES,four years apart,4,7,10
+LES,four years apart,4,7,8
+LES,four years apart,4,7,12
+LES,consecutive window,1,5,5
+LES,consecutive window,1,7,13
+LES,consecutive window,1,4,13
+LES,consecutive window,1,3,15
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,8
+LES,consecutive window,1,3,8
+LES,consecutive window,1,6,14
+LES,consecutive window,1,0,0
+LES,consecutive window,1,4,12
+LES,consecutive window,1,4,15
+LES,consecutive window,1,0,4
+LES,consecutive window,1,7,17
+LES,four years apart,4,3,12
+LES,four years apart,4,4,13
+LES,four years apart,4,6,12
+LES,four years apart,4,3,16
+LES,four years apart,4,6,13
+LES,four years apart,4,6,13
+LES,four years apart,4,9,18
+LES,four years apart,4,6,11
+LES,four years apart,4,6,14
+LES,four years apart,4,11,17
+LES,consecutive window,1,2,10
+LES,consecutive window,1,1,10
+LES,consecutive window,1,7,12
+LES,consecutive window,1,2,3
+LES,consecutive window,1,4,5
+LES,consecutive window,1,5,10
+LES,consecutive window,1,1,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,12
+LES,consecutive window,1,5,14
+LES,consecutive window,1,4,9
+LES,consecutive window,1,2,2
+LES,consecutive window,1,4,4
+LES,four years apart,4,8,12
+LES,four years apart,4,10,16
+LES,four years apart,4,4,4
+LES,four years apart,4,4,9
+LES,four years apart,4,8,12
+LES,four years apart,4,8,15
+LES,four years apart,4,8,13
+LES,four years apart,4,7,8
+LES,four years apart,4,7,8
+LES,four years apart,4,5,12
+LES,consecutive window,1,1,1
+LES,consecutive window,1,0,0
+LES,consecutive window,1,5,5
+LES,consecutive window,1,2,8
+LES,consecutive window,1,2,2
+LES,consecutive window,1,4,4
+LES,consecutive window,1,4,7
+LES,consecutive window,1,6,8
+LES,consecutive window,1,4,6
+LES,consecutive window,1,6,7
+LES,consecutive window,1,4,5
+LES,consecutive window,1,4,5
+LES,consecutive window,1,5,6
+LES,four years apart,4,6,11
+LES,four years apart,4,9,13
+LES,four years apart,4,5,10
+LES,four years apart,4,2,10
+LES,four years apart,4,6,6
+LES,four years apart,4,8,10
+LES,four years apart,4,8,9
+LES,four years apart,4,8,8
+LES,four years apart,4,8,9
+LES,four years apart,4,5,6
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,9
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,8
+LES,consecutive window,1,1,10
+LES,consecutive window,1,1,14
+LES,consecutive window,1,3,13
+LES,consecutive window,1,0,0
+LES,consecutive window,1,0,0
+LES,consecutive window,1,4,6
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,12
+LES,four years apart,4,5,11
+LES,four years apart,4,5,6
+LES,four years apart,4,3,15
+LES,four years apart,4,0,0
+LES,four years apart,4,3,13
+LES,four years apart,4,5,16
+LES,four years apart,4,4,7
+LES,four years apart,4,7,14
+LES,four years apart,4,4,6
+LES,four years apart,4,5,10
+LES,consecutive window,1,0,0
+LES,consecutive window,1,4,4
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,4,4
+LES,consecutive window,1,3,10
+LES,consecutive window,1,4,5
+LES,consecutive window,1,3,10
+LES,consecutive window,1,1,8
+LES,consecutive window,1,1,8
+LES,four years apart,4,6,6
+LES,four years apart,4,6,6
+LES,four years apart,4,4,4
+LES,four years apart,4,2,2
+LES,four years apart,4,4,4
+LES,four years apart,4,5,11
+LES,four years apart,4,9,14
+LES,four years apart,4,6,9
+LES,four years apart,4,5,12
+LES,four years apart,4,5,10
+LES,consecutive window,1,0,0
+LES,consecutive window,1,4,4
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,3
+LES,consecutive window,1,3,3
+LES,consecutive window,1,4,4
+LES,consecutive window,1,2,6
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,4,8
+LES,consecutive window,1,2,6
+LES,four years apart,4,6,6
+LES,four years apart,4,6,6
+LES,four years apart,4,3,3
+LES,four years apart,4,2,2
+LES,four years apart,4,4,4
+LES,four years apart,4,6,9
+LES,four years apart,4,7,9
+LES,four years apart,4,6,9
+LES,four years apart,4,6,10
+LES,four years apart,4,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,3,10
+LES,consecutive window,1,2,10
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,1,10
+LES,consecutive window,1,4,10
+LES,consecutive window,1,5,6
+LES,consecutive window,1,0,0
+LES,consecutive window,1,0,0
+LES,consecutive window,1,5,7
+LES,consecutive window,1,5,10
+LES,consecutive window,1,4,12
+LES,four years apart,4,5,11
+LES,four years apart,4,5,11
+LES,four years apart,4,5,8
+LES,four years apart,4,5,11
+LES,four years apart,4,6,13
+LES,four years apart,4,6,13
+LES,four years apart,4,7,12
+LES,four years apart,4,8,11
+LES,four years apart,4,4,7
+LES,four years apart,4,6,14
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,3
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,1,1
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,4,4
+LES,consecutive window,1,1,5
+LES,four years apart,4,5,5
+LES,four years apart,4,1,1
+LES,four years apart,4,2,2
+LES,four years apart,4,2,2
+LES,four years apart,4,0,0
+LES,four years apart,4,3,3
+LES,four years apart,4,3,3
+LES,four years apart,4,3,3
+LES,four years apart,4,7,7
+LES,four years apart,4,7,9
+LES,consecutive window,1,3,5
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,3
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,1,1
+LES,consecutive window,1,4,7
+LES,consecutive window,1,2,5
+LES,consecutive window,1,0,0
+LES,consecutive window,1,2,2
+LES,consecutive window,1,3,3
+LES,consecutive window,1,5,7
+LES,consecutive window,1,0,0
+LES,four years apart,4,6,8
+LES,four years apart,4,1,1
+LES,four years apart,4,4,4
+LES,four years apart,4,5,7
+LES,four years apart,4,1,1
+LES,four years apart,4,3,3
+LES,four years apart,4,2,2
+LES,four years apart,4,1,4
+LES,four years apart,4,6,8
+LES,four years apart,4,6,8
+LES,consecutive window,1,4,4
+LES,consecutive window,1,2,2
+LES,consecutive window,1,4,6
+LES,consecutive window,1,2,2
+LES,consecutive window,1,2,2
+LES,consecutive window,1,0,0
+LES,consecutive window,1,1,7
+LES,consecutive window,1,4,10
+LES,consecutive window,1,1,1
+LES,consecutive window,1,3,9
+LES,consecutive window,1,4,10
+LES,consecutive window,1,2,2
+LES,consecutive window,1,1,6
+LES,four years apart,4,6,8
+LES,four years apart,4,2,5
+LES,four years apart,4,4,6
+LES,four years apart,4,5,11
+LES,four years apart,4,1,1
+LES,four years apart,4,2,2
+LES,four years apart,4,3,8
+LES,four years apart,4,6,11
+LES,four years apart,4,6,6
+LES,four years apart,4,6,9
+MCS,score,0,1,1
+MCS,score,0,3,5
+MCS,classes,0,8,13
+MCS,both,0,8,14
+MCS,both,0,6,15
+MCS,classes,0,6,15
+MCS,both,0,6,15
+MCS,both,0,6,15
+MCS,classes,0,7,15
+MCS,both,0,8,15
+MCS,both,0,6,15
+MCS,score,0,4,6
+MCS,both,0,7,12
+MCS,classes,0,7,13
+MCS,both,0,5,14
+MCS,both,0,5,14
+MCS,classes,0,5,14
+MCS,both,0,5,14
+MCS,both,0,6,14
+MCS,classes,0,7,14
+MCS,both,0,5,14
+MCS,both,0,11,15
+MCS,both,0,9,15
+MCS,classes,0,7,16
+MCS,both,0,7,16
+MCS,both,0,7,16
+MCS,classes,0,7,16
+MCS,both,0,8,16
+MCS,both,0,9,16
+MCS,classes,0,7,16
+MCS,score,0,2,5
+MCS,score,0,4,11
+MCS,classes,0,6,11
+MCS,both,0,6,11
+MCS,both,0,6,11
+MCS,classes,0,7,11
+MCS,both,0,8,11
+MCS,both,0,6,11
+MCS,score,0,6,10
+MCS,both,0,4,6
+MCS,classes,0,4,6
+MCS,both,0,4,6
+MCS,both,0,5,6
+MCS,classes,0,6,7
+MCS,both,0,4,6
+MCS,both,0,6,8
+MCS,both,0,6,8
+MCS,classes,0,6,8
+MCS,both,0,7,9
+MCS,both,0,8,9
+MCS,classes,0,6,8
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,classes,0,1,1
+MCS,both,0,2,2
+MCS,both,0,0,0
+MCS,score,0,0,0
+MCS,both,0,1,1
+MCS,classes,0,2,2
+MCS,both,0,0,0
+MCS,both,0,1,1
+MCS,both,0,2,2
+MCS,classes,0,0,0
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,score,0,2,8
+MCS,score,0,1,1
+MCS,classes,0,8,18
+MCS,both,0,8,14
+MCS,both,0,9,17
+MCS,classes,0,8,13
+MCS,both,0,8,13
+MCS,both,0,8,13
+MCS,classes,0,9,14
+MCS,both,0,10,14
+MCS,both,0,8,13
+MCS,score,0,3,9
+MCS,both,0,6,12
+MCS,classes,0,6,12
+MCS,both,0,9,15
+MCS,both,0,6,15
+MCS,classes,0,6,15
+MCS,both,0,6,15
+MCS,both,0,7,15
+MCS,classes,0,8,15
+MCS,both,0,6,15
+MCS,both,0,9,19
+MCS,both,0,9,15
+MCS,classes,0,8,17
+MCS,both,0,9,14
+MCS,both,0,9,14
+MCS,classes,0,9,14
+MCS,both,0,10,15
+MCS,both,0,11,15
+MCS,classes,0,9,14
+MCS,score,0,4,6
+MCS,score,0,5,10
+MCS,classes,0,4,8
+MCS,both,0,4,8
+MCS,both,0,4,8
+MCS,classes,0,5,8
+MCS,both,0,6,9
+MCS,both,0,4,8
+MCS,score,0,7,13
+MCS,both,0,2,5
+MCS,classes,0,2,5
+MCS,both,0,2,5
+MCS,both,0,3,5
+MCS,classes,0,4,6
+MCS,both,0,2,5
+MCS,both,0,7,14
+MCS,both,0,7,14
+MCS,classes,0,7,14
+MCS,both,0,8,14
+MCS,both,0,9,14
+MCS,classes,0,7,14
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,classes,0,1,1
+MCS,both,0,2,2
+MCS,both,0,0,0
+MCS,score,0,0,0
+MCS,both,0,1,1
+MCS,classes,0,2,2
+MCS,both,0,0,0
+MCS,both,0,1,1
+MCS,both,0,2,2
+MCS,classes,0,0,0
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,score,0,3,3
+MCS,score,0,2,3
+MCS,classes,0,10,19
+MCS,both,0,10,17
+MCS,both,0,9,20
+MCS,classes,0,8,17
+MCS,both,0,9,17
+MCS,both,0,8,17
+MCS,classes,0,10,17
+MCS,both,0,9,17
+MCS,both,0,8,17
+MCS,score,0,5,6
+MCS,both,0,9,18
+MCS,classes,0,9,16
+MCS,both,0,10,20
+MCS,both,0,7,16
+MCS,classes,0,8,16
+MCS,both,0,7,16
+MCS,both,0,9,16
+MCS,classes,0,8,16
+MCS,both,0,7,16
+MCS,both,0,10,20
+MCS,both,0,10,18
+MCS,classes,0,9,21
+MCS,both,0,10,19
+MCS,both,0,11,19
+MCS,classes,0,10,19
+MCS,both,0,12,19
+MCS,both,0,11,19
+MCS,classes,0,10,19
+MCS,score,0,2,5
+MCS,score,0,3,3
+MCS,classes,0,2,2
+MCS,both,0,3,3
+MCS,both,0,2,2
+MCS,classes,0,4,4
+MCS,both,0,3,3
+MCS,both,0,2,2
+MCS,score,0,5,8
+MCS,both,0,2,5
+MCS,classes,0,3,6
+MCS,both,0,2,5
+MCS,both,0,4,6
+MCS,classes,0,3,6
+MCS,both,0,2,5
+MCS,both,0,5,5
+MCS,both,0,6,6
+MCS,classes,0,5,5
+MCS,both,0,7,7
+MCS,both,0,6,6
+MCS,classes,0,5,5
+MCS,score,0,1,1
+MCS,score,0,0,0
+MCS,classes,0,2,2
+MCS,both,0,1,1
+MCS,both,0,0,0
+MCS,score,0,1,1
+MCS,both,0,1,1
+MCS,classes,0,0,0
+MCS,both,0,1,1
+MCS,both,0,2,2
+MCS,both,0,1,1
+MCS,classes,0,0,0
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,score,0,1,1
+MCS,score,0,3,8
+MCS,score,0,0,0
+MCS,classes,0,10,16
+MCS,both,0,10,16
+MCS,both,0,9,16
+MCS,classes,0,9,18
+MCS,both,0,10,18
+MCS,both,0,8,18
+MCS,classes,0,11,18
+MCS,both,0,11,18
+MCS,both,0,9,18
+MCS,score,0,3,8
+MCS,both,0,7,12
+MCS,classes,0,7,12
+MCS,both,0,6,12
+MCS,both,0,8,17
+MCS,classes,0,9,17
+MCS,both,0,7,17
+MCS,both,0,10,17
+MCS,classes,0,10,17
+MCS,both,0,8,17
+MCS,both,0,10,16
+MCS,both,0,10,16
+MCS,classes,0,9,16
+MCS,both,0,9,18
+MCS,both,0,10,18
+MCS,classes,0,8,18
+MCS,both,0,11,18
+MCS,both,0,11,18
+MCS,classes,0,9,18
+MCS,score,0,2,2
+MCS,score,0,1,1
+MCS,classes,0,3,11
+MCS,both,0,4,11
+MCS,both,0,2,11
+MCS,classes,0,5,11
+MCS,both,0,5,11
+MCS,both,0,3,11
+MCS,score,0,3,3
+MCS,both,0,1,9
+MCS,classes,0,2,9
+MCS,both,0,2,10
+MCS,both,0,3,9
+MCS,classes,0,3,9
+MCS,both,0,1,9
+MCS,both,0,4,12
+MCS,both,0,5,12
+MCS,classes,0,3,12
+MCS,both,0,6,12
+MCS,both,0,6,12
+MCS,classes,0,4,12
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,classes,0,2,2
+MCS,both,0,2,2
+MCS,both,0,0,0
+MCS,score,0,2,2
+MCS,both,0,1,1
+MCS,classes,0,1,1
+MCS,both,0,1,1
+MCS,both,0,3,3
+MCS,both,0,3,3
+MCS,classes,0,1,1
+MCS,score,0,0,0
+MCS,score,0,2,2
+MCS,score,0,2,2
+MCS,score,0,2,2
+MCS,score,0,5,11
+MCS,classes,0,10,15
+MCS,both,0,11,16
+MCS,both,0,11,16
+MCS,classes,0,11,17
+MCS,both,0,11,17
+MCS,both,0,10,15
+MCS,classes,0,10,16
+MCS,both,0,11,17
+MCS,both,0,11,17
+MCS,score,0,7,12
+MCS,both,0,10,15
+MCS,classes,0,9,14
+MCS,both,0,11,16
+MCS,both,0,9,15
+MCS,classes,0,9,15
+MCS,both,0,8,13
+MCS,both,0,8,14
+MCS,classes,0,9,15
+MCS,both,0,9,15
+MCS,both,0,11,18
+MCS,both,0,12,18
+MCS,classes,0,12,19
+MCS,both,0,14,21
+MCS,both,0,14,21
+MCS,classes,0,11,18
+MCS,both,0,13,20
+MCS,both,0,14,21
+MCS,classes,0,14,21
+MCS,score,0,3,3
+MCS,score,0,3,3
+MCS,classes,0,7,14
+MCS,both,0,7,14
+MCS,both,0,2,2
+MCS,classes,0,8,14
+MCS,both,0,7,14
+MCS,both,0,7,14
+MCS,score,0,6,6
+MCS,both,0,4,11
+MCS,classes,0,4,11
+MCS,both,0,1,1
+MCS,both,0,5,11
+MCS,classes,0,4,11
+MCS,both,0,4,11
+MCS,both,0,8,15
+MCS,both,0,8,15
+MCS,classes,0,5,5
+MCS,both,0,9,15
+MCS,both,0,8,15
+MCS,classes,0,8,15
+MCS,score,0,0,0
+MCS,score,0,5,12
+MCS,classes,0,1,1
+MCS,both,0,0,0
+MCS,both,0,0,0
+MCS,score,0,5,12
+MCS,both,0,1,1
+MCS,classes,0,0,0
+MCS,both,0,0,0
+MCS,both,0,6,12
+MCS,both,0,5,12
+MCS,classes,0,5,12
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,score,0,4,10
+MCS,classes,0,7,13
+MCS,both,0,9,16
+MCS,both,0,6,13
+MCS,classes,0,11,17
+MCS,both,0,11,17
+MCS,both,0,8,13
+MCS,classes,0,12,17
+MCS,both,0,13,18
+MCS,both,0,13,18
+MCS,score,0,4,10
+MCS,both,0,7,13
+MCS,classes,0,9,16
+MCS,both,0,6,13
+MCS,both,0,11,17
+MCS,classes,0,11,17
+MCS,both,0,8,13
+MCS,both,0,12,17
+MCS,classes,0,13,18
+MCS,both,0,13,18
+MCS,both,0,9,16
+MCS,both,0,11,18
+MCS,classes,0,10,17
+MCS,both,0,13,20
+MCS,both,0,13,20
+MCS,classes,0,10,17
+MCS,both,0,14,20
+MCS,both,0,15,21
+MCS,classes,0,15,21
+MCS,score,0,2,4
+MCS,score,0,1,1
+MCS,classes,0,4,11
+MCS,both,0,4,11
+MCS,both,0,3,3
+MCS,classes,0,7,13
+MCS,both,0,6,13
+MCS,both,0,6,13
+MCS,score,0,3,5
+MCS,both,0,2,8
+MCS,classes,0,2,8
+MCS,both,0,3,4
+MCS,both,0,7,12
+MCS,classes,0,6,12
+MCS,both,0,6,12
+MCS,both,0,5,12
+MCS,both,0,5,12
+MCS,classes,0,4,4
+MCS,both,0,8,14
+MCS,both,0,7,14
+MCS,classes,0,7,14
+MCS,score,0,0,0
+MCS,score,0,5,11
+MCS,classes,0,5,5
+MCS,both,0,4,4
+MCS,both,0,4,4
+MCS,score,0,5,11
+MCS,both,0,5,5
+MCS,classes,0,4,4
+MCS,both,0,4,4
+MCS,both,0,6,12
+MCS,both,0,5,12
+MCS,classes,0,5,12
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,0,0
+MCS,score,0,3,5
+MCS,score,0,7,11
+MCS,classes,0,7,14
+MCS,both,0,8,15
+MCS,both,0,7,13
+MCS,classes,0,10,16
+MCS,both,0,10,16
+MCS,both,0,7,13
+MCS,classes,0,12,17
+MCS,both,0,12,17
+MCS,both,0,11,17
+MCS,score,0,6,9
+MCS,both,0,8,15
+MCS,classes,0,7,14
+MCS,both,0,8,13
+MCS,both,0,9,15
+MCS,classes,0,9,15
+MCS,both,0,6,11
+MCS,both,0,11,16
+MCS,classes,0,11,16
+MCS,both,0,10,16
+MCS,both,0,10,17
+MCS,both,0,11,18
+MCS,classes,0,10,17
+MCS,both,0,13,20
+MCS,both,0,13,20
+MCS,classes,0,10,17
+MCS,both,0,15,21
+MCS,both,0,15,21
+MCS,classes,0,14,21
+MCS,score,0,1,1
+MCS,score,0,4,5
+MCS,classes,0,3,9
+MCS,both,0,3,9
+MCS,both,0,4,5
+MCS,classes,0,5,11
+MCS,both,0,5,11
+MCS,both,0,4,10
+MCS,score,0,5,6
+MCS,both,0,2,8
+MCS,classes,0,2,8
+MCS,both,0,3,4
+MCS,both,0,4,10
+MCS,classes,0,4,10
+MCS,both,0,3,9
+MCS,both,0,7,13
+MCS,both,0,7,13
+MCS,classes,0,2,2
+MCS,both,0,9,15
+MCS,both,0,9,15
+MCS,classes,0,8,15
+MCS,score,0,0,0
+MCS,score,0,5,11
+MCS,classes,0,2,2
+MCS,both,0,2,2
+MCS,both,0,3,3
+MCS,score,0,5,11
+MCS,both,0,2,2
+MCS,classes,0,2,2
+MCS,both,0,3,3
+MCS,both,0,7,13
+MCS,both,0,7,13
+MCS,classes,0,6,13
+MCS,score,0,0,0
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,0,0
+MCS,score,0,5,12
+MCS,classes,0,9,16
+MCS,both,0,9,16
+MCS,both,0,10,15
+MCS,classes,0,8,16
+MCS,both,0,9,16
+MCS,both,0,10,15
+MCS,classes,0,9,16
+MCS,both,0,9,16
+MCS,both,0,9,16
+MCS,score,0,5,12
+MCS,both,0,9,16
+MCS,classes,0,9,16
+MCS,both,0,10,15
+MCS,both,0,8,16
+MCS,classes,0,9,16
+MCS,both,0,10,15
+MCS,both,0,9,16
+MCS,classes,0,9,16
+MCS,both,0,9,16
+MCS,both,0,10,12
+MCS,both,0,10,12
+MCS,classes,0,9,9
+MCS,both,0,11,19
+MCS,both,0,12,19
+MCS,classes,0,11,11
+MCS,both,0,12,20
+MCS,both,0,12,20
+MCS,classes,0,12,20
+MCS,score,0,0,0
+MCS,score,0,3,5
+MCS,classes,0,1,7
+MCS,both,0,2,8
+MCS,both,0,3,4
+MCS,classes,0,4,10
+MCS,both,0,4,10
+MCS,both,0,4,10
+MCS,score,0,3,5
+MCS,both,0,1,7
+MCS,classes,0,2,8
+MCS,both,0,3,4
+MCS,both,0,4,10
+MCS,classes,0,4,10
+MCS,both,0,4,10
+MCS,both,0,4,12
+MCS,both,0,5,12
+MCS,classes,0,4,4
+MCS,both,0,7,14
+MCS,both,0,7,14
+MCS,classes,0,7,14
+MCS,score,0,1,1
+MCS,score,0,4,11
+MCS,classes,0,3,3
+MCS,both,0,3,3
+MCS,both,0,3,3
+MCS,score,0,5,11
+MCS,both,0,2,2
+MCS,classes,0,2,2
+MCS,both,0,2,2
+MCS,both,0,7,13
+MCS,both,0,7,13
+MCS,classes,0,7,13
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,score,0,0,0
+MCS,score,0,4,11
+MCS,classes,0,9,16
+MCS,both,0,9,16
+MCS,both,0,12,18
+MCS,classes,0,8,15
+MCS,both,0,8,15
+MCS,both,0,11,17
+MCS,classes,0,9,15
+MCS,both,0,9,15
+MCS,both,0,8,15
+MCS,score,0,4,11
+MCS,both,0,9,16
+MCS,classes,0,9,16
+MCS,both,0,12,18
+MCS,both,0,8,15
+MCS,classes,0,8,15
+MCS,both,0,11,17
+MCS,both,0,9,15
+MCS,classes,0,9,15
+MCS,both,0,8,15
+MCS,both,0,9,11
+MCS,both,0,9,11
+MCS,classes,0,10,19
+MCS,both,0,10,18
+MCS,both,0,10,18
+MCS,classes,0,9,12
+MCS,both,0,11,19
+MCS,both,0,11,19
+MCS,classes,0,10,19
+MCS,score,0,0,0
+MCS,score,0,5,14
+MCS,classes,0,1,7
+MCS,both,0,1,7
+MCS,both,0,2,3
+MCS,classes,0,4,10
+MCS,both,0,4,10
+MCS,both,0,3,9
+MCS,score,0,5,14
+MCS,both,0,1,7
+MCS,classes,0,1,7
+MCS,both,0,2,3
+MCS,both,0,4,10
+MCS,classes,0,4,10
+MCS,both,0,3,9
+MCS,both,0,6,10
+MCS,both,0,6,10
+MCS,classes,0,5,14
+MCS,both,0,9,11
+MCS,both,0,9,11
+MCS,classes,0,8,11
+MCS,score,0,0,0
+MCS,score,0,3,8
+MCS,classes,0,3,3
+MCS,both,0,3,3
+MCS,both,0,2,2
+MCS,score,0,3,8
+MCS,both,0,3,3
+MCS,classes,0,3,3
+MCS,both,0,2,2
+MCS,both,0,6,11
+MCS,both,0,6,11
+MCS,classes,0,5,10
+MCS,score,0,0,0
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,classes,0,6,17
+MCS,both,0,7,16
+MCS,both,0,8,9
+MCS,classes,0,8,16
+MCS,both,0,8,16
+MCS,both,0,6,16
+MCS,classes,0,8,16
+MCS,both,0,9,16
+MCS,both,0,7,16
+MCS,score,0,3,3
+MCS,both,0,5,16
+MCS,classes,0,6,15
+MCS,both,0,7,8
+MCS,both,0,7,15
+MCS,classes,0,7,15
+MCS,both,0,5,15
+MCS,both,0,7,15
+MCS,classes,0,8,15
+MCS,both,0,6,15
+MCS,both,0,8,19
+MCS,both,0,9,18
+MCS,classes,0,10,11
+MCS,both,0,10,18
+MCS,both,0,10,18
+MCS,classes,0,8,18
+MCS,both,0,10,18
+MCS,both,0,11,18
+MCS,classes,0,9,18
+MCS,score,0,3,5
+MCS,score,0,2,12
+MCS,classes,0,4,6
+MCS,both,0,4,6
+MCS,both,0,4,6
+MCS,classes,0,4,6
+MCS,both,0,5,7
+MCS,both,0,3,5
+MCS,score,0,5,13
+MCS,both,0,1,1
+MCS,classes,0,1,1
+MCS,both,0,1,1
+MCS,both,0,1,1
+MCS,classes,0,2,2
+MCS,both,0,0,0
+MCS,both,0,6,13
+MCS,both,0,6,13
+MCS,classes,0,6,14
+MCS,both,0,6,13
+MCS,both,0,7,13
+MCS,classes,0,5,13
+MCS,score,0,0,0
+MCS,score,0,2,2
+MCS,classes,0,2,2
+MCS,both,0,3,3
+MCS,both,0,1,1
+MCS,score,0,2,2
+MCS,both,0,2,2
+MCS,classes,0,3,3
+MCS,both,0,1,1
+MCS,both,0,2,2
+MCS,both,0,3,3
+MCS,classes,0,1,1
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,score,0,2,6
+MCS,score,0,1,10
+MCS,classes,0,7,16
+MCS,both,0,9,17
+MCS,both,0,10,17
+MCS,classes,0,9,15
+MCS,both,0,9,15
+MCS,both,0,8,17
+MCS,classes,0,9,17
+MCS,both,0,10,17
+MCS,both,0,9,17
+MCS,score,0,3,16
+MCS,both,0,5,11
+MCS,classes,0,7,13
+MCS,both,0,8,15
+MCS,both,0,7,15
+MCS,classes,0,7,15
+MCS,both,0,6,13
+MCS,both,0,7,13
+MCS,classes,0,8,13
+MCS,both,0,7,13
+MCS,both,0,8,19
+MCS,both,0,10,19
+MCS,classes,0,11,17
+MCS,both,0,10,13
+MCS,both,0,10,13
+MCS,classes,0,9,18
+MCS,both,0,10,19
+MCS,both,0,11,19
+MCS,classes,0,10,19
+MCS,score,0,2,2
+MCS,score,0,3,11
+MCS,classes,0,4,10
+MCS,both,0,4,10
+MCS,both,0,3,4
+MCS,classes,0,4,5
+MCS,both,0,5,6
+MCS,both,0,4,5
+MCS,score,0,3,10
+MCS,both,0,2,8
+MCS,classes,0,2,8
+MCS,both,0,1,2
+MCS,both,0,2,3
+MCS,classes,0,3,4
+MCS,both,0,2,3
+MCS,both,0,5,12
+MCS,both,0,5,12
+MCS,classes,0,4,12
+MCS,both,0,5,12
+MCS,both,0,6,12
+MCS,classes,0,5,12
+MCS,score,0,0,0
+MCS,score,0,1,6
+MCS,classes,0,2,7
+MCS,both,0,3,7
+MCS,both,0,2,7
+MCS,score,0,1,6
+MCS,both,0,2,7
+MCS,classes,0,3,7
+MCS,both,0,2,7
+MCS,both,0,1,1
+MCS,both,0,2,2
+MCS,classes,0,1,1
+MCS,score,0,1,1
+MCS,score,0,0,0
+MCS,score,0,1,1
+MCS,score,0,3,7
+MCS,score,0,1,1
+MCS,classes,0,6,16
+MCS,both,0,8,17
+MCS,both,0,8,13
+MCS,classes,0,10,13
+MCS,both,0,10,13
+MCS,both,0,8,17
+MCS,classes,0,10,18
+MCS,both,0,11,18
+MCS,both,0,11,18
+MCS,score,0,4,8
+MCS,both,0,3,13
+MCS,classes,0,5,14
+MCS,both,0,5,8
+MCS,both,0,7,12
+MCS,classes,0,7,12
+MCS,both,0,5,15
+MCS,both,0,7,15
+MCS,classes,0,8,15
+MCS,both,0,8,13
+MCS,both,0,7,17
+MCS,both,0,9,18
+MCS,classes,0,9,14
+MCS,both,0,11,14
+MCS,both,0,11,14
+MCS,classes,0,9,18
+MCS,both,0,11,19
+MCS,both,0,12,19
+MCS,classes,0,10,18
+MCS,score,0,2,3
+MCS,score,0,2,13
+MCS,classes,0,4,10
+MCS,both,0,4,10
+MCS,both,0,2,3
+MCS,classes,0,4,5
+MCS,both,0,5,6
+MCS,both,0,5,10
+MCS,score,0,4,15
+MCS,both,0,4,9
+MCS,classes,0,4,9
+MCS,both,0,2,2
+MCS,both,0,4,4
+MCS,classes,0,5,5
+MCS,both,0,5,10
+MCS,both,0,6,13
+MCS,both,0,6,13
+MCS,classes,0,4,15
+MCS,both,0,6,15
+MCS,both,0,7,15
+MCS,classes,0,7,12
+MCS,score,0,0,0
+MCS,score,0,2,7
+MCS,classes,0,2,7
+MCS,both,0,3,7
+MCS,both,0,3,11
+MCS,score,0,2,7
+MCS,both,0,2,7
+MCS,classes,0,3,7
+MCS,both,0,3,11
+MCS,both,0,2,2
+MCS,both,0,3,3
+MCS,classes,0,3,9
+MCS,score,0,1,1
+MCS,score,0,1,7
+MCS,score,0,2,8
+MCS,score,0,4,8
+MCS,score,0,1,4
+MCS,classes,0,9,18
+MCS,both,0,9,19
+MCS,both,0,7,13
+MCS,classes,0,11,14
+MCS,both,0,11,14
+MCS,both,0,11,19
+MCS,classes,0,11,19
+MCS,both,0,12,19
+MCS,both,0,10,18
+MCS,score,0,5,11
+MCS,both,0,7,17
+MCS,classes,0,9,16
+MCS,both,0,5,6
+MCS,both,0,9,15
+MCS,classes,0,9,15
+MCS,both,0,9,18
+MCS,both,0,9,17
+MCS,classes,0,10,17
+MCS,both,0,8,17
+MCS,both,0,10,20
+MCS,both,0,10,20
+MCS,classes,0,8,15
+MCS,both,0,12,16
+MCS,both,0,12,16
+MCS,classes,0,12,21
+MCS,both,0,12,20
+MCS,both,0,13,20
+MCS,classes,0,11,20
+MCS,score,0,2,7
+MCS,score,0,4,15
+MCS,classes,0,4,9
+MCS,both,0,4,9
+MCS,both,0,4,4
+MCS,classes,0,4,4
+MCS,both,0,5,5
+MCS,both,0,3,3
+MCS,score,0,6,13
+MCS,both,0,4,12
+MCS,classes,0,4,12
+MCS,both,0,6,11
+MCS,both,0,6,10
+MCS,classes,0,7,11
+MCS,both,0,5,10
+MCS,both,0,6,13
+MCS,both,0,6,13
+MCS,classes,0,6,16
+MCS,both,0,6,15
+MCS,both,0,7,15
+MCS,classes,0,5,15
+MCS,score,0,0,0
+MCS,score,0,4,8
+MCS,classes,0,4,8
+MCS,both,0,5,8
+MCS,both,0,3,7
+MCS,score,0,4,8
+MCS,both,0,4,8
+MCS,classes,0,5,8
+MCS,both,0,3,7
+MCS,both,0,2,2
+MCS,both,0,3,3
+MCS,classes,0,1,1
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,score,0,2,2
+MCS,score,0,1,5
+MCS,score,0,3,10
+MCS,classes,0,10,19
+MCS,both,0,9,18
+MCS,both,0,7,9
+MCS,classes,0,10,18
+MCS,both,0,10,18
+MCS,both,0,10,14
+MCS,classes,0,11,18
+MCS,both,0,11,18
+MCS,both,0,10,18
+MCS,score,0,4,10
+MCS,both,0,9,19
+MCS,classes,0,8,18
+MCS,both,0,6,7
+MCS,both,0,9,18
+MCS,classes,0,9,18
+MCS,both,0,9,14
+MCS,both,0,10,18
+MCS,classes,0,10,18
+MCS,both,0,9,18
+MCS,both,0,9,18
+MCS,both,0,10,20
+MCS,classes,0,8,15
+MCS,both,0,11,20
+MCS,both,0,11,20
+MCS,classes,0,11,18
+MCS,both,0,12,20
+MCS,both,0,12,20
+MCS,classes,0,11,20
+MCS,score,0,1,3
+MCS,score,0,3,15
+MCS,classes,0,4,6
+MCS,both,0,4,6
+MCS,both,0,6,14
+MCS,classes,0,5,7
+MCS,both,0,5,7
+MCS,both,0,4,6
+MCS,score,0,4,15
+MCS,both,0,3,3
+MCS,classes,0,3,3
+MCS,both,0,5,12
+MCS,both,0,4,4
+MCS,classes,0,4,4
+MCS,both,0,3,3
+MCS,both,0,5,15
+MCS,both,0,5,15
+MCS,classes,0,7,11
+MCS,both,0,6,15
+MCS,both,0,6,15
+MCS,classes,0,5,15
+MCS,score,0,0,0
+MCS,score,0,4,10
+MCS,classes,0,1,1
+MCS,both,0,1,1
+MCS,both,0,0,0
+MCS,score,0,4,10
+MCS,both,0,1,1
+MCS,classes,0,1,1
+MCS,both,0,0,0
+MCS,both,0,5,10
+MCS,both,0,5,10
+MCS,classes,0,4,10
+MCS,score,0,0,0
+MCS,score,0,1,1
+MCS,score,0,1,1
+MCS,consecutive window,1,4,13
+MCS,consecutive window,1,8,14
+MCS,consecutive window,1,5,14
+MCS,consecutive window,1,7,11
+MCS,consecutive window,1,6,11
+MCS,consecutive window,1,3,8
+MCS,consecutive window,1,9,12
+MCS,consecutive window,1,0,4
+MCS,consecutive window,1,4,11
+MCS,consecutive window,1,3,10
+MCS,consecutive window,1,7,16
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,6,14
+MCS,four years apart,4,12,18
+MCS,four years apart,4,10,15
+MCS,four years apart,4,9,15
+MCS,four years apart,4,7,14
+MCS,four years apart,4,8,15
+MCS,four years apart,4,8,15
+MCS,four years apart,4,12,19
+MCS,four years apart,4,6,8
+MCS,four years apart,4,7,13
+MCS,four years apart,4,11,19
+MCS,consecutive window,1,3,5
+MCS,consecutive window,1,7,12
+MCS,consecutive window,1,5,13
+MCS,consecutive window,1,6,12
+MCS,consecutive window,1,6,11
+MCS,consecutive window,1,2,5
+MCS,consecutive window,1,8,9
+MCS,consecutive window,1,0,4
+MCS,consecutive window,1,5,12
+MCS,consecutive window,1,4,11
+MCS,consecutive window,1,4,15
+MCS,consecutive window,1,4,6
+MCS,consecutive window,1,3,3
+MCS,four years apart,4,11,16
+MCS,four years apart,4,10,15
+MCS,four years apart,4,7,12
+MCS,four years apart,4,6,15
+MCS,four years apart,4,8,15
+MCS,four years apart,4,9,16
+MCS,four years apart,4,9,17
+MCS,four years apart,4,7,13
+MCS,four years apart,4,5,10
+MCS,four years apart,4,9,16
+MCS,consecutive window,1,4,14
+MCS,consecutive window,1,7,15
+MCS,consecutive window,1,5,16
+MCS,consecutive window,1,10,19
+MCS,consecutive window,1,5,6
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,9,18
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,4,11
+MCS,consecutive window,1,7,10
+MCS,consecutive window,1,3,6
+MCS,consecutive window,1,4,4
+MCS,four years apart,4,10,12
+MCS,four years apart,4,11,18
+MCS,four years apart,4,12,18
+MCS,four years apart,4,8,19
+MCS,four years apart,4,7,17
+MCS,four years apart,4,6,16
+MCS,four years apart,4,6,12
+MCS,four years apart,4,8,17
+MCS,four years apart,4,10,19
+MCS,four years apart,4,14,22
+MCS,consecutive window,1,6,10
+MCS,consecutive window,1,4,9
+MCS,consecutive window,1,3,12
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,5,5
+MCS,consecutive window,1,1,3
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,10
+MCS,consecutive window,1,2,3
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,3
+MCS,consecutive window,1,1,3
+MCS,four years apart,4,6,11
+MCS,four years apart,4,7,15
+MCS,four years apart,4,6,12
+MCS,four years apart,4,4,5
+MCS,four years apart,4,7,7
+MCS,four years apart,4,5,14
+MCS,four years apart,4,6,11
+MCS,four years apart,4,5,10
+MCS,four years apart,4,5,10
+MCS,four years apart,4,5,9
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,11
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,8
+MCS,consecutive window,1,1,2
+MCS,consecutive window,1,4,5
+MCS,consecutive window,1,2,7
+MCS,consecutive window,1,2,7
+MCS,four years apart,4,5,11
+MCS,four years apart,4,5,11
+MCS,four years apart,4,5,11
+MCS,four years apart,4,2,3
+MCS,four years apart,4,4,4
+MCS,four years apart,4,2,8
+MCS,four years apart,4,3,8
+MCS,four years apart,4,5,10
+MCS,four years apart,4,3,4
+MCS,four years apart,4,3,3
+MCS,consecutive window,1,7,17
+MCS,consecutive window,1,6,16
+MCS,consecutive window,1,3,14
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,8,15
+MCS,consecutive window,1,2,9
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,5,11
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,0,0
+MCS,four years apart,4,3,15
+MCS,four years apart,4,7,13
+MCS,four years apart,4,3,14
+MCS,four years apart,4,4,4
+MCS,four years apart,4,9,17
+MCS,four years apart,4,8,9
+MCS,four years apart,4,9,10
+MCS,four years apart,4,6,11
+MCS,four years apart,4,6,15
+MCS,four years apart,4,4,11
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,7
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,6
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,2,2
+MCS,four years apart,4,5,5
+MCS,four years apart,4,1,1
+MCS,four years apart,4,3,7
+MCS,four years apart,4,2,7
+MCS,four years apart,4,2,7
+MCS,four years apart,4,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,7
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,6
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,2,2
+MCS,four years apart,4,2,2
+MCS,four years apart,4,5,5
+MCS,four years apart,4,1,1
+MCS,four years apart,4,3,7
+MCS,four years apart,4,3,7
+MCS,four years apart,4,2,7
+MCS,four years apart,4,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,3,11
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,5,7
+MCS,consecutive window,1,3,9
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,1,9
+MCS,four years apart,4,4,11
+MCS,four years apart,4,2,10
+MCS,four years apart,4,2,10
+MCS,four years apart,4,1,10
+MCS,four years apart,4,7,8
+MCS,four years apart,4,6,13
+MCS,four years apart,4,5,12
+MCS,four years apart,4,6,13
+MCS,four years apart,4,5,11
+MCS,four years apart,4,3,10
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,5,5
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,2,2
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,5,5
+MCS,four years apart,4,5,5
+MCS,four years apart,4,3,3
+MCS,four years apart,4,8,8
+MCS,four years apart,4,5,5
+MCS,four years apart,4,5,5
+MCS,four years apart,4,3,3
+MCS,four years apart,4,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,4,4
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,2,2
+MCS,consecutive window,1,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,4,4
+MCS,four years apart,4,5,5
+MCS,four years apart,4,2,2
+MCS,four years apart,4,6,6
+MCS,four years apart,4,4,4
+MCS,four years apart,4,4,4
+MCS,four years apart,4,2,2
+MCS,four years apart,4,1,1
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,0,0
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,3,3
+MCS,consecutive window,1,1,1
+MCS,consecutive window,1,1,7
+MCS,consecutive window,1,4,10
+MCS,consecutive window,1,2,2
+MCS,four years apart,4,3,3
+MCS,four years apart,4,3,3
+MCS,four years apart,4,4,4
+MCS,four years apart,4,5,5
+MCS,four years apart,4,3,3
+MCS,four years apart,4,6,6
+MCS,four years apart,4,4,4
+MCS,four years apart,4,6,11
+MCS,four years apart,4,1,1
+MCS,four years apart,4,0,0
+PSE,score,0,0,0
+PSE,score,0,2,11
+PSE,classes,0,6,10
+PSE,both,0,5,12
+PSE,both,0,9,14
+PSE,classes,0,8,13
+PSE,both,0,8,13
+PSE,both,0,5,12
+PSE,classes,0,9,14
+PSE,both,0,9,14
+PSE,both,0,8,14
+PSE,score,0,2,11
+PSE,both,0,6,10
+PSE,classes,0,5,12
+PSE,both,0,9,14
+PSE,both,0,8,13
+PSE,classes,0,8,13
+PSE,both,0,5,12
+PSE,both,0,9,14
+PSE,classes,0,9,14
+PSE,both,0,8,14
+PSE,both,0,8,16
+PSE,both,0,7,19
+PSE,classes,0,9,15
+PSE,both,0,10,16
+PSE,both,0,10,16
+PSE,classes,0,7,19
+PSE,both,0,11,19
+PSE,both,0,11,19
+PSE,classes,0,10,19
+PSE,score,0,1,9
+PSE,score,0,3,4
+PSE,classes,0,6,10
+PSE,both,0,6,10
+PSE,both,0,1,9
+PSE,classes,0,5,11
+PSE,both,0,5,11
+PSE,both,0,4,11
+PSE,score,0,4,13
+PSE,both,0,5,8
+PSE,classes,0,5,8
+PSE,both,0,0,0
+PSE,both,0,4,5
+PSE,classes,0,4,5
+PSE,both,0,3,4
+PSE,both,0,9,13
+PSE,both,0,9,13
+PSE,classes,0,4,13
+PSE,both,0,8,14
+PSE,both,0,8,14
+PSE,classes,0,7,14
+PSE,score,0,0,0
+PSE,score,0,5,8
+PSE,classes,0,5,6
+PSE,both,0,5,6
+PSE,both,0,4,6
+PSE,score,0,5,8
+PSE,both,0,5,6
+PSE,classes,0,5,6
+PSE,both,0,4,6
+PSE,both,0,4,5
+PSE,both,0,4,5
+PSE,classes,0,3,4
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,0,11
+PSE,score,0,1,1
+PSE,classes,0,7,14
+PSE,both,0,7,16
+PSE,both,0,8,15
+PSE,classes,0,9,17
+PSE,both,0,9,17
+PSE,both,0,7,16
+PSE,classes,0,10,18
+PSE,both,0,10,18
+PSE,both,0,9,18
+PSE,score,0,1,12
+PSE,both,0,7,15
+PSE,classes,0,7,8
+PSE,both,0,8,16
+PSE,both,0,9,12
+PSE,classes,0,9,12
+PSE,both,0,7,8
+PSE,both,0,10,11
+PSE,classes,0,10,11
+PSE,both,0,9,10
+PSE,both,0,8,15
+PSE,both,0,8,17
+PSE,classes,0,7,14
+PSE,both,0,10,18
+PSE,both,0,10,18
+PSE,classes,0,8,17
+PSE,both,0,11,19
+PSE,both,0,11,19
+PSE,classes,0,10,19
+PSE,score,0,2,11
+PSE,score,0,1,2
+PSE,classes,0,6,10
+PSE,both,0,6,10
+PSE,both,0,4,12
+PSE,classes,0,5,11
+PSE,both,0,5,11
+PSE,both,0,4,11
+PSE,score,0,3,12
+PSE,both,0,4,6
+PSE,classes,0,4,6
+PSE,both,0,2,2
+PSE,both,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,2,2
+PSE,both,0,7,11
+PSE,both,0,7,11
+PSE,classes,0,5,13
+PSE,both,0,6,12
+PSE,both,0,6,12
+PSE,classes,0,5,12
+PSE,score,0,0,0
+PSE,score,0,2,4
+PSE,classes,0,5,6
+PSE,both,0,5,6
+PSE,both,0,4,6
+PSE,score,0,2,4
+PSE,both,0,5,6
+PSE,classes,0,5,6
+PSE,both,0,4,6
+PSE,both,0,5,5
+PSE,both,0,5,5
+PSE,classes,0,4,4
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,3,6
+PSE,score,0,1,6
+PSE,classes,0,9,13
+PSE,both,0,8,12
+PSE,both,0,8,12
+PSE,classes,0,9,16
+PSE,both,0,9,16
+PSE,both,0,9,17
+PSE,classes,0,10,16
+PSE,both,0,10,16
+PSE,both,0,9,16
+PSE,score,0,4,7
+PSE,both,0,10,15
+PSE,classes,0,9,14
+PSE,both,0,9,13
+PSE,both,0,10,16
+PSE,classes,0,10,16
+PSE,both,0,10,17
+PSE,both,0,11,16
+PSE,classes,0,11,16
+PSE,both,0,10,16
+PSE,both,0,10,16
+PSE,both,0,9,15
+PSE,classes,0,9,14
+PSE,both,0,10,17
+PSE,both,0,10,17
+PSE,classes,0,8,17
+PSE,both,0,11,17
+PSE,both,0,11,17
+PSE,classes,0,10,17
+PSE,score,0,1,1
+PSE,score,0,3,3
+PSE,classes,0,4,11
+PSE,both,0,4,11
+PSE,both,0,4,12
+PSE,classes,0,5,11
+PSE,both,0,5,11
+PSE,both,0,4,11
+PSE,score,0,4,4
+PSE,both,0,3,10
+PSE,classes,0,3,10
+PSE,both,0,3,11
+PSE,both,0,4,10
+PSE,classes,0,4,10
+PSE,both,0,3,10
+PSE,both,0,7,14
+PSE,both,0,7,14
+PSE,classes,0,7,15
+PSE,both,0,8,14
+PSE,both,0,8,14
+PSE,classes,0,7,14
+PSE,score,0,0,0
+PSE,score,0,2,2
+PSE,classes,0,3,3
+PSE,both,0,3,3
+PSE,both,0,2,2
+PSE,score,0,2,2
+PSE,both,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,2,2
+PSE,both,0,3,3
+PSE,both,0,3,3
+PSE,classes,0,2,2
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,7,16
+PSE,score,0,5,16
+PSE,classes,0,13,22
+PSE,both,0,12,18
+PSE,both,0,13,22
+PSE,classes,0,14,20
+PSE,both,0,14,20
+PSE,both,0,13,21
+PSE,classes,0,13,18
+PSE,both,0,13,18
+PSE,both,0,12,18
+PSE,score,0,4,5
+PSE,both,0,8,15
+PSE,classes,0,7,15
+PSE,both,0,8,15
+PSE,both,0,9,13
+PSE,classes,0,9,13
+PSE,both,0,8,13
+PSE,both,0,10,14
+PSE,classes,0,10,14
+PSE,both,0,9,13
+PSE,both,0,10,17
+PSE,both,0,9,17
+PSE,classes,0,10,17
+PSE,both,0,11,15
+PSE,both,0,11,15
+PSE,classes,0,10,15
+PSE,both,0,12,16
+PSE,both,0,12,16
+PSE,classes,0,11,15
+PSE,score,0,3,15
+PSE,score,0,0,0
+PSE,classes,0,5,6
+PSE,both,0,5,6
+PSE,both,0,2,3
+PSE,classes,0,8,8
+PSE,both,0,8,8
+PSE,both,0,7,7
+PSE,score,0,3,15
+PSE,both,0,4,13
+PSE,classes,0,4,13
+PSE,both,0,1,13
+PSE,both,0,7,14
+PSE,classes,0,7,14
+PSE,both,0,6,14
+PSE,both,0,5,6
+PSE,both,0,5,6
+PSE,classes,0,2,3
+PSE,both,0,8,8
+PSE,both,0,8,8
+PSE,classes,0,7,7
+PSE,score,0,0,0
+PSE,score,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,3,3
+PSE,both,0,2,2
+PSE,score,0,3,3
+PSE,both,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,2,2
+PSE,both,0,6,6
+PSE,both,0,6,6
+PSE,classes,0,5,5
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,0,0
+PSE,score,0,2,4
+PSE,classes,0,9,16
+PSE,both,0,10,16
+PSE,both,0,8,16
+PSE,classes,0,11,14
+PSE,both,0,11,14
+PSE,both,0,10,16
+PSE,classes,0,12,15
+PSE,both,0,12,15
+PSE,both,0,11,15
+PSE,score,0,2,4
+PSE,both,0,9,16
+PSE,classes,0,10,16
+PSE,both,0,8,16
+PSE,both,0,11,14
+PSE,classes,0,11,14
+PSE,both,0,10,16
+PSE,both,0,12,15
+PSE,classes,0,12,15
+PSE,both,0,11,15
+PSE,both,0,11,17
+PSE,both,0,12,19
+PSE,classes,0,10,17
+PSE,both,0,13,17
+PSE,both,0,13,17
+PSE,classes,0,12,19
+PSE,both,0,14,18
+PSE,both,0,14,18
+PSE,classes,0,13,18
+PSE,score,0,1,13
+PSE,score,0,1,2
+PSE,classes,0,8,15
+PSE,both,0,8,15
+PSE,both,0,3,14
+PSE,classes,0,5,13
+PSE,both,0,5,13
+PSE,both,0,4,13
+PSE,score,0,2,14
+PSE,both,0,7,9
+PSE,classes,0,7,9
+PSE,both,0,2,2
+PSE,both,0,4,4
+PSE,classes,0,4,4
+PSE,both,0,3,3
+PSE,both,0,9,16
+PSE,both,0,9,16
+PSE,classes,0,4,15
+PSE,both,0,6,14
+PSE,both,0,6,14
+PSE,classes,0,5,14
+PSE,score,0,0,0
+PSE,score,0,5,7
+PSE,classes,0,5,6
+PSE,both,0,5,6
+PSE,both,0,4,6
+PSE,score,0,5,7
+PSE,both,0,5,6
+PSE,classes,0,5,6
+PSE,both,0,4,6
+PSE,both,0,6,6
+PSE,both,0,6,6
+PSE,classes,0,5,5
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,4,6
+PSE,classes,0,9,16
+PSE,both,0,9,16
+PSE,both,0,9,16
+PSE,classes,0,11,14
+PSE,both,0,11,14
+PSE,both,0,10,16
+PSE,classes,0,12,15
+PSE,both,0,11,15
+PSE,both,0,11,15
+PSE,score,0,5,7
+PSE,both,0,8,15
+PSE,classes,0,8,15
+PSE,both,0,8,15
+PSE,both,0,10,13
+PSE,classes,0,10,13
+PSE,both,0,9,15
+PSE,both,0,11,14
+PSE,classes,0,10,14
+PSE,both,0,10,14
+PSE,both,0,11,19
+PSE,both,0,11,19
+PSE,classes,0,11,17
+PSE,both,0,13,18
+PSE,both,0,13,18
+PSE,classes,0,12,19
+PSE,both,0,14,18
+PSE,both,0,13,18
+PSE,classes,0,13,18
+PSE,score,0,0,0
+PSE,score,0,0,13
+PSE,classes,0,8,10
+PSE,both,0,8,10
+PSE,both,0,3,3
+PSE,classes,0,5,5
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,score,0,0,13
+PSE,both,0,8,10
+PSE,classes,0,8,10
+PSE,both,0,3,3
+PSE,both,0,5,5
+PSE,classes,0,4,4
+PSE,both,0,4,4
+PSE,both,0,8,15
+PSE,both,0,8,15
+PSE,classes,0,3,14
+PSE,both,0,5,13
+PSE,both,0,4,13
+PSE,classes,0,4,13
+PSE,score,0,0,0
+PSE,score,0,5,7
+PSE,classes,0,5,6
+PSE,both,0,4,6
+PSE,both,0,4,6
+PSE,score,0,5,7
+PSE,both,0,5,6
+PSE,classes,0,4,6
+PSE,both,0,4,6
+PSE,both,0,6,6
+PSE,both,0,5,5
+PSE,classes,0,5,5
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,3,10
+PSE,classes,0,9,15
+PSE,both,0,9,15
+PSE,both,0,10,16
+PSE,classes,0,12,15
+PSE,both,0,12,15
+PSE,both,0,11,18
+PSE,classes,0,13,17
+PSE,both,0,12,17
+PSE,both,0,11,14
+PSE,score,0,4,11
+PSE,both,0,8,14
+PSE,classes,0,8,14
+PSE,both,0,9,15
+PSE,both,0,11,14
+PSE,classes,0,11,14
+PSE,both,0,10,17
+PSE,both,0,12,16
+PSE,classes,0,11,16
+PSE,both,0,10,13
+PSE,both,0,10,19
+PSE,both,0,10,19
+PSE,classes,0,7,11
+PSE,both,0,11,19
+PSE,both,0,11,19
+PSE,classes,0,12,22
+PSE,both,0,14,21
+PSE,both,0,13,21
+PSE,classes,0,12,18
+PSE,score,0,0,0
+PSE,score,0,5,14
+PSE,classes,0,5,9
+PSE,both,0,5,9
+PSE,both,0,2,3
+PSE,classes,0,4,5
+PSE,both,0,3,4
+PSE,both,0,2,10
+PSE,score,0,5,14
+PSE,both,0,5,9
+PSE,classes,0,5,9
+PSE,both,0,2,3
+PSE,both,0,4,5
+PSE,classes,0,3,4
+PSE,both,0,2,10
+PSE,both,0,6,15
+PSE,both,0,6,15
+PSE,classes,0,7,17
+PSE,both,0,9,16
+PSE,both,0,8,16
+PSE,classes,0,7,14
+PSE,score,0,0,0
+PSE,score,0,5,8
+PSE,classes,0,3,5
+PSE,both,0,2,5
+PSE,both,0,3,6
+PSE,score,0,5,8
+PSE,both,0,3,5
+PSE,classes,0,2,5
+PSE,both,0,3,6
+PSE,both,0,4,4
+PSE,both,0,3,3
+PSE,classes,0,4,11
+PSE,score,0,1,1
+PSE,score,0,2,8
+PSE,score,0,1,8
+PSE,score,0,4,15
+PSE,score,0,1,1
+PSE,classes,0,9,17
+PSE,both,0,9,17
+PSE,both,0,9,17
+PSE,classes,0,9,13
+PSE,both,0,10,15
+PSE,both,0,12,16
+PSE,classes,0,11,19
+PSE,both,0,10,19
+PSE,both,0,9,15
+PSE,score,0,5,16
+PSE,both,0,7,12
+PSE,classes,0,7,12
+PSE,both,0,7,13
+PSE,both,0,9,11
+PSE,classes,0,10,14
+PSE,both,0,10,10
+PSE,both,0,11,15
+PSE,classes,0,10,15
+PSE,both,0,9,12
+PSE,both,0,10,18
+PSE,both,0,10,18
+PSE,classes,0,10,18
+PSE,both,0,10,14
+PSE,both,0,11,16
+PSE,classes,0,13,17
+PSE,both,0,12,20
+PSE,both,0,11,20
+PSE,classes,0,10,16
+PSE,score,0,0,0
+PSE,score,0,2,11
+PSE,classes,0,2,5
+PSE,both,0,3,8
+PSE,both,0,3,7
+PSE,classes,0,6,8
+PSE,both,0,5,7
+PSE,both,0,4,8
+PSE,score,0,2,11
+PSE,both,0,2,5
+PSE,classes,0,3,8
+PSE,both,0,3,7
+PSE,both,0,6,8
+PSE,classes,0,5,7
+PSE,both,0,4,8
+PSE,both,0,4,11
+PSE,both,0,5,14
+PSE,classes,0,5,11
+PSE,both,0,8,15
+PSE,both,0,7,15
+PSE,classes,0,6,13
+PSE,score,0,1,3
+PSE,score,0,3,4
+PSE,classes,0,4,8
+PSE,both,0,3,8
+PSE,both,0,2,3
+PSE,score,0,4,7
+PSE,both,0,3,5
+PSE,classes,0,2,5
+PSE,both,0,1,4
+PSE,both,0,7,11
+PSE,both,0,6,11
+PSE,classes,0,5,6
+PSE,score,0,1,1
+PSE,score,0,2,7
+PSE,score,0,1,7
+PSE,score,0,5,16
+PSE,score,0,0,0
+PSE,classes,0,10,18
+PSE,both,0,10,18
+PSE,both,0,8,17
+PSE,classes,0,10,14
+PSE,both,0,10,14
+PSE,both,0,11,15
+PSE,classes,0,14,21
+PSE,both,0,13,18
+PSE,both,0,10,16
+PSE,score,0,5,16
+PSE,both,0,5,13
+PSE,classes,0,5,13
+PSE,both,0,5,9
+PSE,both,0,7,12
+PSE,classes,0,7,12
+PSE,both,0,6,11
+PSE,both,0,9,16
+PSE,classes,0,8,14
+PSE,both,0,9,14
+PSE,both,0,10,18
+PSE,both,0,10,18
+PSE,classes,0,8,17
+PSE,both,0,10,14
+PSE,both,0,10,14
+PSE,classes,0,11,15
+PSE,both,0,14,21
+PSE,both,0,13,18
+PSE,classes,0,10,16
+PSE,score,0,0,0
+PSE,score,0,2,10
+PSE,classes,0,2,5
+PSE,both,0,2,5
+PSE,both,0,1,4
+PSE,classes,0,4,6
+PSE,both,0,3,8
+PSE,both,0,4,8
+PSE,score,0,2,10
+PSE,both,0,2,5
+PSE,classes,0,2,5
+PSE,both,0,1,4
+PSE,both,0,4,6
+PSE,classes,0,3,8
+PSE,both,0,4,8
+PSE,both,0,4,11
+PSE,both,0,4,11
+PSE,classes,0,3,10
+PSE,both,0,6,13
+PSE,both,0,5,13
+PSE,classes,0,4,11
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,classes,0,4,8
+PSE,both,0,3,5
+PSE,both,0,2,3
+PSE,score,0,1,1
+PSE,both,0,4,8
+PSE,classes,0,3,5
+PSE,both,0,2,3
+PSE,both,0,3,7
+PSE,both,0,2,4
+PSE,classes,0,3,4
+PSE,score,0,1,3
+PSE,score,0,4,8
+PSE,score,0,3,5
+PSE,score,0,1,3
+PSE,score,0,1,6
+PSE,classes,0,9,18
+PSE,both,0,11,17
+PSE,both,0,8,18
+PSE,classes,0,11,19
+PSE,both,0,11,19
+PSE,both,0,9,14
+PSE,classes,0,13,17
+PSE,both,0,12,17
+PSE,both,0,12,17
+PSE,score,0,2,9
+PSE,both,0,8,16
+PSE,classes,0,10,15
+PSE,both,0,7,16
+PSE,both,0,10,19
+PSE,classes,0,10,19
+PSE,both,0,8,12
+PSE,both,0,12,15
+PSE,classes,0,11,17
+PSE,both,0,11,17
+PSE,both,0,10,21
+PSE,both,0,12,21
+PSE,classes,0,9,21
+PSE,both,0,12,18
+PSE,both,0,12,18
+PSE,classes,0,10,19
+PSE,both,0,14,20
+PSE,both,0,13,17
+PSE,classes,0,13,17
+PSE,score,0,2,4
+PSE,score,0,1,1
+PSE,classes,0,2,5
+PSE,both,0,2,5
+PSE,both,0,2,5
+PSE,classes,0,4,6
+PSE,both,0,3,8
+PSE,both,0,3,8
+PSE,score,0,3,5
+PSE,both,0,4,9
+PSE,classes,0,4,9
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,classes,0,3,6
+PSE,both,0,3,6
+PSE,both,0,3,6
+PSE,both,0,3,6
+PSE,classes,0,3,6
+PSE,both,0,5,7
+PSE,both,0,4,9
+PSE,classes,0,4,9
+PSE,score,0,0,0
+PSE,score,0,2,8
+PSE,classes,0,2,6
+PSE,both,0,1,3
+PSE,both,0,1,3
+PSE,score,0,2,8
+PSE,both,0,2,6
+PSE,classes,0,1,3
+PSE,both,0,1,3
+PSE,both,0,4,4
+PSE,both,0,3,6
+PSE,classes,0,3,6
+PSE,score,0,1,3
+PSE,score,0,1,3
+PSE,score,0,0,0
+PSE,score,0,6,21
+PSE,score,0,0,0
+PSE,classes,0,11,20
+PSE,both,0,9,16
+PSE,both,0,8,17
+PSE,classes,0,12,18
+PSE,both,0,12,18
+PSE,both,0,10,19
+PSE,classes,0,13,18
+PSE,both,0,13,18
+PSE,both,0,12,18
+PSE,score,0,6,21
+PSE,both,0,5,9
+PSE,classes,0,7,11
+PSE,both,0,4,13
+PSE,both,0,6,9
+PSE,classes,0,6,9
+PSE,both,0,6,9
+PSE,both,0,7,10
+PSE,classes,0,7,10
+PSE,both,0,6,9
+PSE,both,0,11,20
+PSE,both,0,9,16
+PSE,classes,0,8,17
+PSE,both,0,12,18
+PSE,both,0,12,18
+PSE,classes,0,10,19
+PSE,both,0,13,18
+PSE,both,0,13,18
+PSE,classes,0,12,18
+PSE,score,0,2,7
+PSE,score,0,3,8
+PSE,classes,0,1,6
+PSE,both,0,1,6
+PSE,both,0,1,8
+PSE,classes,0,4,9
+PSE,both,0,4,9
+PSE,both,0,3,8
+PSE,score,0,3,10
+PSE,both,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,1,9
+PSE,both,0,6,6
+PSE,classes,0,6,6
+PSE,both,0,5,5
+PSE,both,0,4,10
+PSE,both,0,4,10
+PSE,classes,0,2,13
+PSE,both,0,7,13
+PSE,both,0,7,13
+PSE,classes,0,6,12
+PSE,score,0,0,0
+PSE,score,0,2,8
+PSE,classes,0,3,3
+PSE,both,0,3,3
+PSE,both,0,2,2
+PSE,score,0,2,8
+PSE,both,0,3,3
+PSE,classes,0,3,3
+PSE,both,0,2,2
+PSE,both,0,5,9
+PSE,both,0,5,9
+PSE,classes,0,4,9
+PSE,score,0,0,0
+PSE,score,0,1,1
+PSE,score,0,1,1
+PSE,score,0,1,2
+PSE,score,0,6,16
+PSE,classes,0,6,14
+PSE,both,0,6,14
+PSE,both,0,7,15
+PSE,classes,0,7,8
+PSE,both,0,8,9
+PSE,both,0,7,8
+PSE,classes,0,9,9
+PSE,both,0,9,9
+PSE,both,0,8,8
+PSE,score,0,7,17
+PSE,both,0,5,13
+PSE,classes,0,5,13
+PSE,both,0,6,14
+PSE,both,0,6,7
+PSE,classes,0,7,8
+PSE,both,0,6,7
+PSE,both,0,8,8
+PSE,classes,0,8,8
+PSE,both,0,7,7
+PSE,both,0,8,19
+PSE,both,0,8,19
+PSE,classes,0,7,16
+PSE,both,0,9,17
+PSE,both,0,10,17
+PSE,classes,0,9,17
+PSE,both,0,11,17
+PSE,both,0,11,17
+PSE,classes,0,10,17
+PSE,score,0,0,0
+PSE,score,0,3,14
+PSE,classes,0,3,8
+PSE,both,0,2,7
+PSE,both,0,3,8
+PSE,classes,0,3,8
+PSE,both,0,3,8
+PSE,both,0,4,9
+PSE,score,0,3,14
+PSE,both,0,3,8
+PSE,classes,0,2,7
+PSE,both,0,3,8
+PSE,both,0,3,8
+PSE,classes,0,3,8
+PSE,both,0,4,9
+PSE,both,0,6,13
+PSE,both,0,5,12
+PSE,classes,0,6,13
+PSE,both,0,6,12
+PSE,both,0,6,12
+PSE,classes,0,7,13
+PSE,score,0,3,3
+PSE,score,0,0,0
+PSE,classes,0,4,4
+PSE,both,0,4,4
+PSE,both,0,1,1
+PSE,score,0,3,3
+PSE,both,0,1,1
+PSE,classes,0,1,1
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,classes,0,1,1
+PSE,score,0,0,0
+PSE,score,0,3,3
+PSE,score,0,3,3
+PSE,score,0,0,0
+PSE,score,0,9,20
+PSE,classes,0,9,14
+PSE,both,0,9,19
+PSE,both,0,10,17
+PSE,classes,0,8,15
+PSE,both,0,9,16
+PSE,both,0,8,15
+PSE,classes,0,10,16
+PSE,both,0,10,16
+PSE,both,0,9,15
+PSE,score,0,9,20
+PSE,both,0,9,14
+PSE,classes,0,9,19
+PSE,both,0,10,17
+PSE,both,0,8,15
+PSE,classes,0,9,16
+PSE,both,0,8,15
+PSE,both,0,10,16
+PSE,classes,0,10,16
+PSE,both,0,9,15
+PSE,both,0,8,14
+PSE,both,0,8,19
+PSE,classes,0,5,11
+PSE,both,0,9,17
+PSE,both,0,10,17
+PSE,classes,0,9,17
+PSE,both,0,11,17
+PSE,both,0,11,17
+PSE,classes,0,10,17
+PSE,score,0,0,11
+PSE,score,0,3,5
+PSE,classes,0,1,11
+PSE,both,0,2,11
+PSE,both,0,3,13
+PSE,classes,0,3,11
+PSE,both,0,3,11
+PSE,both,0,4,13
+PSE,score,0,3,14
+PSE,both,0,1,7
+PSE,classes,0,2,7
+PSE,both,0,3,8
+PSE,both,0,3,8
+PSE,classes,0,3,8
+PSE,both,0,4,9
+PSE,both,0,4,12
+PSE,both,0,5,12
+PSE,classes,0,6,14
+PSE,both,0,6,12
+PSE,both,0,6,12
+PSE,classes,0,7,14
+PSE,score,0,1,1
+PSE,score,0,2,2
+PSE,classes,0,2,2
+PSE,both,0,2,2
+PSE,both,0,3,3
+PSE,score,0,3,3
+PSE,both,0,1,1
+PSE,classes,0,1,1
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,both,0,4,4
+PSE,classes,0,1,1
+PSE,score,0,0,0
+PSE,score,0,3,3
+PSE,score,0,3,3
+PSE,score,0,2,2
+PSE,score,0,1,3
+PSE,classes,0,9,10
+PSE,both,0,10,20
+PSE,both,0,11,11
+PSE,classes,0,9,16
+PSE,both,0,9,16
+PSE,both,0,9,16
+PSE,classes,0,12,19
+PSE,both,0,11,17
+PSE,both,0,10,16
+PSE,score,0,3,5
+PSE,both,0,7,8
+PSE,classes,0,8,18
+PSE,both,0,9,9
+PSE,both,0,7,14
+PSE,classes,0,7,14
+PSE,both,0,7,14
+PSE,both,0,10,17
+PSE,classes,0,9,15
+PSE,both,0,8,14
+PSE,both,0,10,12
+PSE,both,0,11,21
+PSE,classes,0,12,13
+PSE,both,0,10,16
+PSE,both,0,10,16
+PSE,classes,0,10,16
+PSE,both,0,13,20
+PSE,both,0,12,17
+PSE,classes,0,11,16
+PSE,score,0,1,13
+PSE,score,0,2,3
+PSE,classes,0,4,12
+PSE,both,0,4,12
+PSE,both,0,4,12
+PSE,classes,0,5,13
+PSE,both,0,4,11
+PSE,both,0,3,10
+PSE,score,0,3,15
+PSE,both,0,3,8
+PSE,classes,0,3,8
+PSE,both,0,3,8
+PSE,both,0,4,4
+PSE,classes,0,3,8
+PSE,both,0,2,8
+PSE,both,0,6,14
+PSE,both,0,6,14
+PSE,classes,0,6,14
+PSE,both,0,7,15
+PSE,both,0,6,13
+PSE,classes,0,5,12
+PSE,score,0,0,0
+PSE,score,0,0,0
+PSE,classes,0,5,8
+PSE,both,0,4,4
+PSE,both,0,3,3
+PSE,score,0,0,0
+PSE,both,0,5,8
+PSE,classes,0,4,4
+PSE,both,0,3,3
+PSE,both,0,5,8
+PSE,both,0,4,4
+PSE,classes,0,3,3
+PSE,score,0,1,5
+PSE,score,0,2,6
+PSE,score,0,1,1
+PSE,consecutive window,1,7,15
+PSE,consecutive window,1,6,14
+PSE,consecutive window,1,11,16
+PSE,consecutive window,1,5,13
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,3,5
+PSE,consecutive window,1,4,16
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,1,11
+PSE,consecutive window,1,1,6
+PSE,consecutive window,1,4,15
+PSE,consecutive window,1,7,15
+PSE,consecutive window,1,3,3
+PSE,four years apart,4,7,13
+PSE,four years apart,4,6,17
+PSE,four years apart,4,9,16
+PSE,four years apart,4,10,16
+PSE,four years apart,4,6,16
+PSE,four years apart,4,7,19
+PSE,four years apart,4,7,18
+PSE,four years apart,4,5,14
+PSE,four years apart,4,5,17
+PSE,four years apart,4,7,17
+PSE,consecutive window,1,7,16
+PSE,consecutive window,1,9,19
+PSE,consecutive window,1,7,16
+PSE,consecutive window,1,6,19
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,1,3
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,2,4
+PSE,consecutive window,1,3,17
+PSE,consecutive window,1,4,15
+PSE,consecutive window,1,5,10
+PSE,consecutive window,1,6,15
+PSE,consecutive window,1,1,1
+PSE,four years apart,4,7,13
+PSE,four years apart,4,7,17
+PSE,four years apart,4,5,11
+PSE,four years apart,4,7,18
+PSE,four years apart,4,5,9
+PSE,four years apart,4,5,19
+PSE,four years apart,4,4,11
+PSE,four years apart,4,6,9
+PSE,four years apart,4,6,11
+PSE,four years apart,4,4,14
+PSE,consecutive window,1,8,19
+PSE,consecutive window,1,8,19
+PSE,consecutive window,1,9,19
+PSE,consecutive window,1,4,16
+PSE,consecutive window,1,4,4
+PSE,consecutive window,1,6,13
+PSE,consecutive window,1,6,19
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,9
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,4,5
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,7,19
+PSE,four years apart,4,5,8
+PSE,four years apart,4,7,18
+PSE,four years apart,4,11,18
+PSE,four years apart,4,6,19
+PSE,four years apart,4,8,19
+PSE,four years apart,4,6,18
+PSE,four years apart,4,8,20
+PSE,four years apart,4,4,11
+PSE,four years apart,4,6,13
+PSE,four years apart,4,5,16
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,5,15
+PSE,consecutive window,1,3,15
+PSE,consecutive window,1,0,13
+PSE,consecutive window,1,3,4
+PSE,consecutive window,1,2,7
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,1,5
+PSE,consecutive window,1,3,9
+PSE,consecutive window,1,2,12
+PSE,consecutive window,1,1,6
+PSE,four years apart,4,6,13
+PSE,four years apart,4,6,15
+PSE,four years apart,4,5,15
+PSE,four years apart,4,6,10
+PSE,four years apart,4,5,12
+PSE,four years apart,4,5,8
+PSE,four years apart,4,3,7
+PSE,four years apart,4,2,4
+PSE,four years apart,4,4,13
+PSE,four years apart,4,5,13
+PSE,consecutive window,1,1,2
+PSE,consecutive window,1,1,10
+PSE,consecutive window,1,5,12
+PSE,consecutive window,1,1,13
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,3,4
+PSE,consecutive window,1,2,7
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,4
+PSE,consecutive window,1,5,11
+PSE,consecutive window,1,5,11
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,four years apart,4,4,5
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,14
+PSE,four years apart,4,5,12
+PSE,four years apart,4,4,7
+PSE,four years apart,4,7,7
+PSE,four years apart,4,1,10
+PSE,four years apart,4,2,4
+PSE,four years apart,4,4,6
+PSE,four years apart,4,4,4
+PSE,consecutive window,1,4,6
+PSE,consecutive window,1,4,6
+PSE,consecutive window,1,2,12
+PSE,consecutive window,1,4,16
+PSE,consecutive window,1,1,2
+PSE,consecutive window,1,6,6
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,2,3
+PSE,consecutive window,1,3,11
+PSE,consecutive window,1,3,11
+PSE,consecutive window,1,3,3
+PSE,consecutive window,1,2,10
+PSE,consecutive window,1,4,12
+PSE,four years apart,4,6,14
+PSE,four years apart,4,7,14
+PSE,four years apart,4,7,15
+PSE,four years apart,4,8,18
+PSE,four years apart,4,2,3
+PSE,four years apart,4,6,13
+PSE,four years apart,4,3,4
+PSE,four years apart,4,5,6
+PSE,four years apart,4,3,11
+PSE,four years apart,4,8,16
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,4
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,4,6
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,4,4
+PSE,consecutive window,1,3,5
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,2
+PSE,four years apart,4,0,0
+PSE,four years apart,4,2,2
+PSE,four years apart,4,4,6
+PSE,four years apart,4,3,8
+PSE,four years apart,4,5,7
+PSE,four years apart,4,5,7
+PSE,four years apart,4,3,5
+PSE,four years apart,4,1,1
+PSE,four years apart,4,3,3
+PSE,four years apart,4,1,1
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,4
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,4,6
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,4,4
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,1,3
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,4,4
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,3,3
+PSE,four years apart,4,0,0
+PSE,four years apart,4,2,2
+PSE,four years apart,4,4,6
+PSE,four years apart,4,2,5
+PSE,four years apart,4,5,7
+PSE,four years apart,4,5,7
+PSE,four years apart,4,3,5
+PSE,four years apart,4,3,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,1,1
+PSE,consecutive window,1,3,4
+PSE,consecutive window,1,4,4
+PSE,consecutive window,1,5,5
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,3,11
+PSE,consecutive window,1,2,3
+PSE,consecutive window,1,1,7
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,1,7
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,four years apart,4,2,3
+PSE,four years apart,4,3,3
+PSE,four years apart,4,5,5
+PSE,four years apart,4,3,11
+PSE,four years apart,4,7,12
+PSE,four years apart,4,6,6
+PSE,four years apart,4,4,4
+PSE,four years apart,4,2,3
+PSE,four years apart,4,0,0
+PSE,four years apart,4,1,7
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,3,6
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,3,7
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,7,10
+PSE,four years apart,4,5,8
+PSE,four years apart,4,3,6
+PSE,four years apart,4,4,4
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,1,1
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,5
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,3
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,four years apart,4,4,4
+PSE,four years apart,4,5,5
+PSE,four years apart,4,5,5
+PSE,four years apart,4,5,5
+PSE,four years apart,4,5,7
+PSE,four years apart,4,4,7
+PSE,four years apart,4,6,10
+PSE,four years apart,4,4,8
+PSE,four years apart,4,2,3
+PSE,four years apart,4,4,5
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,1,8
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,3,5
+PSE,consecutive window,1,1,3
+PSE,consecutive window,1,2,2
+PSE,consecutive window,1,0,0
+PSE,consecutive window,1,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,5,11
+PSE,four years apart,4,3,9
+PSE,four years apart,4,1,8
+PSE,four years apart,4,4,7
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,4,4
+PSE,four years apart,4,3,5
+SSH,score,0,6,14
+SSH,score,0,5,15
+SSH,classes,0,9,14
+SSH,both,0,10,15
+SSH,both,0,10,13
+SSH,classes,0,11,18
+SSH,both,0,11,18
+SSH,both,0,10,16
+SSH,classes,0,12,18
+SSH,both,0,11,17
+SSH,both,0,10,18
+SSH,score,0,5,6
+SSH,both,0,7,14
+SSH,classes,0,8,15
+SSH,both,0,10,16
+SSH,both,0,9,15
+SSH,classes,0,7,14
+SSH,both,0,8,9
+SSH,both,0,12,17
+SSH,classes,0,11,16
+SSH,both,0,10,17
+SSH,both,0,8,16
+SSH,both,0,9,17
+SSH,classes,0,9,16
+SSH,both,0,10,17
+SSH,both,0,10,17
+SSH,classes,0,9,11
+SSH,both,0,13,19
+SSH,both,0,12,18
+SSH,classes,0,11,19
+SSH,score,0,1,3
+SSH,score,0,3,5
+SSH,classes,0,2,8
+SSH,both,0,2,7
+SSH,both,0,3,11
+SSH,classes,0,5,10
+SSH,both,0,4,9
+SSH,both,0,5,10
+SSH,score,0,4,7
+SSH,both,0,1,5
+SSH,classes,0,1,4
+SSH,both,0,4,10
+SSH,both,0,4,7
+SSH,classes,0,3,6
+SSH,both,0,4,7
+SSH,both,0,5,12
+SSH,both,0,5,11
+SSH,classes,0,4,11
+SSH,both,0,8,14
+SSH,both,0,7,13
+SSH,classes,0,8,14
+SSH,score,0,2,2
+SSH,score,0,3,9
+SSH,classes,0,3,3
+SSH,both,0,2,2
+SSH,both,0,3,3
+SSH,score,0,5,10
+SSH,both,0,5,5
+SSH,classes,0,4,4
+SSH,both,0,5,5
+SSH,both,0,6,11
+SSH,both,0,5,10
+SSH,classes,0,4,11
+SSH,score,0,1,1
+SSH,score,0,2,2
+SSH,score,0,3,3
+SSH,score,0,0,2
+SSH,score,0,5,14
+SSH,classes,0,7,11
+SSH,both,0,8,11
+SSH,both,0,7,10
+SSH,classes,0,9,15
+SSH,both,0,9,15
+SSH,both,0,9,12
+SSH,classes,0,11,16
+SSH,both,0,12,16
+SSH,both,0,11,16
+SSH,score,0,5,14
+SSH,both,0,7,10
+SSH,classes,0,8,10
+SSH,both,0,7,9
+SSH,both,0,9,14
+SSH,classes,0,9,14
+SSH,both,0,9,11
+SSH,both,0,11,16
+SSH,classes,0,12,16
+SSH,both,0,11,16
+SSH,both,0,8,16
+SSH,both,0,9,17
+SSH,classes,0,8,15
+SSH,both,0,10,17
+SSH,both,0,10,17
+SSH,classes,0,10,18
+SSH,both,0,12,19
+SSH,both,0,13,18
+SSH,classes,0,12,19
+SSH,score,0,1,3
+SSH,score,0,2,3
+SSH,classes,0,2,7
+SSH,both,0,2,7
+SSH,both,0,2,4
+SSH,classes,0,4,9
+SSH,both,0,5,9
+SSH,both,0,4,9
+SSH,score,0,3,6
+SSH,both,0,1,4
+SSH,classes,0,1,4
+SSH,both,0,1,1
+SSH,both,0,3,6
+SSH,classes,0,4,6
+SSH,both,0,3,6
+SSH,both,0,4,10
+SSH,both,0,4,10
+SSH,classes,0,4,7
+SSH,both,0,6,12
+SSH,both,0,7,12
+SSH,classes,0,6,12
+SSH,score,0,0,0
+SSH,score,0,2,5
+SSH,classes,0,4,4
+SSH,both,0,3,3
+SSH,both,0,4,4
+SSH,score,0,2,5
+SSH,both,0,4,4
+SSH,classes,0,3,3
+SSH,both,0,4,4
+SSH,both,0,4,7
+SSH,both,0,5,7
+SSH,classes,0,4,7
+SSH,score,0,3,3
+SSH,score,0,0,0
+SSH,score,0,3,3
+SSH,score,0,1,1
+SSH,score,0,2,2
+SSH,classes,0,7,14
+SSH,both,0,7,14
+SSH,both,0,8,16
+SSH,classes,0,8,15
+SSH,both,0,8,15
+SSH,both,0,10,13
+SSH,classes,0,9,16
+SSH,both,0,11,16
+SSH,both,0,8,15
+SSH,score,0,3,3
+SSH,both,0,6,13
+SSH,classes,0,6,13
+SSH,both,0,7,15
+SSH,both,0,7,14
+SSH,classes,0,7,14
+SSH,both,0,9,12
+SSH,both,0,8,15
+SSH,classes,0,10,15
+SSH,both,0,7,14
+SSH,both,0,9,16
+SSH,both,0,9,16
+SSH,classes,0,10,18
+SSH,both,0,10,17
+SSH,both,0,10,17
+SSH,classes,0,12,15
+SSH,both,0,11,18
+SSH,both,0,13,18
+SSH,classes,0,10,17
+SSH,score,0,0,0
+SSH,score,0,5,7
+SSH,classes,0,5,7
+SSH,both,0,5,7
+SSH,both,0,7,12
+SSH,classes,0,4,7
+SSH,both,0,6,8
+SSH,both,0,5,8
+SSH,score,0,5,7
+SSH,both,0,5,7
+SSH,classes,0,5,7
+SSH,both,0,7,12
+SSH,both,0,4,7
+SSH,classes,0,6,8
+SSH,both,0,5,8
+SSH,both,0,4,9
+SSH,both,0,4,9
+SSH,classes,0,6,14
+SSH,both,0,5,10
+SSH,both,0,7,11
+SSH,classes,0,4,10
+SSH,score,0,0,0
+SSH,score,0,4,8
+SSH,classes,0,3,3
+SSH,both,0,3,3
+SSH,both,0,2,2
+SSH,score,0,4,8
+SSH,both,0,3,3
+SSH,classes,0,3,3
+SSH,both,0,2,2
+SSH,both,0,5,9
+SSH,both,0,5,8
+SSH,classes,0,4,8
+SSH,score,0,2,2
+SSH,score,0,1,1
+SSH,score,0,3,3
+SSH,score,0,6,11
+SSH,score,0,4,7
+SSH,classes,0,12,18
+SSH,both,0,11,17
+SSH,both,0,15,22
+SSH,classes,0,12,17
+SSH,both,0,12,17
+SSH,both,0,13,18
+SSH,classes,0,12,17
+SSH,both,0,13,16
+SSH,both,0,13,18
+SSH,score,0,8,15
+SSH,both,0,10,17
+SSH,classes,0,9,16
+SSH,both,0,15,19
+SSH,both,0,10,16
+SSH,classes,0,10,16
+SSH,both,0,13,18
+SSH,both,0,10,16
+SSH,classes,0,11,15
+SSH,both,0,11,17
+SSH,both,0,14,19
+SSH,both,0,13,18
+SSH,classes,0,13,20
+SSH,both,0,12,19
+SSH,both,0,12,19
+SSH,classes,0,11,17
+SSH,both,0,12,19
+SSH,both,0,13,18
+SSH,classes,0,13,18
+SSH,score,0,1,1
+SSH,score,0,7,11
+SSH,classes,0,4,7
+SSH,both,0,4,7
+SSH,both,0,7,12
+SSH,classes,0,4,8
+SSH,both,0,7,9
+SSH,both,0,3,3
+SSH,score,0,8,12
+SSH,both,0,3,6
+SSH,classes,0,3,6
+SSH,both,0,6,11
+SSH,both,0,3,7
+SSH,classes,0,6,8
+SSH,both,0,2,2
+SSH,both,0,7,13
+SSH,both,0,7,13
+SSH,classes,0,6,12
+SSH,both,0,7,13
+SSH,both,0,8,12
+SSH,classes,0,6,11
+SSH,score,0,0,0
+SSH,score,0,5,10
+SSH,classes,0,2,2
+SSH,both,0,3,3
+SSH,both,0,1,4
+SSH,score,0,5,10
+SSH,both,0,2,2
+SSH,classes,0,3,3
+SSH,both,0,1,4
+SSH,both,0,3,9
+SSH,both,0,6,10
+SSH,classes,0,4,10
+SSH,score,0,3,3
+SSH,score,0,1,5
+SSH,score,0,4,6
+SSH,score,0,1,2
+SSH,score,0,2,4
+SSH,classes,0,7,11
+SSH,both,0,7,11
+SSH,both,0,13,17
+SSH,classes,0,10,16
+SSH,both,0,10,16
+SSH,both,0,11,18
+SSH,classes,0,10,16
+SSH,both,0,11,15
+SSH,both,0,9,16
+SSH,score,0,3,6
+SSH,both,0,6,9
+SSH,classes,0,6,9
+SSH,both,0,12,17
+SSH,both,0,9,14
+SSH,classes,0,9,14
+SSH,both,0,10,18
+SSH,both,0,9,14
+SSH,classes,0,10,14
+SSH,both,0,8,16
+SSH,both,0,9,14
+SSH,both,0,9,14
+SSH,classes,0,15,19
+SSH,both,0,12,18
+SSH,both,0,12,18
+SSH,classes,0,13,18
+SSH,both,0,12,18
+SSH,both,0,13,17
+SSH,classes,0,11,17
+SSH,score,0,0,0
+SSH,score,0,8,11
+SSH,classes,0,5,7
+SSH,both,0,5,7
+SSH,both,0,6,12
+SSH,classes,0,5,7
+SSH,both,0,6,8
+SSH,both,0,4,9
+SSH,score,0,8,11
+SSH,both,0,5,7
+SSH,classes,0,5,7
+SSH,both,0,6,12
+SSH,both,0,5,7
+SSH,classes,0,6,8
+SSH,both,0,4,9
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,4,8
+SSH,both,0,5,11
+SSH,both,0,8,13
+SSH,classes,0,4,10
+SSH,score,0,0,0
+SSH,score,0,3,9
+SSH,classes,0,0,0
+SSH,both,0,3,3
+SSH,both,0,1,5
+SSH,score,0,3,9
+SSH,both,0,0,0
+SSH,classes,0,3,3
+SSH,both,0,1,5
+SSH,both,0,3,9
+SSH,both,0,6,10
+SSH,classes,0,2,4
+SSH,score,0,3,3
+SSH,score,0,1,5
+SSH,score,0,4,6
+SSH,score,0,1,2
+SSH,score,0,4,4
+SSH,classes,0,10,13
+SSH,both,0,10,13
+SSH,both,0,9,12
+SSH,classes,0,8,15
+SSH,both,0,8,15
+SSH,both,0,11,18
+SSH,classes,0,11,16
+SSH,both,0,13,16
+SSH,both,0,11,14
+SSH,score,0,3,4
+SSH,both,0,9,13
+SSH,classes,0,9,13
+SSH,both,0,8,12
+SSH,both,0,7,13
+SSH,classes,0,7,13
+SSH,both,0,10,18
+SSH,both,0,10,15
+SSH,classes,0,12,15
+SSH,both,0,10,13
+SSH,both,0,12,15
+SSH,both,0,12,15
+SSH,classes,0,11,14
+SSH,both,0,10,17
+SSH,both,0,10,17
+SSH,classes,0,13,20
+SSH,both,0,13,18
+SSH,both,0,15,18
+SSH,classes,0,13,16
+SSH,score,0,0,0
+SSH,score,0,3,6
+SSH,classes,0,4,7
+SSH,both,0,4,7
+SSH,both,0,5,11
+SSH,classes,0,5,8
+SSH,both,0,5,8
+SSH,both,0,3,3
+SSH,score,0,3,6
+SSH,both,0,4,7
+SSH,classes,0,4,7
+SSH,both,0,5,11
+SSH,both,0,5,8
+SSH,classes,0,5,8
+SSH,both,0,3,3
+SSH,both,0,7,13
+SSH,both,0,7,13
+SSH,classes,0,6,11
+SSH,both,0,8,13
+SSH,both,0,8,13
+SSH,classes,0,6,9
+SSH,score,0,0,0
+SSH,score,0,5,10
+SSH,classes,0,3,3
+SSH,both,0,5,5
+SSH,both,0,3,6
+SSH,score,0,5,10
+SSH,both,0,3,3
+SSH,classes,0,5,5
+SSH,both,0,3,6
+SSH,both,0,6,10
+SSH,both,0,8,11
+SSH,classes,0,6,12
+SSH,score,0,2,2
+SSH,score,0,2,6
+SSH,score,0,4,7
+SSH,score,0,4,4
+SSH,score,0,0,0
+SSH,classes,0,10,14
+SSH,both,0,12,15
+SSH,both,0,12,17
+SSH,classes,0,11,17
+SSH,both,0,11,17
+SSH,both,0,13,20
+SSH,classes,0,11,17
+SSH,both,0,13,17
+SSH,both,0,11,17
+SSH,score,0,4,4
+SSH,both,0,8,12
+SSH,classes,0,10,13
+SSH,both,0,8,14
+SSH,both,0,9,15
+SSH,classes,0,9,15
+SSH,both,0,11,18
+SSH,both,0,9,15
+SSH,classes,0,11,15
+SSH,both,0,9,15
+SSH,both,0,10,14
+SSH,both,0,12,15
+SSH,classes,0,12,17
+SSH,both,0,11,17
+SSH,both,0,11,17
+SSH,classes,0,13,20
+SSH,both,0,11,17
+SSH,both,0,13,17
+SSH,classes,0,11,17
+SSH,score,0,2,4
+SSH,score,0,2,8
+SSH,classes,0,5,10
+SSH,both,0,5,10
+SSH,both,0,5,10
+SSH,classes,0,5,9
+SSH,both,0,7,11
+SSH,both,0,5,10
+SSH,score,0,4,10
+SSH,both,0,3,7
+SSH,classes,0,3,7
+SSH,both,0,3,9
+SSH,both,0,3,6
+SSH,classes,0,5,8
+SSH,both,0,3,7
+SSH,both,0,7,12
+SSH,both,0,7,12
+SSH,classes,0,5,8
+SSH,both,0,7,13
+SSH,both,0,9,14
+SSH,classes,0,7,12
+SSH,score,0,0,0
+SSH,score,0,2,4
+SSH,classes,0,2,2
+SSH,both,0,2,2
+SSH,both,0,0,0
+SSH,score,0,2,4
+SSH,both,0,2,2
+SSH,classes,0,2,2
+SSH,both,0,0,0
+SSH,both,0,4,6
+SSH,both,0,4,6
+SSH,classes,0,2,4
+SSH,score,0,2,2
+SSH,score,0,2,2
+SSH,score,0,2,2
+SSH,score,0,8,12
+SSH,score,0,4,4
+SSH,classes,0,7,15
+SSH,both,0,6,13
+SSH,both,0,6,13
+SSH,classes,0,8,15
+SSH,both,0,8,15
+SSH,both,0,10,18
+SSH,classes,0,8,15
+SSH,both,0,11,15
+SSH,both,0,9,16
+SSH,score,0,10,15
+SSH,both,0,11,18
+SSH,classes,0,10,13
+SSH,both,0,10,16
+SSH,both,0,8,13
+SSH,classes,0,8,13
+SSH,both,0,12,19
+SSH,both,0,8,13
+SSH,classes,0,11,13
+SSH,both,0,9,14
+SSH,both,0,11,18
+SSH,both,0,10,16
+SSH,classes,0,10,16
+SSH,both,0,12,18
+SSH,both,0,12,18
+SSH,classes,0,14,21
+SSH,both,0,12,18
+SSH,both,0,13,17
+SSH,classes,0,13,19
+SSH,score,0,3,9
+SSH,score,0,3,9
+SSH,classes,0,3,8
+SSH,both,0,3,8
+SSH,both,0,3,3
+SSH,classes,0,3,8
+SSH,both,0,6,10
+SSH,both,0,4,9
+SSH,score,0,4,12
+SSH,both,0,4,8
+SSH,classes,0,4,8
+SSH,both,0,6,11
+SSH,both,0,4,8
+SSH,classes,0,5,8
+SSH,both,0,5,9
+SSH,both,0,6,14
+SSH,both,0,6,14
+SSH,classes,0,6,11
+SSH,both,0,6,14
+SSH,both,0,9,14
+SSH,classes,0,7,15
+SSH,score,0,0,0
+SSH,score,0,4,9
+SSH,classes,0,0,0
+SSH,both,0,3,3
+SSH,both,0,1,1
+SSH,score,0,4,9
+SSH,both,0,0,0
+SSH,classes,0,3,3
+SSH,both,0,1,1
+SSH,both,0,4,9
+SSH,both,0,7,11
+SSH,classes,0,3,9
+SSH,score,0,3,3
+SSH,score,0,1,1
+SSH,score,0,4,4
+SSH,score,0,6,8
+SSH,score,0,5,11
+SSH,classes,0,12,15
+SSH,both,0,12,14
+SSH,both,0,14,20
+SSH,classes,0,11,17
+SSH,both,0,11,17
+SSH,both,0,14,20
+SSH,classes,0,11,17
+SSH,both,0,11,16
+SSH,both,0,12,18
+SSH,score,0,9,14
+SSH,both,0,8,9
+SSH,classes,0,6,7
+SSH,both,0,10,16
+SSH,both,0,5,11
+SSH,classes,0,5,11
+SSH,both,0,8,15
+SSH,both,0,7,12
+SSH,classes,0,9,12
+SSH,both,0,8,13
+SSH,both,0,9,14
+SSH,both,0,11,14
+SSH,classes,0,11,18
+SSH,both,0,12,17
+SSH,both,0,12,17
+SSH,classes,0,15,21
+SSH,both,0,12,18
+SSH,both,0,12,17
+SSH,classes,0,13,19
+SSH,score,0,4,4
+SSH,score,0,4,12
+SSH,classes,0,5,10
+SSH,both,0,5,10
+SSH,both,0,8,15
+SSH,classes,0,3,9
+SSH,both,0,5,9
+SSH,both,0,4,10
+SSH,score,0,4,12
+SSH,both,0,1,6
+SSH,classes,0,1,6
+SSH,both,0,4,12
+SSH,both,0,3,8
+SSH,classes,0,5,8
+SSH,both,0,4,9
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,6,7
+SSH,both,0,5,11
+SSH,both,0,7,13
+SSH,classes,0,6,12
+SSH,score,0,0,0
+SSH,score,0,3,8
+SSH,classes,0,2,2
+SSH,both,0,4,4
+SSH,both,0,3,3
+SSH,score,0,3,8
+SSH,both,0,2,2
+SSH,classes,0,4,4
+SSH,both,0,3,3
+SSH,both,0,5,9
+SSH,both,0,7,11
+SSH,classes,0,4,9
+SSH,score,0,2,2
+SSH,score,0,1,1
+SSH,score,0,3,3
+SSH,score,0,1,1
+SSH,score,0,5,6
+SSH,classes,0,4,4
+SSH,both,0,7,13
+SSH,both,0,6,6
+SSH,classes,0,7,14
+SSH,both,0,7,14
+SSH,both,0,7,9
+SSH,classes,0,7,14
+SSH,both,0,10,14
+SSH,both,0,7,14
+SSH,score,0,6,7
+SSH,both,0,3,3
+SSH,classes,0,6,12
+SSH,both,0,5,5
+SSH,both,0,6,13
+SSH,classes,0,6,13
+SSH,both,0,6,8
+SSH,both,0,8,14
+SSH,classes,0,11,14
+SSH,both,0,8,14
+SSH,both,0,9,10
+SSH,both,0,12,17
+SSH,classes,0,9,10
+SSH,both,0,12,18
+SSH,both,0,12,18
+SSH,classes,0,12,15
+SSH,both,0,12,18
+SSH,both,0,13,17
+SSH,classes,0,12,18
+SSH,score,0,3,9
+SSH,score,0,2,2
+SSH,classes,0,3,10
+SSH,both,0,3,10
+SSH,both,0,3,5
+SSH,classes,0,5,11
+SSH,both,0,8,11
+SSH,both,0,5,11
+SSH,score,0,5,11
+SSH,both,0,2,2
+SSH,classes,0,2,2
+SSH,both,0,4,9
+SSH,both,0,4,4
+SSH,classes,0,5,5
+SSH,both,0,4,4
+SSH,both,0,5,12
+SSH,both,0,5,12
+SSH,classes,0,5,7
+SSH,both,0,7,13
+SSH,both,0,10,13
+SSH,classes,0,7,13
+SSH,score,0,0,0
+SSH,score,0,2,8
+SSH,classes,0,2,2
+SSH,both,0,5,5
+SSH,both,0,2,2
+SSH,score,0,2,8
+SSH,both,0,2,2
+SSH,classes,0,5,5
+SSH,both,0,2,2
+SSH,both,0,4,10
+SSH,both,0,7,10
+SSH,classes,0,4,10
+SSH,score,0,3,3
+SSH,score,0,0,0
+SSH,score,0,3,3
+SSH,score,0,4,4
+SSH,score,0,2,4
+SSH,classes,0,7,7
+SSH,both,0,8,10
+SSH,both,0,6,6
+SSH,classes,0,9,15
+SSH,both,0,9,15
+SSH,both,0,8,16
+SSH,classes,0,9,15
+SSH,both,0,10,15
+SSH,both,0,9,15
+SSH,score,0,6,8
+SSH,both,0,3,3
+SSH,classes,0,4,6
+SSH,both,0,4,4
+SSH,both,0,5,11
+SSH,classes,0,5,11
+SSH,both,0,6,13
+SSH,both,0,7,12
+SSH,classes,0,8,12
+SSH,both,0,7,12
+SSH,both,0,9,11
+SSH,both,0,10,10
+SSH,classes,0,8,10
+SSH,both,0,11,15
+SSH,both,0,11,15
+SSH,classes,0,10,16
+SSH,both,0,11,16
+SSH,both,0,12,16
+SSH,classes,0,11,16
+SSH,score,0,1,3
+SSH,score,0,3,3
+SSH,classes,0,2,8
+SSH,both,0,2,8
+SSH,both,0,3,10
+SSH,classes,0,4,9
+SSH,both,0,5,9
+SSH,both,0,4,9
+SSH,score,0,4,6
+SSH,both,0,1,5
+SSH,classes,0,1,5
+SSH,both,0,2,7
+SSH,both,0,3,7
+SSH,classes,0,4,7
+SSH,both,0,3,7
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,6,13
+SSH,both,0,7,12
+SSH,both,0,8,12
+SSH,classes,0,7,12
+SSH,score,0,0,0
+SSH,score,0,3,3
+SSH,classes,0,2,2
+SSH,both,0,3,3
+SSH,both,0,2,2
+SSH,score,0,3,3
+SSH,both,0,2,2
+SSH,classes,0,3,3
+SSH,both,0,2,2
+SSH,both,0,3,3
+SSH,both,0,4,4
+SSH,classes,0,3,3
+SSH,score,0,1,1
+SSH,score,0,0,0
+SSH,score,0,1,1
+SSH,score,0,1,1
+SSH,score,0,3,7
+SSH,classes,0,12,18
+SSH,both,0,12,18
+SSH,both,0,12,15
+SSH,classes,0,13,17
+SSH,both,0,13,17
+SSH,both,0,14,18
+SSH,classes,0,13,17
+SSH,both,0,13,16
+SSH,both,0,13,17
+SSH,score,0,4,8
+SSH,both,0,11,17
+SSH,classes,0,11,17
+SSH,both,0,11,14
+SSH,both,0,12,16
+SSH,classes,0,12,16
+SSH,both,0,13,17
+SSH,both,0,12,16
+SSH,classes,0,12,15
+SSH,both,0,12,16
+SSH,both,0,13,17
+SSH,both,0,13,17
+SSH,classes,0,11,17
+SSH,both,0,14,19
+SSH,both,0,14,19
+SSH,classes,0,13,19
+SSH,both,0,14,19
+SSH,both,0,14,18
+SSH,classes,0,14,19
+SSH,score,0,2,3
+SSH,score,0,4,12
+SSH,classes,0,5,10
+SSH,both,0,5,10
+SSH,both,0,8,10
+SSH,classes,0,7,11
+SSH,both,0,7,11
+SSH,both,0,7,11
+SSH,score,0,6,14
+SSH,both,0,3,7
+SSH,classes,0,3,7
+SSH,both,0,6,7
+SSH,both,0,5,8
+SSH,classes,0,5,8
+SSH,both,0,5,8
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,10,16
+SSH,both,0,7,12
+SSH,both,0,9,13
+SSH,classes,0,7,12
+SSH,score,0,0,0
+SSH,score,0,5,8
+SSH,classes,0,2,2
+SSH,both,0,4,4
+SSH,both,0,2,2
+SSH,score,0,5,8
+SSH,both,0,2,2
+SSH,classes,0,4,4
+SSH,both,0,2,2
+SSH,both,0,7,9
+SSH,both,0,7,9
+SSH,classes,0,7,9
+SSH,score,0,2,2
+SSH,score,0,0,0
+SSH,score,0,2,2
+SSH,score,0,0,0
+SSH,score,0,2,6
+SSH,classes,0,6,6
+SSH,both,0,8,11
+SSH,both,0,6,6
+SSH,classes,0,9,14
+SSH,both,0,9,14
+SSH,both,0,12,17
+SSH,classes,0,10,15
+SSH,both,0,11,15
+SSH,both,0,11,16
+SSH,score,0,2,6
+SSH,both,0,6,6
+SSH,classes,0,8,11
+SSH,both,0,6,6
+SSH,both,0,9,14
+SSH,classes,0,9,14
+SSH,both,0,12,17
+SSH,both,0,10,15
+SSH,classes,0,11,15
+SSH,both,0,11,16
+SSH,both,0,8,11
+SSH,both,0,10,15
+SSH,classes,0,8,11
+SSH,both,0,11,18
+SSH,both,0,11,18
+SSH,classes,0,14,20
+SSH,both,0,12,18
+SSH,both,0,13,18
+SSH,classes,0,13,19
+SSH,score,0,6,8
+SSH,score,0,2,2
+SSH,classes,0,3,9
+SSH,both,0,3,9
+SSH,both,0,6,12
+SSH,classes,0,6,11
+SSH,both,0,7,11
+SSH,both,0,7,12
+SSH,score,0,8,10
+SSH,both,0,5,9
+SSH,classes,0,5,9
+SSH,both,0,6,10
+SSH,both,0,6,9
+SSH,classes,0,7,10
+SSH,both,0,7,10
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,6,13
+SSH,both,0,8,13
+SSH,both,0,9,13
+SSH,classes,0,9,14
+SSH,score,0,0,0
+SSH,score,0,3,7
+SSH,classes,0,3,3
+SSH,both,0,4,4
+SSH,both,0,4,4
+SSH,score,0,3,7
+SSH,both,0,3,3
+SSH,classes,0,4,4
+SSH,both,0,4,4
+SSH,both,0,6,8
+SSH,both,0,7,9
+SSH,classes,0,7,9
+SSH,score,0,1,1
+SSH,score,0,1,1
+SSH,score,0,2,2
+SSH,score,0,0,0
+SSH,score,0,2,3
+SSH,classes,0,8,8
+SSH,both,0,9,9
+SSH,both,0,9,9
+SSH,classes,0,8,14
+SSH,both,0,8,14
+SSH,both,0,9,13
+SSH,classes,0,10,15
+SSH,both,0,10,15
+SSH,both,0,11,17
+SSH,score,0,2,3
+SSH,both,0,8,8
+SSH,classes,0,9,9
+SSH,both,0,9,9
+SSH,both,0,8,14
+SSH,classes,0,8,14
+SSH,both,0,9,13
+SSH,both,0,10,15
+SSH,classes,0,10,15
+SSH,both,0,11,17
+SSH,both,0,10,11
+SSH,both,0,11,12
+SSH,classes,0,9,10
+SSH,both,0,10,16
+SSH,both,0,10,16
+SSH,classes,0,9,14
+SSH,both,0,12,17
+SSH,both,0,12,17
+SSH,classes,0,11,18
+SSH,score,0,1,1
+SSH,score,0,3,4
+SSH,classes,0,4,9
+SSH,both,0,4,9
+SSH,both,0,5,9
+SSH,classes,0,6,10
+SSH,both,0,6,10
+SSH,both,0,7,11
+SSH,score,0,4,5
+SSH,both,0,3,8
+SSH,classes,0,3,8
+SSH,both,0,6,10
+SSH,both,0,5,9
+SSH,classes,0,5,9
+SSH,both,0,6,10
+SSH,both,0,5,11
+SSH,both,0,5,11
+SSH,classes,0,4,9
+SSH,both,0,9,13
+SSH,both,0,9,13
+SSH,classes,0,6,13
+SSH,score,0,0,0
+SSH,score,0,3,5
+SSH,classes,0,4,4
+SSH,both,0,4,4
+SSH,both,0,5,5
+SSH,score,0,3,5
+SSH,both,0,4,4
+SSH,classes,0,4,4
+SSH,both,0,5,5
+SSH,both,0,7,8
+SSH,both,0,7,8
+SSH,classes,0,6,8
+SSH,score,0,0,0
+SSH,score,0,3,3
+SSH,score,0,3,3
+SSH,consecutive window,1,4,5
+SSH,consecutive window,1,3,11
+SSH,consecutive window,1,10,16
+SSH,consecutive window,1,6,6
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,3,3
+SSH,consecutive window,1,9,15
+SSH,consecutive window,1,9,14
+SSH,consecutive window,1,8,13
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,8,11
+SSH,consecutive window,1,4,7
+SSH,consecutive window,1,5,5
+SSH,four years apart,4,11,14
+SSH,four years apart,4,11,14
+SSH,four years apart,4,9,14
+SSH,four years apart,4,10,16
+SSH,four years apart,4,5,5
+SSH,four years apart,4,9,14
+SSH,four years apart,4,6,12
+SSH,four years apart,4,9,15
+SSH,four years apart,4,8,12
+SSH,four years apart,4,3,3
+SSH,consecutive window,1,6,14
+SSH,consecutive window,1,4,13
+SSH,consecutive window,1,9,16
+SSH,consecutive window,1,9,12
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,3
+SSH,consecutive window,1,7,10
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,5,8
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,11,14
+SSH,consecutive window,1,3,6
+SSH,consecutive window,1,5,5
+SSH,four years apart,4,8,13
+SSH,four years apart,4,10,15
+SSH,four years apart,4,8,13
+SSH,four years apart,4,14,19
+SSH,four years apart,4,6,10
+SSH,four years apart,4,7,12
+SSH,four years apart,4,8,13
+SSH,four years apart,4,10,10
+SSH,four years apart,4,10,13
+SSH,four years apart,4,4,4
+SSH,consecutive window,1,2,3
+SSH,consecutive window,1,4,5
+SSH,consecutive window,1,10,18
+SSH,consecutive window,1,4,8
+SSH,consecutive window,1,4,7
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,7,13
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,6
+SSH,consecutive window,1,3,6
+SSH,consecutive window,1,5,13
+SSH,consecutive window,1,3,7
+SSH,consecutive window,1,3,9
+SSH,four years apart,4,8,18
+SSH,four years apart,4,12,19
+SSH,four years apart,4,9,15
+SSH,four years apart,4,6,16
+SSH,four years apart,4,6,13
+SSH,four years apart,4,6,13
+SSH,four years apart,4,6,11
+SSH,four years apart,4,4,10
+SSH,four years apart,4,1,6
+SSH,four years apart,4,4,6
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,3,5
+SSH,consecutive window,1,3,3
+SSH,consecutive window,1,3,8
+SSH,consecutive window,1,3,4
+SSH,consecutive window,1,1,3
+SSH,consecutive window,1,6,11
+SSH,consecutive window,1,2,10
+SSH,consecutive window,1,2,4
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,5,12
+SSH,consecutive window,1,4,12
+SSH,consecutive window,1,3,3
+SSH,four years apart,4,5,11
+SSH,four years apart,4,4,10
+SSH,four years apart,4,4,8
+SSH,four years apart,4,5,7
+SSH,four years apart,4,8,10
+SSH,four years apart,4,7,11
+SSH,four years apart,4,7,10
+SSH,four years apart,4,6,7
+SSH,four years apart,4,4,6
+SSH,four years apart,4,3,3
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,4,4
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,2,7
+SSH,consecutive window,1,3,4
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,3,3
+SSH,consecutive window,1,5,7
+SSH,consecutive window,1,1,5
+SSH,consecutive window,1,3,7
+SSH,consecutive window,1,4,11
+SSH,consecutive window,1,6,10
+SSH,consecutive window,1,4,5
+SSH,four years apart,4,4,9
+SSH,four years apart,4,3,8
+SSH,four years apart,4,2,7
+SSH,four years apart,4,5,9
+SSH,four years apart,4,4,6
+SSH,four years apart,4,4,8
+SSH,four years apart,4,6,8
+SSH,four years apart,4,5,11
+SSH,four years apart,4,6,9
+SSH,four years apart,4,3,8
+SSH,consecutive window,1,3,4
+SSH,consecutive window,1,4,5
+SSH,consecutive window,1,7,10
+SSH,consecutive window,1,6,13
+SSH,consecutive window,1,6,7
+SSH,consecutive window,1,2,5
+SSH,consecutive window,1,5,11
+SSH,consecutive window,1,1,5
+SSH,consecutive window,1,4,13
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,4,4
+SSH,consecutive window,1,4,4
+SSH,four years apart,4,4,7
+SSH,four years apart,4,7,11
+SSH,four years apart,4,5,7
+SSH,four years apart,4,5,9
+SSH,four years apart,4,2,6
+SSH,four years apart,4,12,17
+SSH,four years apart,4,10,16
+SSH,four years apart,4,5,12
+SSH,four years apart,4,8,16
+SSH,four years apart,4,4,4
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,4,4
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,four years apart,4,0,0
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,4,4
+SSH,four years apart,4,4,4
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,4,4
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,four years apart,4,4,4
+SSH,four years apart,4,4,4
+SSH,four years apart,4,2,2
+SSH,four years apart,4,2,2
+SSH,consecutive window,1,3,9
+SSH,consecutive window,1,4,11
+SSH,consecutive window,1,5,6
+SSH,consecutive window,1,4,11
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,3,5
+SSH,consecutive window,1,2,5
+SSH,consecutive window,1,3,3
+SSH,consecutive window,1,3,10
+SSH,consecutive window,1,1,8
+SSH,consecutive window,1,6,10
+SSH,consecutive window,1,2,3
+SSH,consecutive window,1,2,10
+SSH,four years apart,4,4,11
+SSH,four years apart,4,1,3
+SSH,four years apart,4,6,12
+SSH,four years apart,4,5,12
+SSH,four years apart,4,0,0
+SSH,four years apart,4,3,10
+SSH,four years apart,4,3,6
+SSH,four years apart,4,7,9
+SSH,four years apart,4,6,8
+SSH,four years apart,4,5,9
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,3,3
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,four years apart,4,3,3
+SSH,four years apart,4,1,1
+SSH,four years apart,4,3,3
+SSH,four years apart,4,4,4
+SSH,four years apart,4,4,4
+SSH,four years apart,4,1,1
+SSH,four years apart,4,4,4
+SSH,four years apart,4,2,2
+SSH,four years apart,4,1,1
+SSH,four years apart,4,2,2
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,0,0
+SSH,four years apart,4,1,1
+SSH,four years apart,4,2,2
+SSH,four years apart,4,1,1
+SSH,four years apart,4,2,2
+SSH,four years apart,4,1,1
+SSH,four years apart,4,0,0
+SSH,four years apart,4,3,3
+SSH,four years apart,4,1,1
+SSH,four years apart,4,2,2
+SSH,four years apart,4,1,1
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,1,5
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,4,9
+SSH,consecutive window,1,3,7
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,1,1
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,0,0
+SSH,consecutive window,1,2,2
+SSH,consecutive window,1,3,3
+SSH,four years apart,4,4,7
+SSH,four years apart,4,1,5
+SSH,four years apart,4,4,4
+SSH,four years apart,4,4,6
+SSH,four years apart,4,4,6
+SSH,four years apart,4,3,7
+SSH,four years apart,4,2,2
+SSH,four years apart,4,3,3
+SSH,four years apart,4,1,1
+SSH,four years apart,4,3,3
