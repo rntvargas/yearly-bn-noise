@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and results for: Do yearly Bayesian networks of university performance change, or does the noise?"
+type: software
+authors:
+  - family-names: "Quispe Vargas"
+    given-names: "Renato"
+    affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+    orcid: "https://orcid.org/0009-0005-2367-7852"
+  - family-names: "Arhuata Mamani"
+    given-names: "Patricia"
+    orcid: "https://orcid.org/0009-0003-2899-2937"
+  - family-names: "Escobedo Arapa"
+    given-names: "Kenyi Blanca"
+    orcid: "https://orcid.org/0009-0001-7977-1523"
+  - family-names: "Apaza Quispe"
+    given-names: "Antonio Vicente"
+    orcid: "https://orcid.org/0009-0006-9122-4844"
+license: MIT
